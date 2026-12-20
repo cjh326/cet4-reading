@@ -1,0 +1,1462 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who’s to blame when a self-driving car has an accident? · 2024年12月第3套第1篇 | CET-4 阅读精读</title>
+<meta name="description" content="2024年12月英语四级真题第3套 第1篇 Who’s to blame when a self-driving car has an accident?：原文、逐段中文翻译、5 道真题自测与逐题解析。">
+<style>
+/* ============ CET-4 精读手册 · 内置样式 ============ */
+:root{
+  --bg:#f5f2ea;
+  --surface:#ffffff;
+  --surface-soft:#faf8f3;
+  --ink:#1e2630;
+  --ink-soft:#4a5563;
+  --muted:#7c8595;
+  --line:#e6dfd1;
+  --line-soft:#efe9dd;
+  --accent:#0e6f66;
+  --accent-strong:#0a564f;
+  --accent-soft:#e7f3f0;
+  --accent-tint:#f1f8f6;
+  --amber:#a85a12;
+  --amber-soft:#fbf1e2;
+  --ok:#177245;
+  --ok-soft:#eaf6ee;
+  --bad:#b42318;
+  --bad-soft:#fdf0ee;
+  --radius:16px;
+  --shadow:0 1px 2px rgba(30,38,48,.04), 0 14px 34px -22px rgba(30,38,48,.22);
+  --sans:"Segoe UI",-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  --serif:Georgia,"Iowan Old Style","Palatino Linotype","Book Antiqua","Times New Roman","Songti SC",serif;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(circle at 12% -4%, rgba(14,111,102,.075), transparent 38%),
+    radial-gradient(circle at 92% 4%, rgba(168,90,18,.06), transparent 34%);
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+}
+::selection{background:#bfe3dc;color:#0a3d38}
+a{color:var(--accent-strong);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+.wrap{width:min(100% - 40px, 980px);margin-inline:auto}
+
+/* 顶部进度条 */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),#43a99b);z-index:60;transition:width .08s linear}
+
+/* 顶部导航 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,242,234,.86);
+  backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);
+  border-bottom:1px solid rgba(230,223,209,.9);
+}
+.topbar__inner{display:flex;align-items:center;gap:18px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.02em;color:var(--ink);white-space:nowrap;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand__mark{
+  display:inline-grid;place-items:center;height:28px;padding:0 9px;border-radius:8px;
+  background:var(--accent);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.08em;
+}
+.brand__sub{font-weight:500;color:var(--muted);font-size:.86rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:34vw}
+.topnav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.topnav::-webkit-scrollbar{display:none}
+.topnav a{
+  color:var(--ink-soft);font-size:.86rem;padding:6px 10px;border-radius:999px;white-space:nowrap;
+}
+.topnav a:hover{background:var(--accent-soft);color:var(--accent-strong);text-decoration:none}
+.topnav a.is-active{background:var(--accent-soft);color:var(--accent-strong);font-weight:600}
+.topnav a.ext{margin-left:6px;color:var(--accent-strong);font-weight:700;border:1px solid #b9d6d0;background:rgba(255,255,255,.6)}
+.topnav a.ext:hover{background:var(--accent-soft);border-color:#8fc3b9}
+.hero__site{
+  display:inline-flex;align-items:center;gap:6px;margin:16px 0 0;font-size:.9rem;color:var(--ink-soft);
+  background:rgba(255,255,255,.65);border:1px dashed #b9d6d0;border-radius:999px;padding:6px 16px;
+}
+.hero__site a{color:var(--accent-strong);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.hero__site a:hover{color:#0a5a53}
+
+/* 头部 */
+.hero{padding:54px 0 26px}
+.hero__kicker{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-strong);font-weight:700}
+.hero__kicker .dot{width:5px;height:5px;border-radius:50%;background:#c7b89f;display:inline-block}
+.hero__kicker .plain{letter-spacing:.02em;text-transform:none;color:var(--ink-soft);font-weight:600}
+.hero h1{
+  font-family:var(--serif);font-weight:700;letter-spacing:-.012em;
+  font-size:clamp(1.8rem,3.9vw,2.85rem);line-height:1.2;margin:18px 0 14px;color:#17202a;
+  max-width:22em;
+}
+.hero__untitled{
+  display:inline-flex;align-items:center;gap:6px;margin:-4px 0 14px;
+  font-size:.8rem;color:#7a5a1f;background:#fbf1d9;border:1px solid #ecd9a8;
+  padding:4px 12px;border-radius:999px;
+}
+.hero__source{
+  margin:0 0 22px;color:var(--ink-soft);font-size:.94rem;max-width:48em;
+  padding-left:14px;border-left:3px solid #d8ccb6;
+}
+.hero__source b{color:var(--ink)}
+.meta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:10px}
+.meta{
+  background:rgba(255,255,255,.7);border:1px solid var(--line);border-radius:12px;padding:10px 14px;
+}
+.meta .k{display:block;font-size:.72rem;letter-spacing:.08em;color:var(--muted);margin-bottom:2px}
+.meta .v{display:block;font-weight:700;font-size:.98rem;color:var(--ink);line-height:1.4}
+.meta .v.eng{font-family:var(--serif)}
+.hero__types{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;padding:4px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink-soft)}
+.tag b{color:var(--accent-strong);font-weight:700}
+.tag--accent{background:var(--accent-soft);border-color:#cfe6e1;color:var(--accent-strong)}
+
+/* 章节 */
+.section{padding:34px 0 8px;scroll-margin-top:70px}
+.sec-head{display:flex;gap:16px;align-items:flex-start;margin-bottom:18px}
+.sec-num{font-family:var(--serif);font-size:2.3rem;line-height:1;font-weight:700;color:#cbbfa9;min-width:52px;padding-top:2px}
+.sec-titles h2{margin:0;font-size:1.42rem;line-height:1.35;letter-spacing:-.005em}
+.sec-titles .eyebrow{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:4px}
+.sec-titles .desc{margin:6px 0 0;color:var(--muted);font-size:.92rem}
+.count{display:inline-block;margin-left:8px;font-size:.78rem;font-weight:600;color:var(--accent-strong);background:var(--accent-soft);padding:1px 9px;border-radius:999px;vertical-align:2px}
+
+/* 卡片 */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* ===== 原文 ===== */
+.passage-card{padding:8px 30px 14px}
+.passage-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 10px;border-bottom:1px solid var(--line-soft);flex-wrap:wrap}
+.seg{display:inline-flex;background:#efe9dd;border-radius:999px;padding:3px;gap:2px}
+.seg button{
+  border:0;background:transparent;font:inherit;font-size:.83rem;padding:5px 14px;border-radius:999px;cursor:pointer;color:var(--ink-soft);
+}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--accent-strong);font-weight:700;box-shadow:0 1px 3px rgba(30,38,48,.12)}
+.passage-tip{font-size:.82rem;color:var(--muted)}
+.para{display:grid;grid-template-columns:46px 1fr;gap:16px;padding:22px 0;border-bottom:1px dashed var(--line);scroll-margin-top:86px;border-radius:8px;transition:background .25s}
+.para:last-child{border-bottom:0}
+.para:target{background:#fff6e2;box-shadow:0 0 0 10px #fff6e2}
+.para-no{
+  display:inline-grid;place-items:center;height:28px;margin-top:5px;border-radius:8px;
+  font-family:var(--mono);font-size:.78rem;font-weight:700;color:var(--accent-strong);
+  background:var(--accent-soft);border:1px solid #cfe6e1;letter-spacing:.02em;
+}
+.para-en{margin:0;font-family:var(--serif);font-size:1.13rem;line-height:1.92;color:#18212b;letter-spacing:.002em}
+.para-zh{
+  margin:12px 0 0;padding-left:14px;border-left:2px solid #ddd2be;
+  color:#66707f;font-size:.95rem;line-height:1.9;
+}
+.only-en .para-zh{display:none}
+
+/* ===== 题目自测 ===== */
+.quiz-tools{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.quiz-tools .hint{margin:0;color:var(--muted);font-size:.9rem}
+.btn{
+  font:inherit;font-size:.86rem;font-weight:600;padding:7px 16px;border-radius:999px;cursor:pointer;
+  border:1px solid #cfc4ae;background:var(--surface);color:var(--ink-soft);transition:all .18s;
+}
+.btn:hover{border-color:var(--accent);color:var(--accent-strong);background:var(--accent-tint)}
+.q-card{padding:26px 28px 22px;margin-bottom:18px;transition:border-color .2s}
+.q-card.solved{border-color:#bfe0cf}
+.q-head{display:flex;gap:16px;align-items:flex-start}
+.q-no{
+  flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;
+  background:var(--accent);color:#fff;font-family:var(--serif);font-size:1.02rem;font-weight:700;letter-spacing:.01em;
+  box-shadow:0 4px 12px -6px rgba(14,111,102,.6);
+}
+.q-stem{margin:6px 0 0;font-family:var(--serif);font-size:1.12rem;line-height:1.65;font-weight:700;color:#17202a}
+.q-stem-zh{margin:6px 0 0;color:var(--muted);font-size:.9rem}
+.q-options{display:grid;gap:9px;margin-top:18px}
+.opt{
+  display:flex;align-items:flex-start;gap:12px;width:100%;text-align:left;cursor:pointer;
+  font:inherit;font-size:.99rem;line-height:1.55;color:var(--ink);
+  padding:12px 15px;border-radius:12px;border:1px solid #e4ddcf;background:var(--surface-soft);
+  transition:border-color .16s, background .16s, transform .12s;
+}
+.opt:hover:not(:disabled){border-color:#8cc7be;background:var(--accent-tint)}
+.opt:active:not(:disabled){transform:scale(.997)}
+.opt:disabled{cursor:default}
+.opt-letter{
+  flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:8px;margin-top:1px;
+  font-family:var(--serif);font-size:.86rem;font-weight:700;background:#ece5d8;color:var(--ink-soft);
+}
+.opt-text{flex:1;font-family:var(--serif);font-size:1.01rem}
+.opt-mark{flex:none;font-size:.9rem;font-weight:700;margin-top:2px}
+.opt.correct{border-color:#7fc09a;background:var(--ok-soft)}
+.opt.correct .opt-letter{background:var(--ok);color:#fff}
+.opt.correct .opt-mark::after{content:"✓";color:var(--ok)}
+.opt.wrong{border-color:#e3a8a1;background:var(--bad-soft);opacity:.82}
+.opt.wrong .opt-letter{background:var(--bad);color:#fff}
+.opt.wrong .opt-mark::after{content:"✕";color:var(--bad)}
+.opt.wrong .opt-text{text-decoration:line-through;text-decoration-color:rgba(180,35,24,.45)}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.opt.wrong{animation:shake .22s ease}
+.q-actions{display:flex;align-items:center;gap:14px;margin-top:16px;flex-wrap:wrap}
+.btn-analysis{
+  font:inherit;font-size:.86rem;font-weight:700;padding:7px 16px;border-radius:999px;cursor:pointer;
+  border:1px solid #b8d8d2;background:var(--accent-soft);color:var(--accent-strong);
+}
+.btn-analysis:hover{background:#d8ece8}
+.q-feedback{font-size:.88rem;font-weight:600}
+.q-feedback.ok{color:var(--ok)}
+.q-feedback.bad{color:var(--bad)}
+.analysis{margin-top:18px;border:1px solid #e8e0d1;background:#f9f6ef;border-radius:14px;padding:20px 22px 18px}
+.ans-banner{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid #e8e0d1}
+.ans-banner .lab{font-size:.76rem;letter-spacing:.12em;color:var(--muted);font-weight:700}
+.ans-banner .ans{
+  display:inline-grid;place-items:center;min-width:38px;height:38px;padding:0 10px;border-radius:10px;
+  background:var(--accent);color:#fff;font-family:var(--serif);font-size:1.2rem;font-weight:700;
+}
+.ans-banner .qtype{font-size:.84rem;font-weight:700;color:var(--amber);background:var(--amber-soft);padding:3px 11px;border-radius:999px}
+.ans-banner .na{font-size:.82rem;color:var(--muted)}
+.ana-row{display:grid;grid-template-columns:72px 1fr;gap:14px;padding:13px 0;border-bottom:1px dashed #e6ddcc}
+.ana-row:last-child{border-bottom:0;padding-bottom:2px}
+.ana-row dt{font-size:.78rem;font-weight:800;color:var(--accent-strong);letter-spacing:.06em;padding-top:3px}
+.ana-row dt::before{content:"【";color:#b9ad97;font-weight:400}
+.ana-row dt::after{content:"】";color:#b9ad97;font-weight:400}
+.ana-row dd{margin:0;font-size:.94rem;color:var(--ink-soft);line-height:1.8}
+.locate{display:grid;gap:6px}
+.locate + .locate{margin-top:10px;padding-top:10px;border-top:1px dotted #e2d8c5}
+.locate-en{margin:0;font-family:var(--serif);font-size:.99rem;color:#1f2a36;line-height:1.75}
+.locate-zh{margin:0;font-size:.88rem;color:#75808f}
+.p-pill{
+  display:inline-grid;place-items:center;height:22px;padding:0 8px;margin-right:8px;border-radius:6px;
+  font-family:var(--mono);font-size:.74rem;font-weight:700;background:var(--accent-soft);color:var(--accent-strong);border:1px solid #cfe6e1;vertical-align:2px;
+}
+a.p-pill:hover{background:#d5ebe6;text-decoration:none}
+.verdicts{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.verdict{border:1px solid #e4dbca;border-radius:11px;padding:11px 14px;background:#fffdf9}
+.verdict.ok{border-color:#9fd0b3;background:var(--ok-soft)}
+.v-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.v-letter{font-family:var(--serif);font-weight:700;color:var(--ink)}
+.v-flag{font-size:.74rem;font-weight:700;padding:1px 8px;border-radius:999px;background:#efe5d3;color:#7a5a2c}
+.verdict.ok .v-flag{background:#cfe9d9;color:var(--ok)}
+.v-note{margin:2px 0 0;font-size:.9rem;line-height:1.75;color:var(--ink-soft)}
+.pairs{display:grid;gap:5px;margin:8px 0 6px}
+.pair{display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:.86rem}
+.pair-orig{font-family:var(--serif);background:#fff;border:1px solid #d6e7df;padding:2px 8px;border-radius:6px;color:#1d3b34}
+.pair-arrow{color:var(--accent);font-weight:700}
+.pair-opt{font-family:var(--serif);background:#fff;border:1px solid #e2d7c2;padding:2px 8px;border-radius:6px;color:#4a3a1f}
+.opt-zh{margin-top:10px;padding:12px 14px;background:#fffdf8;border:1px dashed #e0d4bd;border-radius:10px}
+.opt-zh h4{margin:0 0 6px;font-size:.78rem;letter-spacing:.08em;color:var(--muted);font-weight:700}
+.opt-zh ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.opt-zh li{font-size:.88rem;color:var(--ink-soft)}
+.opt-zh b{color:var(--accent-strong);font-family:var(--serif);margin-right:6px}
+
+/* ===== 逐段精读 ===== */
+.notes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.note-card{padding:18px 20px 16px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 1px 2px rgba(30,38,48,.03)}
+.note-card header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.note-card h3{margin:0;font-family:var(--serif);font-size:1.03rem;line-height:1.45;color:#17202a;flex:1;min-width:140px}
+.note-gist{margin:4px 0 8px;font-family:var(--serif);font-size:.94rem;color:#2c3a48;line-height:1.65}
+.note-gist span{font-family:var(--sans);font-size:.7rem;font-weight:800;letter-spacing:.08em;color:var(--accent);margin-right:6px}
+.note-read{margin:0;font-size:.9rem;color:var(--ink-soft);line-height:1.8}
+.chip{display:inline-block;margin-top:10px;font-size:.76rem;font-weight:700;color:var(--amber);background:var(--amber-soft);padding:2px 10px;border-radius:999px}
+
+/* ===== 主旨与结构 ===== */
+.idea-card{padding:26px 30px;margin-bottom:16px;position:relative;overflow:hidden;border-left:4px solid var(--accent)}
+.idea-card::after{content:"”";position:absolute;right:22px;top:-12px;font-family:var(--serif);font-size:7rem;line-height:1;color:rgba(14,111,102,.09);pointer-events:none}
+.idea-label{font-size:.74rem;letter-spacing:.16em;font-weight:800;color:var(--accent);margin-bottom:8px}
+.idea-zh{margin:0;font-size:1.08rem;line-height:1.9;color:var(--ink);font-weight:600;position:relative;z-index:1}
+.idea-en{margin:12px 0 0;font-family:var(--serif);font-size:.96rem;line-height:1.8;color:#6b7584;position:relative;z-index:1}
+.struct{list-style:none;margin:0;padding:0;counter-reset:sg}
+.sg-item{position:relative;padding:0 0 18px 34px}
+.sg-item::before{counter-increment:sg;content:counter(sg);position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font-size:.78rem;font-weight:700}
+.sg-item::after{content:"";position:absolute;left:11.5px;top:30px;bottom:2px;width:1px;background:#d8cfbd}
+.sg-item:last-child{padding-bottom:0}
+.sg-item:last-child::after{display:none}
+.sg-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.sg-type{font-size:.74rem;font-weight:800;letter-spacing:.08em;color:var(--accent-strong);background:var(--accent-soft);padding:2px 9px;border-radius:6px}
+.sg-item h3{margin:2px 0 6px;font-size:1.06rem;line-height:1.5}
+.sg-gist{margin:0 0 6px;font-size:.93rem;color:var(--ink-soft);line-height:1.8}
+.sg-role{margin:0;font-size:.9rem;color:#6f7a89;line-height:1.8}
+
+/* ===== 阅读方法 ===== */
+.stack{display:grid;gap:14px}
+.panel{padding:22px 26px}
+.panel-title{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:1.06rem}
+.panel-sub{color:var(--muted);font-size:.88rem;margin:-6px 0 12px}
+.att-label{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.att-zh{font-size:1.45rem;font-weight:800;color:var(--accent-strong);letter-spacing:.02em}
+.att-en{font-family:var(--serif);font-style:italic;color:var(--amber);font-size:1rem}
+.steps{margin:0;padding:0;list-style:none;counter-reset:st;display:grid;gap:12px}
+.step{position:relative;padding-left:30px}
+.step::before{counter-increment:st;content:counter(st);position:absolute;left:0;top:2px;width:21px;height:21px;border-radius:6px;display:grid;place-items:center;background:#ece4d4;color:var(--ink-soft);font-size:.74rem;font-weight:700}
+.step h4{margin:0 0 3px;font-size:.97rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);line-height:1.8}
+.sig-list{list-style:none;margin:14px 0 0;padding:14px 0 0;border-top:1px dashed var(--line);display:grid;gap:10px}
+.sig{border-left:3px solid #d9c9ad;padding:2px 0 2px 12px}
+.sig-en{font-family:var(--serif);font-weight:700;color:#1d2b3a}
+.sig-role{margin:2px 0 0;font-size:.88rem;color:var(--ink-soft);line-height:1.75}
+.sig-kin{margin:2px 0 0;font-size:.82rem;color:var(--muted)}
+.sig-kin b{color:var(--accent-strong);font-weight:700;margin-right:4px}
+.cards-2{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
+.mini{padding:16px 18px;border:1px solid var(--line);border-radius:13px;background:var(--surface-soft)}
+.mini h4{margin:0 0 6px;font-size:.98rem;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.mini p{margin:0 0 6px;font-size:.89rem;color:var(--ink-soft);line-height:1.78}
+.mini p:last-child{margin-bottom:0}
+.mini .lbl{font-size:.72rem;font-weight:800;color:var(--accent);letter-spacing:.06em;margin-right:4px}
+.mini blockquote{margin:0 0 8px;padding:8px 12px;background:#fff;border-left:3px solid #cbbfa9;border-radius:0 8px 8px 0;font-family:var(--serif);font-size:.93rem;line-height:1.7;color:#243240}
+.word-head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.word-en{font-family:var(--serif);font-size:1.16rem;font-weight:700;color:var(--accent-strong)}
+.word-def{font-size:.9rem;color:var(--ink)}
+.genre-block + .genre-block{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+.genre-q{margin:0 0 10px;font-size:1rem;font-weight:700;color:var(--ink)}
+.q-main{flex:1;min-width:0}
+.marks{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.mark{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:.88rem}
+.mark b{font-family:var(--serif);color:#1f2a36}
+.mark .mtype{color:var(--ink-soft)}
+.mark .mkin{color:var(--muted);font-size:.82rem}
+.fold{border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow);overflow:hidden}
+.fold > summary{cursor:pointer;list-style:none;padding:17px 24px;font-weight:700;display:flex;align-items:center;gap:10px;user-select:none}
+.fold > summary::-webkit-details-marker{display:none}
+.fold > summary::after{content:"+";margin-left:auto;font-size:1.25rem;font-weight:400;color:var(--muted);transition:transform .2s}
+.fold[open] > summary::after{transform:rotate(45deg)}
+.fold[open] > summary{border-bottom:1px solid var(--line-soft)}
+.fold__body{padding:20px 24px 22px}
+.fold__count{font-size:.76rem;font-weight:700;color:var(--accent-strong);background:var(--accent-soft);padding:1px 9px;border-radius:999px}
+
+/* ===== 高频词 ===== */
+.hf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:9px}
+.hf{
+  background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:10px 13px;
+  transition:border-color .15s, transform .15s;
+}
+.hf:hover{border-color:#9cc9c1;transform:translateY(-1px)}
+.hf-top{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.hf-en{font-family:var(--serif);font-weight:700;font-size:1rem;color:#16212c}
+.hf-cefr{font-size:.66rem;font-weight:700;color:var(--accent-strong);background:var(--accent-soft);padding:0 5px;border-radius:4px;letter-spacing:.03em}
+.hf-gloss{margin:2px 0 0;font-size:.83rem;color:var(--ink-soft);line-height:1.5}
+.hf-stat{margin:3px 0 0;font-size:.72rem;color:var(--muted)}
+
+/* 页脚 */
+.footer{margin-top:52px;padding:26px 0 44px;border-top:1px solid var(--line);color:var(--muted);font-size:.83rem;line-height:1.9}
+.footer strong{color:var(--ink-soft)}
+.footer a{color:var(--ink-soft);text-decoration:underline;text-underline-offset:2px}
+.footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:6px}
+.footer a.site-link{color:var(--accent-strong);font-weight:700}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:22px;bottom:24px;width:42px;height:42px;border-radius:50%;border:1px solid #d5cab6;
+  background:rgba(255,255,255,.92);color:var(--accent-strong);font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 20px -10px rgba(30,38,48,.35);opacity:0;pointer-events:none;transition:opacity .2s, transform .2s;z-index:40;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-2px)}
+
+/* 响应式 */
+@media (max-width:720px){
+  body{font-size:15.5px}
+  .wrap{width:min(100% - 26px, 980px)}
+  .brand__sub{display:none}
+  .hero{padding:34px 0 18px}
+  .hero h1{font-size:1.72rem}
+  .passage-card{padding:6px 18px 10px}
+  .para{grid-template-columns:38px 1fr;gap:11px;padding:18px 0}
+  .para-en{font-size:1.06rem;line-height:1.85}
+  .q-card{padding:20px 17px 18px}
+  .q-head{gap:12px}
+  .q-no{width:40px;height:40px;font-size:.92rem}
+  .analysis{padding:16px 14px}
+  .ana-row{grid-template-columns:1fr;gap:4px}
+  .ana-row dt{padding-top:0}
+  .idea-card{padding:20px 20px}
+  .sec-num{font-size:1.8rem;min-width:40px}
+  .sec-titles h2{font-size:1.24rem}
+  .panel{padding:18px 17px}
+  .fold > summary{padding:15px 17px}
+  .fold__body{padding:16px 15px 18px}
+}
+
+/* 打印 */
+@media print{
+  body{background:#fff;font-size:11pt}
+  .progress,.topbar,.quiz-tools,.passage-tools,.q-actions,.to-top{display:none !important}
+  .wrap{width:100%}
+  .card,.q-card,.note-card,.fold{box-shadow:none;break-inside:avoid}
+  .q-card{break-inside:avoid}
+  .analysis[hidden]{display:block !important}
+  .para-zh{display:block !important}
+  a{color:inherit;text-decoration:none}
+  .footer{break-inside:avoid}
+}
+</style>
+</head>
+<body id="top">
+<div class="progress" aria-hidden="true"></div>
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="#top"><span class="brand__mark">CET-4</span><span class="brand__sub">精读 · 2024年12月 第3套 第1篇</span></a>
+    <nav class="topnav" aria-label="页面导航"><a href="#passage">原文</a><a href="#quiz">自测</a><a href="#notes">逐段精读</a><a href="#idea">主旨结构</a><a href="#skills">阅读方法</a><a href="#words">高频词</a><a class="ext" href="https://sz-xhg.com" target="_blank" rel="noopener">官网 ↗</a></nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero__kicker">
+        <span>CET-4 · Reading</span><span class="dot"></span>
+        <span class="plain">2024年12月 · 第3套 · 第1篇（46–50 题）</span>
+      </div>
+      <h1 lang="en">Who’s to blame when a self-driving car has an accident?</h1>
+      
+      <p class="hero__source"><b>选文出处</b>　本文节选自网站stuff.co.za于2020年12月2日发布的一篇题为 “Who’s to blame when a self-driving car has an accident?” 的文章。</p>
+      <div class="meta-grid">
+        <div class="meta"><span class="k">词数</span><span class="v">349 词</span></div>
+        <div class="meta"><span class="k">段落</span><span class="v">5 段</span></div>
+        <div class="meta"><span class="k">CEFR 难度</span><span class="v">C1</span></div>
+        <div class="meta"><span class="k">体裁</span><span class="v">说明文</span></div>
+        <div class="meta"><span class="k">作者态度</span><span class="v">消极批判</span></div>
+        <div class="meta"><span class="k">题量</span><span class="v">5 题（46–50）</span></div>
+      </div>
+      <div class="hero__types"><span class="tag">卷面位置 <b>Part III Section C (1)</b></span><span class="tag">题型构成 <b>细节题 5 题</b></span><span class="tag">答案分布 <b>A 1 题 / B 2 题 / C 1 题 / D 1 题</b></span></div>
+    </div>
+  </section>
+  <section class="section" id="passage">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">01</div>
+        <div class="sec-titles">
+          <div class="eyebrow">Passage · 原文</div>
+          <h2>文章原文与逐段翻译<span class="count">5 段 · 349 词</span></h2>
+          <p class="desc">英文原文按段落编号 P1–P5；每段下方附中文翻译，可切换为「仅英文」先自测，做完题再回来看。</p>
+        </div>
+      </div>
+      <div class="card passage-card">
+        <div class="passage-tools">
+          <div class="seg" role="group" aria-label="译文显示方式">
+            <button type="button" data-mode="bi" aria-pressed="true">双语对照</button>
+            <button type="button" data-mode="en" aria-pressed="false">仅英文</button>
+          </div>
+          <span class="passage-tip">解析里的 P 编号可点击，直接跳回对应段落</span>
+        </div>
+      <div class="para" id="p-1">
+        <div class="para-no" aria-label="第 1 段">P1</div>
+        <div class="para-main">
+          <p class="para-en" lang="en">Research in human-vehicle interaction has shown even systems designed to automate driving are far from being error-proof. Recent evidence points to drivers&#x27; limited understanding of what these systems can and cannot do as a contributing factor to system misuse. A recent study tackles the issue of over-trusting drivers and the resulting system misuse from a legal viewpoint. It looks at what the manufacturers of self-driving cars should legally do to ensure that drivers understand how to use the vehicles appropriately.</p>
+          <p class="para-zh" lang="zh-CN">人机交互研究表明,即使是为自动驾驶设计的系统也远非万无一失。最近的证据表明,驾驶员对这些系统能做什么和不能做什么的理解有限,是导致系统误用的一个因素。最近的一项研究从法律角度探讨了驾驶员过度信任以及由此导致的系统误用问题。该研究审视了自动驾驶汽车制造商在法律上应采取什么措施,以确保驾驶员理解如何正确使用车辆。</p>
+        </div>
+      </div>
+      <div class="para" id="p-2">
+        <div class="para-no" aria-label="第 2 段">P2</div>
+        <div class="para-main">
+          <p class="para-en" lang="en">One solution suggested in the study involves requiring buyers to sign end-user license agreements (EULAs), similar to the terms and conditions that require agreement when using new software products. But this is far from ideal. The agreement may not provide enough information to the driver, leading to confusion about the nature of the requests for agreement and their implications. Further, most end users don&#x27;t read EULAs. A 2017 study shows 91 percent of people agree to them without reading. Among young people, 97 percent agree without reviewing the terms.</p>
+          <p class="para-zh" lang="zh-CN">研究中提出的一个解决方案是要求购买者签署最终用户许可协议,类似于使用新软件产品时需要同意的条款和条件。但这远非理想。该协议可能无法向驾驶员提供足够的信息,导致对同意请求的性质及其含义产生混淆。此外,大多数最终用户不会阅读最终用户许可协议。2017年的一项研究显示,91%的人在未阅读的情况下就同意了这些协议。在年轻人中,97%的人在未审查条款的情况下就表示同意。</p>
+        </div>
+      </div>
+      <div class="para" id="p-3">
+        <div class="para-no" aria-label="第 3 段">P3</div>
+        <div class="para-main">
+          <p class="para-en" lang="en">The issue is that, unlike using a smartphone app, operating a car has serious safety risks, whether the driver is human or software. And human drivers need to consent to take responsibility for the outcomes of the software and hardware.</p>
+          <p class="para-zh" lang="zh-CN">问题在于,与使用智能手机应用程序不同,操作汽车具有严重的安全风险,无论驾驶员是人类还是软件。而且人类驾驶员需要同意对软件和硬件的结果承担责任。</p>
+        </div>
+      </div>
+      <div class="para" id="p-4">
+        <div class="para-no" aria-label="第 4 段">P4</div>
+        <div class="para-main">
+          <p class="para-en" lang="en">&quot;Warning fatigue&quot; and distracted driving are also causes for concern. For example, a driver, annoyed after receiving continuous warnings, could decide to just ignore the message. Or, if the message is presented while the vehicle is in motion, it could represent a distraction. Given these limitations and concerns, even if this mode of obtaining consent is to move forward, it likely won&#x27;t fully protect automakers from their legal liability should the system malfunction(发生故障) or an accident occur.</p>
+          <p class="para-zh" lang="zh-CN">&quot;警告疲劳&quot;和分心驾驶也是令人担忧的原因。例如,驾驶员在持续收到警告后感到恼火,可能决定直接忽略这些信息。或者,如果信息在车辆行驶时呈现,它可能会造成分心。鉴于这些局限性和担忧,即使这种获得同意的模式得以推进,它也可能无法在系统发生故障或事故发生时完全保护汽车制造商免受法律责任。</p>
+        </div>
+      </div>
+      <div class="para" id="p-5">
+        <div class="para-no" aria-label="第 5 段">P5</div>
+        <div class="para-main">
+          <p class="para-en" lang="en">Driver training for self-driving vehicles can help ensure that drivers fully understand system capabilities and limitations. This needs to occur beyond the vehicle purchase. Recent evidence shows even relying on the information provided by the seller is not going to answer many questions. All of this considered, the road forward for self-driving cars is not going to be a smooth ride after all.</p>
+          <p class="para-zh" lang="zh-CN">针对自动驾驶车辆的驾驶员培训可以帮助确保驾驶员充分理解系统的能力和局限性。这需要在车辆购买之外进行。最近的证据表明,即使依赖销售商提供的信息也无法回答许多问题。考虑到所有这些因素,自动驾驶汽车的前进道路毕竟不会一帆风顺。</p>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="quiz">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">02</div>
+        <div class="sec-titles">
+          <div class="eyebrow">Quiz · 题目自测</div>
+          <h2>5 道真题 · 先做后看解析<span class="count">第 46–50 题</span></h2>
+          <p class="desc">点击选项即可判分：选对会锁定并显示正确答案，选错会排除该干扰项。解析默认折叠，建议全部做完再展开。</p>
+        </div>
+      </div>
+      <div class="quiz-tools">
+        <p class="hint">答题区不含提示；解析含答案、题型判定、定位句与逐项干扰分析。</p>
+        <button type="button" class="btn" data-toggle-all>展开全部解析</button>
+      </div>
+      <article class="q-card card" id="q-46" data-answer="A">
+        <header class="q-head">
+          <div class="q-no" aria-hidden="true">46</div>
+          <div class="q-main">
+            <p class="q-stem" lang="en">What do we learn from research in human-vehicle interaction?</p>
+          <p class="q-stem-zh">我们从人机交互研究中了解到什么?</p>
+          </div>
+        </header>
+        <div class="q-options" role="group" aria-label="第 46 题选项">
+          <button type="button" class="opt" data-letter="A"><span class="opt-letter">A</span><span class="opt-text" lang="en">Automatic driving systems are by no means immune to errors.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="B"><span class="opt-letter">B</span><span class="opt-text" lang="en">Driverless vehicles are likely to be misused by some people.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="C"><span class="opt-letter">C</span><span class="opt-text" lang="en">Self-driving car manufacturers are not aware of the legal matters involved.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="D"><span class="opt-letter">D</span><span class="opt-text" lang="en">There is a long way to go before humans can interact with driverless vehicles.</span><span class="opt-mark" aria-hidden="true"></span></button>
+        </div>
+        <div class="q-actions">
+          <button type="button" class="btn-analysis" aria-expanded="false">查看答案解析</button>
+          <span class="q-feedback" aria-live="polite"></span>
+        </div>
+        <div class="analysis" hidden>
+          <div class="ans-banner">
+            <span class="lab">正确答案</span><span class="ans">A</span><span class="qtype">细节题</span>
+          </div>
+          <div class="ana-rows">
+          <div class="ana-row"><dt>判型</dt><dd>What do we learn from research in human-vehicle interaction? 直接问研究告诉了我们什么，答案必然是原文一句陈述的客观转述，不需要跨段推理。</dd></div>
+          <div class="ana-row"><dt>拆句</dt><dd>结构平铺直叙：主句是 What do we learn from research in human-vehicle interaction，from 引导的介宾短语限定信息来源，无从句、无否定、无陷阱。</dd></div>
+          <div class="ana-row"><dt>定位</dt><dd>
+            <div class="locate">
+              <p class="locate-en" lang="en"><a class="p-pill" href="#p-1">P1</a>Research in human-vehicle interaction has shown even systems designed to automate driving are far from being error-proof.</p>
+              <p class="locate-zh">人车交互领域的研究表明，即便是为自动驾驶而设计的系统，也远远谈不上无差错。</p>
+            </div>
+          </dd></div>
+          <div class="ana-row"><dt>选项</dt><dd><div class="opt-zh"><h4>选项中文</h4><ul><li><b>A</b>自动驾驶系统绝非不会出错。</li><li><b>B</b>无人驾驶车辆可能会被某些人滥用。</li><li><b>C</b>自动驾驶汽车制造商没有意识到所涉及的法律问题。</li><li><b>D</b>人类与无人驾驶车辆实现交互还有很长的路要走。</li></ul></div><ul class="verdicts"><li class="verdict ok"><div class="v-head"><span class="v-letter">A</span><span class="v-flag">正确</span></div><div class="pairs"><div class="pair"><span class="pair-orig" lang="en">systems designed to automate driving</span><span class="pair-arrow">↔</span><span class="pair-opt" lang="en">Automatic driving systems</span></div><div class="pair"><span class="pair-orig" lang="en">far from being error-proof</span><span class="pair-arrow">↔</span><span class="pair-opt" lang="en">by no means immune to errors</span></div></div><p class="v-note">预判要的是系统并非无差错，A 项 Automatic driving systems are by no means immune to errors 是对 systems designed to automate driving are far from being error-proof 的逐部分同义替换，无添加无减少，锁定 A。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">B</span><span class="v-flag">偷换概念</span></div><p class="v-note">Driverless vehicles are likely to be misused by some people 谈的是车被滥用，而题干问的是研究发现，定位句结论是系统易出错，两者不在同一语义层；滥用确实在 system misuse 中提到但只是后续展开，并非首句的研究结论。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">C</span><span class="v-flag">无中生有</span></div><p class="v-note">Self-driving car manufacturers are not aware of the legal matters involved 称厂商对法律毫无意识，而原文 A recent study tackles the issue…from a legal viewpoint 只是说有研究从法律角度切入，从未说厂商不知情。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">D</span><span class="v-flag">偷换概念</span></div><p class="v-note">There is a long way to go before humans can interact with driverless vehicles 把研究结论说成人车交互本身遥不可及，而原文人车交互只是研究领域名，研究真正的发现是系统易错，与是否能交互无关。</p></li></ul></dd></div>
+          </div>
+        </div>
+      </article>
+      <article class="q-card card" id="q-47" data-answer="B">
+        <header class="q-head">
+          <div class="q-no" aria-hidden="true">47</div>
+          <div class="q-main">
+            <p class="q-stem" lang="en">What is the problem with requiring buyers to sign end-user license agreements?</p>
+          <p class="q-stem-zh">要求购买者签署最终用户许可协议存在什么问题?</p>
+          </div>
+        </header>
+        <div class="q-options" role="group" aria-label="第 47 题选项">
+          <button type="button" class="opt" data-letter="A"><span class="opt-letter">A</span><span class="opt-text" lang="en">End users, young and old alike, find the terms complex to interpret.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="B"><span class="opt-letter">B</span><span class="opt-text" lang="en">Most end users sign them without bothering to read the terms.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="C"><span class="opt-letter">C</span><span class="opt-text" lang="en">Many people are often confused by the wording of the terms.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="D"><span class="opt-letter">D</span><span class="opt-text" lang="en">Most end users do not understand the terms after reading them through.</span><span class="opt-mark" aria-hidden="true"></span></button>
+        </div>
+        <div class="q-actions">
+          <button type="button" class="btn-analysis" aria-expanded="false">查看答案解析</button>
+          <span class="q-feedback" aria-live="polite"></span>
+        </div>
+        <div class="analysis" hidden>
+          <div class="ans-banner">
+            <span class="lab">正确答案</span><span class="ans">B</span><span class="qtype">细节题</span>
+          </div>
+          <div class="ana-rows">
+          <div class="ana-row"><dt>判型</dt><dd>What is the problem with requiring buyers to sign end-user license agreements? 询问一个具体做法的问题所在，属于对原文局部反面描述的提取。</dd></div>
+          <div class="ana-row"><dt>拆句</dt><dd>结构清晰：What is the problem with… 主句问的是 problem，with 后跟动名词短语 requiring buyers to sign end-user license agreements 作 problem 的定语，整体无难点。</dd></div>
+          <div class="ana-row"><dt>定位</dt><dd>
+            <div class="locate">
+              <p class="locate-en" lang="en"><a class="p-pill" href="#p-2">P2</a>Further, most end users don&#x27;t read EULAs. A 2017 study shows 91 percent of people agree to them without reading.</p>
+              <p class="locate-zh">更何况，大多数终端用户根本不读 EULA。2017 年的一项研究表明，91% 的人未读就同意了。</p>
+            </div>
+          </dd></div>
+          <div class="ana-row"><dt>选项</dt><dd><div class="opt-zh"><h4>选项中文</h4><ul><li><b>A</b>无论老少,最终用户都觉得条款难以理解。</li><li><b>B</b>大多数最终用户签署时根本不会费心阅读条款。</li><li><b>C</b>许多人经常对条款的措辞感到困惑。</li><li><b>D</b>大多数最终用户即使通读后也不理解这些条款。</li></ul></div><ul class="verdicts"><li class="verdict bad"><div class="v-head"><span class="v-letter">A</span><span class="v-flag">无中生有</span></div><p class="v-note">End users, young and old alike, find the terms complex to interpret 说所有人都觉得条款难以解读，但原文只说大家压根不读，从未说他们读了之后觉得难懂。</p></li><li class="verdict ok"><div class="v-head"><span class="v-letter">B</span><span class="v-flag">正确</span></div><div class="pairs"><div class="pair"><span class="pair-orig" lang="en">most end users don&#x27;t read EULAs</span><span class="pair-arrow">↔</span><span class="pair-opt" lang="en">Most end users sign them without bothering to read the terms</span></div><div class="pair"><span class="pair-orig" lang="en">91 percent of people agree to them without reading</span><span class="pair-arrow">↔</span><span class="pair-opt" lang="en">Most end users</span></div></div><p class="v-note">预判要的是签前不读，B 项 Most end users sign them without bothering to read the terms 正是这一行为的标准表述，与原文双句合并对应，锁定 B。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">C</span><span class="v-flag">偷换概念</span></div><p class="v-note">Many people are often confused by the wording of the terms 说人们被措辞搞晕，但原文 leading to confusion about the nature of the requests for agreement and their implications 说的是对协议性质与含义的困惑，且这是协议信息不足的后果，不是本题题干问的 EULA 整体的根本问题。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">D</span><span class="v-flag">与原文相反</span></div><p class="v-note">Most end users do not understand the terms after reading them through 隐含的前提是用户把条款读完了，只是不懂；而原文 most end users don&#x27;t read EULAs 的事实是用户根本没读，两者前提相反。</p></li></ul></dd></div>
+          </div>
+        </div>
+      </article>
+      <article class="q-card card" id="q-48" data-answer="C">
+        <header class="q-head">
+          <div class="q-no" aria-hidden="true">48</div>
+          <div class="q-main">
+            <p class="q-stem" lang="en">What would drivers do when they suffer from &quot;warning fatigue&quot;?</p>
+          <p class="q-stem-zh">当驾驶员遭受&quot;警告疲劳&quot;时会怎么做?</p>
+          </div>
+        </header>
+        <div class="q-options" role="group" aria-label="第 48 题选项">
+          <button type="button" class="opt" data-letter="A"><span class="opt-letter">A</span><span class="opt-text" lang="en">Waste no time keeping the car moving.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="B"><span class="opt-letter">B</span><span class="opt-text" lang="en">Rest a while to avoid fatigue driving.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="C"><span class="opt-letter">C</span><span class="opt-text" lang="en">Take no action despite repeated warnings.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="D"><span class="opt-letter">D</span><span class="opt-text" lang="en">Take note of the message though fatigued.</span><span class="opt-mark" aria-hidden="true"></span></button>
+        </div>
+        <div class="q-actions">
+          <button type="button" class="btn-analysis" aria-expanded="false">查看答案解析</button>
+          <span class="q-feedback" aria-live="polite"></span>
+        </div>
+        <div class="analysis" hidden>
+          <div class="ans-banner">
+            <span class="lab">正确答案</span><span class="ans">C</span><span class="qtype">细节题</span>
+          </div>
+          <div class="ana-rows">
+          <div class="ana-row"><dt>判型</dt><dd>What would drivers do when they suffer from &quot;warning fatigue&quot;? 问的是在某情境下司机会做出何种动作，属于对原文具体情境的事实提取。</dd></div>
+          <div class="ana-row"><dt>拆句</dt><dd>主句 What would drivers do 是常规疑问句，when 引导的时间状语从句 when they suffer from &quot;warning fatigue&quot; 限定情境，suffer from 意为遭受、深受其扰，无陷阱。</dd></div>
+          <div class="ana-row"><dt>定位</dt><dd>
+            <div class="locate">
+              <p class="locate-en" lang="en"><a class="p-pill" href="#p-4">P4</a>For example, a driver, annoyed after receiving continuous warnings, could decide to just ignore the message.</p>
+              <p class="locate-zh">举例来说，一名司机在接到接连不断的警告后心生厌烦，可能干脆决定无视这条信息。</p>
+            </div>
+          </dd></div>
+          <div class="ana-row"><dt>选项</dt><dd><div class="opt-zh"><h4>选项中文</h4><ul><li><b>A</b>毫不拖延地保持汽车行驶。</li><li><b>B</b>休息一会儿以避免疲劳驾驶。</li><li><b>C</b>尽管反复警告也不采取行动。</li><li><b>D</b>虽然疲劳但仍注意警告信息。</li></ul></div><ul class="verdicts"><li class="verdict bad"><div class="v-head"><span class="v-letter">A</span><span class="v-flag">无中生有</span></div><p class="v-note">Waste no time keeping the car moving 是抓紧时间让车继续走，与原文 ignore the message 描述的不作为完全不是一回事。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">B</span><span class="v-flag">偷换概念</span></div><p class="v-note">Rest a while to avoid fatigue driving 在谈疲劳驾驶要休息，但原文 &quot;Warning fatigue&quot; 指对警告厌烦，并非生理疲劳。</p></li><li class="verdict ok"><div class="v-head"><span class="v-letter">C</span><span class="v-flag">正确</span></div><div class="pairs"><div class="pair"><span class="pair-orig" lang="en">could decide to just ignore the message</span><span class="pair-arrow">↔</span><span class="pair-opt" lang="en">Take no action despite repeated warnings</span></div></div><p class="v-note">预判要的是无视警告这一行为，C 项 Take no action despite repeated warnings 把无视＝不作为、反复警告＝重复警告两端都精准对位，锁定 C。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">D</span><span class="v-flag">与原文相反</span></div><p class="v-note">Take note of the message though fatigued 是虽然疲惫但仍留意警告，与原文 just ignore the message 完全相反。</p></li></ul></dd></div>
+          </div>
+        </div>
+      </article>
+      <article class="q-card card" id="q-49" data-answer="D">
+        <header class="q-head">
+          <div class="q-no" aria-hidden="true">49</div>
+          <div class="q-main">
+            <p class="q-stem" lang="en">What does the author think of continuing to ask buyers to sign end-user license agreements?</p>
+          <p class="q-stem-zh">作者如何看待继续要求购买者签署最终用户许可协议?</p>
+          </div>
+        </header>
+        <div class="q-options" role="group" aria-label="第 49 题选项">
+          <button type="button" class="opt" data-letter="A"><span class="opt-letter">A</span><span class="opt-text" lang="en">It will probably not guarantee the safety of drivers in case of accidents.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="B"><span class="opt-letter">B</span><span class="opt-text" lang="en">It likely won&#x27;t ensure that the automatic driving system functions properly.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="C"><span class="opt-letter">C</span><span class="opt-text" lang="en">It likely won&#x27;t fully protect automakers against accusations of deliberate cheating.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="D"><span class="opt-letter">D</span><span class="opt-text" lang="en">It will probably not provide manufacturers adequate protection from legal responsibilities.</span><span class="opt-mark" aria-hidden="true"></span></button>
+        </div>
+        <div class="q-actions">
+          <button type="button" class="btn-analysis" aria-expanded="false">查看答案解析</button>
+          <span class="q-feedback" aria-live="polite"></span>
+        </div>
+        <div class="analysis" hidden>
+          <div class="ans-banner">
+            <span class="lab">正确答案</span><span class="ans">D</span><span class="qtype">细节题</span>
+          </div>
+          <div class="ana-rows">
+          <div class="ana-row"><dt>判型</dt><dd>What does the author think of continuing to ask buyers to sign end-user license agreements? 虽问作者看法，但锁定于 EULAs 这一局部做法，仍以一句明确表态句为答案依据，属细节题。</dd></div>
+          <div class="ana-row"><dt>拆句</dt><dd>What does the author think of continuing to ask buyers to sign end-user license agreements? 中 think of 后接动名词 continuing，continuing 再接动词不定式 to ask buyers to sign…，是动名词+不定式连用的链式结构，意为对继续要求买家签 EULA 这件事，作者怎么看。</dd></div>
+          <div class="ana-row"><dt>定位</dt><dd>
+            <div class="locate">
+              <p class="locate-en" lang="en"><a class="p-pill" href="#p-4">P4</a>Given these limitations and concerns, even if this mode of obtaining consent is to move forward, it likely won&#x27;t fully protect automakers from their legal liability should the system malfunction(发生故障) or an accident occur.</p>
+              <p class="locate-zh">鉴于这些局限与担忧，即使继续推行这种取得同意的方式，万一系统发生故障或事故发生，它也很可能无法在法律责任上充分保护汽车制造商。</p>
+            </div>
+          </dd></div>
+          <div class="ana-row"><dt>选项</dt><dd><div class="opt-zh"><h4>选项中文</h4><ul><li><b>A</b>这可能无法保证发生事故时驾驶员的安全。</li><li><b>B</b>这可能无法确保自动驾驶系统正常运行。</li><li><b>C</b>这可能无法充分保护汽车制造商免受蓄意欺诈的指控。</li><li><b>D</b>这可能无法为制造商提供充分的法律责任保护。</li></ul></div><ul class="verdicts"><li class="verdict bad"><div class="v-head"><span class="v-letter">A</span><span class="v-flag">张冠李戴</span></div><p class="v-note">It will probably not guarantee the safety of drivers in case of accidents 谈的是事故中司机的安全保障，但原文 protect automakers from their legal liability 谈的是保护厂商免于法律责任，对象与内容都错位。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">B</span><span class="v-flag">偷换概念</span></div><p class="v-note">It likely won&#x27;t ensure that the automatic driving system functions properly 谈的是系统能否正常运行，但原文谈的是法律层面对厂商的保护，二者根本不是一回事。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">C</span><span class="v-flag">偷换概念</span></div><p class="v-note">It likely won&#x27;t fully protect automakers against accusations of deliberate cheating 谈的是免于被指故意欺诈，但原文 legal liability 仅指法律责任，未涉及 deliberate cheating 故意欺诈这一更窄、更带主观恶意的范畴。</p></li><li class="verdict ok"><div class="v-head"><span class="v-letter">D</span><span class="v-flag">正确</span></div><div class="pairs"><div class="pair"><span class="pair-orig" lang="en">it likely won&#x27;t fully protect automakers from their legal liability</span><span class="pair-arrow">↔</span><span class="pair-opt" lang="en">It will probably not provide manufacturers adequate protection from legal responsibilities</span></div><div class="pair"><span class="pair-orig" lang="en">automakers</span><span class="pair-arrow">↔</span><span class="pair-opt" lang="en">manufacturers</span></div></div><p class="v-note">预判要的是不能充分保护厂商的法律责任，D 项 It will probably not provide manufacturers adequate protection from legal responsibilities 与定位句逐字对位，锁定 D。</p></li></ul></dd></div>
+          </div>
+        </div>
+      </article>
+      <article class="q-card card" id="q-50" data-answer="B">
+        <header class="q-head">
+          <div class="q-no" aria-hidden="true">50</div>
+          <div class="q-main">
+            <p class="q-stem" lang="en">What should be done to help drivers fully understand system capabilities and limitations?</p>
+          <p class="q-stem-zh">应该做什么来帮助驾驶员充分了解系统的功能和局限性?</p>
+          </div>
+        </header>
+        <div class="q-options" role="group" aria-label="第 50 题选项">
+          <button type="button" class="opt" data-letter="A"><span class="opt-letter">A</span><span class="opt-text" lang="en">Training them to be experts in vehicle automation.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="B"><span class="opt-letter">B</span><span class="opt-text" lang="en">Familiarizing them with the systems through training.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="C"><span class="opt-letter">C</span><span class="opt-text" lang="en">Broadening their knowledge of accident-prevention mechanisms.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="D"><span class="opt-letter">D</span><span class="opt-text" lang="en">Facilitating their access to the information provided by the seller.</span><span class="opt-mark" aria-hidden="true"></span></button>
+        </div>
+        <div class="q-actions">
+          <button type="button" class="btn-analysis" aria-expanded="false">查看答案解析</button>
+          <span class="q-feedback" aria-live="polite"></span>
+        </div>
+        <div class="analysis" hidden>
+          <div class="ans-banner">
+            <span class="lab">正确答案</span><span class="ans">B</span><span class="qtype">细节题</span>
+          </div>
+          <div class="ana-rows">
+          <div class="ana-row"><dt>判型</dt><dd>What should be done to help drivers fully understand system capabilities and limitations? 直接问该做什么以达成目的，属于对原文解决方案句的提取。</dd></div>
+          <div class="ana-row"><dt>拆句</dt><dd>主句 What should be done 是被动疑问句，to help 引导的不定式作目的状语，help drivers 后接动词原形 fully understand…，整句意思是：为帮司机充分理解系统能力与局限，应该做什么。</dd></div>
+          <div class="ana-row"><dt>定位</dt><dd>
+            <div class="locate">
+              <p class="locate-en" lang="en"><a class="p-pill" href="#p-5">P5</a>Driver training for self-driving vehicles can help ensure that drivers fully understand system capabilities and limitations.</p>
+              <p class="locate-zh">针对自动驾驶汽车的司机培训，能够帮助确保司机充分了解系统的能力与局限。</p>
+            </div>
+          </dd></div>
+          <div class="ana-row"><dt>选项</dt><dd><div class="opt-zh"><h4>选项中文</h4><ul><li><b>A</b>培训他们成为车辆自动化方面的专家。</li><li><b>B</b>通过培训使他们熟悉这些系统。</li><li><b>C</b>拓宽他们对事故预防机制的了解。</li><li><b>D</b>便利他们获取销售方提供的信息。</li></ul></div><ul class="verdicts"><li class="verdict bad"><div class="v-head"><span class="v-letter">A</span><span class="v-flag">过度推断</span></div><p class="v-note">Training them to be experts in vehicle automation 把目标拔到成为车辆自动化领域专家的高度，而原文只要求 fully understand system capabilities and limitations，是理解层级而非专家层级。</p></li><li class="verdict ok"><div class="v-head"><span class="v-letter">B</span><span class="v-flag">正确</span></div><div class="pairs"><div class="pair"><span class="pair-orig" lang="en">Driver training for self-driving vehicles can help ensure that drivers fully understand system capabilities and limitations</span><span class="pair-arrow">↔</span><span class="pair-opt" lang="en">Familiarizing them with the systems through training</span></div><div class="pair"><span class="pair-orig" lang="en">fully understand system capabilities and limitations</span><span class="pair-arrow">↔</span><span class="pair-opt" lang="en">Familiarizing them with the systems</span></div></div><p class="v-note">预判要的是通过培训让司机熟悉系统，B 项 Familiarizing them with the systems through training 与定位句双层等值，锁定 B。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">C</span><span class="v-flag">无中生有</span></div><p class="v-note">Broadening their knowledge of accident-prevention mechanisms 谈的是扩大防事故机制的知识面，但原文谈的是理解系统的能力与局限，accident-prevention mechanisms 在文中并未出现。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">D</span><span class="v-flag">与原文相反</span></div><p class="v-note">Facilitating their access to the information provided by the seller 主张方便司机获取卖家信息，但原文 even relying on the information provided by the seller is not going to answer many questions 明确指出哪怕依赖卖家信息也无法解答许多问题，二者方向相反。</p></li></ul></dd></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="section" id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">03</div>
+        <div class="sec-titles">
+          <div class="eyebrow">Paragraphs · 逐段精读</div>
+          <h2>逐段主旨与解读<span class="count">5 段</span></h2>
+          <p class="desc">每段给出英文段落标题、英文一句话主旨（Gist）、中文解读，并提炼一条「这段为什么这样读」的方法。</p>
+        </div>
+      </div>
+      <div class="notes-grid">
+        <article class="note-card">
+          <header><a class="p-pill" href="#p-1">P1</a><h3 lang="en">Driver Misunderstanding and Legal Responsibility</h3></header>
+          <p class="note-gist" lang="en"><span>GIST</span>The paragraph introduces driver misunderstanding of self-driving systems and the legal duty of manufacturers to address it.</p>
+          <p class="note-read">本段承担 opening 的作用，它先证明自动驾驶的 proper use 并不理所当然，再提出法律责任这一分析框架。这样，后文对 EULAs、warning fatigue 和 driver training 的讨论，便都服务于“如何确保司机正确理解和使用系统”这一文章主旨。</p>
+          <span class="chip">问题引入加研究焦点</span>
+        </article>
+        <article class="note-card">
+          <header><a class="p-pill" href="#p-2">P2</a><h3 lang="en">The Limits of EULAs</h3></header>
+          <p class="note-gist" lang="en"><span>GIST</span>Although EULAs are proposed to obtain driver consent, they are ineffective because drivers may not understand or read them.</p>
+          <p class="note-read">本段具体检验了前文所涉及的 legal duty 中一种可能做法，即让司机签署 EULAs。作者通过实际缺陷否定其充分性，从而推进全文论证：仅依靠形式上的 consent，无法保证司机真正理解自动驾驶系统。</p>
+          <span class="chip">转折后否定签约方案</span>
+        </article>
+        <article class="note-card">
+          <header><a class="p-pill" href="#p-3">P3</a><h3 lang="en">Why Meaningful Consent Matters</h3></header>
+          <p class="note-gist" lang="en"><span>GIST</span>Because driving poses serious safety risks, drivers must meaningfully consent to responsibility for automated system outcomes.</p>
+          <p class="note-read">本段是对第二段的深层补充，它说明 EULAs 之所以不能被轻视，不只是因为人们懒得阅读，更因为 driving 的安全代价极高。该段为后文批评警告信息和提出 training 方案提供了责任与风险层面的依据。</p>
+          <span class="chip">汽车不同于手机应用</span>
+        </article>
+        <article class="note-card">
+          <header><a class="p-pill" href="#p-4">P4</a><h3 lang="en">The Risks of Warning-Based Consent</h3></header>
+          <p class="note-gist" lang="en"><span>GIST</span>Warning-based consent can create fatigue and distraction, so it may not shield automakers from legal liability.</p>
+          <p class="note-read">本段进一步否定了依靠即时 warning 获取 consent 的可行性，并将技术沟通问题直接连接到 automakers 的法律风险。它使全文论证更严密：无论是书面 EULAs 还是行驶中的提示，单一的告知手段都不足以确保安全使用。</p>
+          <span class="chip">警告过多反致忽视分心</span>
+        </article>
+        <article class="note-card">
+          <header><a class="p-pill" href="#p-5">P5</a><h3 lang="en">Training as a Necessary but Incomplete Solution</h3></header>
+          <p class="note-gist" lang="en"><span>GIST</span>Comprehensive and continuing driver training is necessary, but self-driving cars still face a difficult path forward.</p>
+          <p class="note-read">本段承担 conclusion 的功能，它在否定 EULAs 和 warning 提示等有限方法之后，提出更接近根本的 driver training。与此同时，作者保留谨慎判断，指出自动驾驶的 safe operation、信息沟通与法律责任问题仍使其未来发展不可能一帆风顺。</p>
+          <span class="chip">培训必要但前路不平</span>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="idea">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">04</div>
+        <div class="sec-titles">
+          <div class="eyebrow">Main Idea &amp; Structure · 主旨与结构</div>
+          <h2>这篇文章在说什么、怎么展开</h2>
+          <p class="desc">先看主旨，再俯瞰作者的谋篇布局；读完逐段精读后回到这里，整篇文章的骨架会清楚很多。</p>
+        </div>
+      </div>
+      <div class="card idea-card">
+        <div class="idea-label">MAIN IDEA · 文章主旨</div>
+        <p class="idea-zh">这篇说明文探讨了确保驾驶员理解和正确使用自动驾驶汽车系统所面临的挑战。文章分析了当前同意方式(如最终用户许可协议)的局限性,讨论了法律责任问题,并强调全面的驾驶员培训对于自动驾驶汽车的安全运行至关重要。</p>
+        <p class="idea-en" lang="en">This expository article examines the challenges of ensuring driver understanding and proper use of self-driving vehicle systems. It analyzes limitations of current consent methods like EULAs, discusses legal liability concerns, and emphasizes that comprehensive driver training is essential for safe autonomous vehicle operation.</p>
+      </div>
+      <div class="card panel">
+        <h3 class="panel-title">篇章结构<span class="count">5 个意群</span></h3>
+        <ol class="struct">
+          <li class="sg-item">
+            <div class="sg-meta"><span class="sg-type"></span><a class="p-pill" href="#p-1">P1</a></div>
+            <h3>问题提出与法律视角引入</h3>
+            <p class="sg-gist">这个 opening section 指出了 automated driving systems 存在 error-prone 的现实问题，特别是 drivers 对 system capabilities 的 limited understanding 导致了 misuse，然后引入一项 recent study 从 legal perspective 来 tackle 这个 over-trusting 的 issue</p>
+            <p class="sg-role">作为 expository article 的 problem statement，这个 opening 建立了整篇 discussion 的 foundation，明确指出需要解决的 core issue 就是 driver understanding 不足，为后续分析各种 solutions 和 challenges 搭建了 logical framework</p>
+            <span class="chip">提出自动驾驶系统被误用的核心问题</span>
+          </li>
+          <li class="sg-item">
+            <div class="sg-meta"><span class="sg-type"></span><a class="p-pill" href="#p-2">P2</a></div>
+            <h3>EULA方案的提出与局限性分析</h3>
+            <p class="sg-gist">这个 section 介绍了第一种 proposed solution，就是要求 buyers 签署 end-user license agreements，但立即通过 empirical evidence 揭示这个 approach 的 fundamental flaws，包括 information inadequacy 和 users 普遍不读 terms 的 behavioral pattern，特别是 young people 中 97% 都是 agree without reading</p>
+            <p class="sg-role">作为 expository analysis 的第一个 evaluation unit，这个 sense group 展示了 critical thinking process，通过 presenting 和 immediately critiquing 一个 seemingly reasonable solution，强化了文章的 central argument 即 ensuring driver understanding 的 complexity，为后续讨论 alternative approaches 铺垫了 logical necessity</p>
+            <span class="chip">分析EULA同意方式的失效</span>
+          </li>
+          <li class="sg-item">
+            <div class="sg-meta"><span class="sg-type"></span><a class="p-pill" href="#p-3">P3</a></div>
+            <h3>驾驶安全风险的本质差异</h3>
+            <p class="sg-gist">这个 brief but crucial paragraph 通过 contrast 指出了 key distinction：operating a car 不同于 using smartphone apps，因为涉及 serious safety risks，这个 fundamental difference 要求 human drivers 必须 consent to responsibility，这为前面批评 EULA approach 提供了 deeper rationale</p>
+            <p class="sg-role">这个 sense group 在 expository structure 中起到 pivotal role，它 bridges 前面的 solution critique 和后续的 additional concerns，通过 highlighting 汽车 operation 的 unique stakes，为整个 argument 提供了 ethical and practical foundation，强化了 why driver understanding matters 这个 central theme</p>
+            <span class="chip">强调驾驶场景的特殊安全性</span>
+          </li>
+          <li class="sg-item">
+            <div class="sg-meta"><span class="sg-type"></span><a class="p-pill" href="#p-4">P4</a></div>
+            <h3>EULA方案的附加风险与法律局限</h3>
+            <p class="sg-gist">这个 section 进一步 elaborate EULA approach 的 practical problems，引入 warning fatigue 和 distracted driving 两个 additional concerns，说明 continuous warnings 可能被 ignore 或者 in-motion messages 会 cause distraction，最终 conclude 即使 implement 这个 consent mode 也无法完全 protect automakers 从 legal liability</p>
+            <p class="sg-role">作为 comprehensive evaluation 的一部分，这个 sense group 通过 introducing operational hazards 和 legal implications，将 critique 从 theoretical level 推向 practical consequences，丰富了 why current consent mechanisms fail 的 analysis，为最终 propose alternative solution 增加了 urgency 和 necessity</p>
+            <span class="chip">揭示EULA在实际场景中的风险</span>
+          </li>
+          <li class="sg-item">
+            <div class="sg-meta"><span class="sg-type"></span><a class="p-pill" href="#p-5">P5</a></div>
+            <h3>驾驶培训方案与前景展望</h3>
+            <p class="sg-gist">这个 concluding section 提出了 alternative solution 即 driver training，强调 training 需要 occur beyond vehicle purchase 而且不能仅 rely on seller information，最后用 all of this considered 这个 summative phrase 引出 overall conclusion，即 self-driving cars 的 road forward 不会是 smooth ride</p>
+            <p class="sg-role">作为 expository article 的 closure，这个 sense group 完成了从 problem identification 到 solution proposal 的 full circle，通过 advocating comprehensive training 和 acknowledging ongoing challenges，既 provides constructive direction 又 maintains realistic tone，reinforcing 文章的 central message 即 ensuring proper use 的 complexity 和 importance</p>
+            <span class="chip">提出培训解决方案并总结挑战</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">05</div>
+        <div class="sec-titles">
+          <div class="eyebrow">Reading Skills · 阅读方法</div>
+          <h2>态度、体裁与进阶读法</h2>
+          <p class="desc">从这一篇里提炼可迁移到其他真题的判断方法：先看作者态度与体裁，再按需展开修辞、言外之意与生词推断。</p>
+        </div>
+      </div>
+      <div class="stack">
+      <div class="card panel">
+        <h3 class="panel-title">作者态度 <span class="att-zh">消极批判</span> <span class="att-en" lang="en">Cautiously skeptical and concerned</span></h3>
+        <p class="panel-sub">按步骤还原作者的立场，再对照文中的态度信号词。</p>
+        <ol class="steps">
+        <li class="step">
+          <h4>问题导向开篇 <a class="p-pill" href="#p-1">P1</a></h4>
+          <p>说明文的 opening strategy 能够 reveal 作者的 attitude framework，当作者选择用 negative evidence 比如 &#x27;far from error-proof&#x27; 和 &#x27;limited understanding&#x27; 来 introduce topic 时，就在 establishing 一个 skeptical tone，这为后文的 critical analysis 奠定了 foundation。</p>
+        </li>
+        <li class="step">
+          <h4>方案否定模式 <a class="p-pill" href="#p-2">P2</a></h4>
+          <p>说明文作者如果对某个 approach 持 positive view，通常会用 supporting evidence 来 elaborate its merits；但如果像这篇文章一样，先 present solution 再用 &#x27;But&#x27; 转折并列举 multiple limitations，就说明作者 fundamentally doubt 这个方案的 effectiveness，这种 rhetorical structure 直接 reflect 作者的 skeptical stance。</p>
+        </li>
+        <li class="step">
+          <h4>风险升级对比 <a class="p-pill" href="#p-3">P3</a></h4>
+          <p>说明文作者通过 comparison 来 contextualize problems 时，如果 emphasize 某个领域的 unique dangers 或 higher consequences，就是在 justify 为什么需要更 stringent standards 或更 cautious approach。这种 risk-amplification strategy 表明作者对 current safeguards 感到 insufficient，体现了 concerned 和 critical 的 dual attitude。</p>
+        </li>
+        <li class="step">
+          <h4>问题层叠累积 <a class="p-pill" href="#p-4">P4</a></h4>
+          <p>当说明文作者用 &#x27;also&#x27;、&#x27;further&#x27;、&#x27;given these limitations&#x27; 这类 additive connectors 来 layer multiple concerns 而非 balance pros and cons，就说明作者在 deliberately constructing 一个 overwhelmingly negative picture。特别是当 conclusion 是 &#x27;won&#x27;t fully protect&#x27; 或 &#x27;likely won&#x27;t&#x27; 这种 negative prediction 时，作者的 skeptical outlook 就非常 evident。</p>
+        </li>
+        <li class="step">
+          <h4>隐喻性总结 <a class="p-pill" href="#p-5">P5</a></h4>
+          <p>说明文的 conclusion 往往 crystallize 作者的 ultimate stance，如果 closing statement 用 figurative language 比如 &#x27;not a smooth ride&#x27; 来 summarize，而非 neutral restatement，就说明作者在 final assessment 中 inject 了 clear evaluative position。&#x27;After all&#x27; 这个 phrase 特别重要，它 indicates 作者认为前文 evidence 已经 sufficiently proven 某个 skeptical point。</p>
+        </li>
+        </ol>
+        <ul class="sig-list">
+          <li class="sig">
+            <div class="sig-en" lang="en">“far from error-proof” <a class="p-pill" href="#p-1">P1</a></div>
+            <p class="sig-role">这个 phrase 用 &#x27;far from&#x27; 这个 distance metaphor 来 emphasize 现实与 ideal state 之间的 significant gap，在说明文中这种 negative assessment 直接 reveal 作者对 automation systems 的 reliability 持 doubtful view，它不是 neutral description 而是 evaluative judgment。</p>
+            <p class="sig-kin"><b>同类表达</b>far from ideal far from perfect far from sufficient hardly reliable barely adequate</p>
+          </li>
+          <li class="sig">
+            <div class="sig-en" lang="en">“limited understanding” <a class="p-pill" href="#p-1">P1</a></div>
+            <p class="sig-role">这个 collocation 通过 &#x27;limited&#x27; 这个 restriction term 来 characterize drivers&#x27; knowledge state，在说明文中作者选择 highlight knowledge gaps 而非 existing competencies，就是在 framing the problem 从 deficiency angle，这种 negative framing 透露了作者对 current situation 的 concerned attitude。</p>
+            <p class="sig-kin"><b>同类表达</b>insufficient knowledge inadequate comprehension poor awareness lack of grasp deficient perception</p>
+          </li>
+          <li class="sig">
+            <div class="sig-en" lang="en">“But this is far from ideal” <a class="p-pill" href="#p-2">P2</a></div>
+            <p class="sig-role">这个 contrastive structure 用 &#x27;But&#x27; 作为 adversative connector 来 explicitly negate 前文提出的 solution，&#x27;far from ideal&#x27; 再次用 distance metaphor 来强调 inadequacy。在说明文中这种 immediate rejection pattern 是作者 critical evaluation 的 explicit signal，它 interrupt 读者可能产生的 positive expectation 并 redirect 到 problems。</p>
+            <p class="sig-kin"><b>同类表达</b>However, this approach has flaws Yet this solution is problematic Nevertheless, this poses issues Still, this remains inadequate Even so, concerns persist</p>
+          </li>
+          <li class="sig">
+            <div class="sig-en" lang="en">“serious safety risks” <a class="p-pill" href="#p-3">P3</a></div>
+            <p class="sig-role">这个 noun phrase 用 &#x27;serious&#x27; 这个 intensifier 来 amplify &#x27;safety risks&#x27; 的 severity，在说明文中作者选择 strong evaluative adjectives 而非 neutral description，就是在 emphasizing the magnitude of potential problems。这种 risk escalation language 体现作者对 inadequate safeguards 的 deep concern。</p>
+            <p class="sig-kin"><b>同类表达</b>grave dangers significant hazards severe threats critical vulnerabilities major concerns</p>
+          </li>
+          <li class="sig">
+            <div class="sig-en" lang="en">“causes for concern” <a class="p-pill" href="#p-4">P4</a></div>
+            <p class="sig-role">这个 fixed phrase 通过 &#x27;concern&#x27; 这个 emotion term 来 explicitly label 某些现象为 problematic，在说明文中作者直接 state 某些 factors &#x27;cause concern&#x27; 就是 openly expressing worry，这比 neutral presentation 更能 reveal 作者的 negative appraisal 和 cautious stance。</p>
+            <p class="sig-kin"><b>同类表达</b>reasons to worry grounds for alarm sources of anxiety matters of unease points of apprehension</p>
+          </li>
+          <li class="sig">
+            <div class="sig-en" lang="en">“likely won&#x27;t fully protect” <a class="p-pill" href="#p-4">P4</a></div>
+            <p class="sig-role">这个 modal construction 结合了 epistemic modality（&#x27;likely&#x27;）和 negative polarity（&#x27;won&#x27;t&#x27;）以及 limitation（&#x27;fully&#x27;），在说明文中这种 layered negative prediction 表明作者对 proposed solutions 的 effectiveness 持 pessimistic forecast，&#x27;likely&#x27; 表示基于 evidence 的 judgment 而非 arbitrary skepticism。</p>
+            <p class="sig-kin"><b>同类表达</b>likely won&#x27;t protect probably won&#x27;t suffice may not adequately address might fail to resolve could fall short</p>
+          </li>
+          <li class="sig">
+            <div class="sig-en" lang="en">“not going to be a smooth ride” <a class="p-pill" href="#p-5">P5</a></div>
+            <p class="sig-role">这个 journey metaphor 用 &#x27;not smooth&#x27; 来 figuratively describe 未来的 difficulties，在说明文的 conclusion 中作者选择 metaphorical language 而非 literal summary，就是在 emotionally reinforcing 前文的 concerns。&#x27;Smooth ride&#x27; 本身 implies 缺乏 obstacles，negating it 就 predict continued problems。</p>
+            <p class="sig-kin"><b>同类表达</b>not a smooth ride a bumpy road ahead rough going forward a rocky path challenging journey</p>
+          </li>
+        </ul>
+      </div>
+      <div class="card panel">
+        <h3 class="panel-title">体裁速判：说明文</h3>
+        <p class="panel-sub">以本文为例，30 秒判断文章体裁；同样的步骤可以迁移到其他四级真题文章。</p>
+      <div class="genre-block">
+        <h4 class="genre-q">如何快速判断这是一篇说明文？</h4>
+          <ol class="steps">
+            <li class="step"><h4>首段定调客观介绍 <a class="p-pill" href="#p-1">P1</a></h4><p>第1段直接 introduces 了 human-vehicle interaction research 和 self-driving cars 的 misuse issue，没有 express 作者的 stance 或 attitude，只是 presenting facts 和 background information。这种 objective introduction 是 expository writing 的典型 opening，不同于 argumentative essay 会在开头 state a clear position，也不同于 news report 会用 lead paragraph 强调 newsworthy event。</p></li>
+            <li class="step"><h4>多维度分层说明 <a class="p-pill" href="#p-2">P2</a><a class="p-pill" href="#p-3">P3</a><a class="p-pill" href="#p-4">P4</a></h4><p>第2段 discusses EULAs 这个 solution 及其 limitations，第3段 explains safety risks 这个 underlying issue，第4段 addresses warning fatigue 和 legal liability concerns，每段都在 elaborate 不同的 dimension。这种 multi-faceted explanation structure 是 expository writing 的 hallmark。议论文会用 paragraphs 来 present arguments 和 counterarguments 支持 thesis，新闻报道会按 inverted pyramid 把 most important information 放前面。</p></li>
+            <li class="step"><h4>全程保持客观中立 <a class="p-pill" href="#p-1">P1</a><a class="p-pill" href="#p-2">P2</a><a class="p-pill" href="#p-3">P3</a><a class="p-pill" href="#p-4">P4</a><a class="p-pill" href="#p-5">P5</a></h4><p>整篇文章 presents challenges 和 concerns about self-driving cars（EULAs ineffective、safety risks、warning fatigue、legal liability），但 tone 始终是 analytical and informative 而非 persuasive。没有 direct calls to action 或 strong value judgments，只是 laying out facts 和 considerations。这种 detached presentation 区别于议论文的 persuasive tone（应该怎么做）和新闻报道的 urgent tone（刚发生了什么）。</p></li>
+            <li class="step"><h4>总结承认复杂性 <a class="p-pill" href="#p-5">P5</a></h4><p>第5段提出 driver training 作为 potential solution，但最后用 the road forward...is not going to be a smooth ride 来 acknowledge 问题的 complexity，这是 reflective summary 而非 strong conclusion。没有 urge readers to act 也没有 report latest developments，只是 synthesizing 前文的 multiple concerns into a final observation。这种 open-ended、contemplative ending 是 expository writing 的特征。</p></li>
+            <li class="step"><h4>综合验证体裁特征 <a class="p-pill" href="#p-1">P1</a><a class="p-pill" href="#p-2">P2</a><a class="p-pill" href="#p-3">P3</a><a class="p-pill" href="#p-4">P4</a><a class="p-pill" href="#p-5">P5</a></h4><p>这篇文章满足所有 expository markers：第1段客观 introduces topic，第2段-4 从 legal、safety、human factors 等 angles systematically explain challenges，全文 maintains neutral analytical tone，第5段以 open-ended reflection 收尾。没有 argumentative essay 的 thesis-driven structure 和 persuasive language，也没有 news report 的 event-centered narrative 和 timeliness focus。是典型的 informational expository text。</p></li>
+          </ol>
+      </div>
+      <div class="genre-block">
+        <h4 class="genre-q">哪些词暴露了说明文体裁？</h4>
+          <ul class="marks">
+            <li class="mark"><b lang="en">systems designed to automate driving</b><a class="p-pill" href="#p-1">P1</a><span class="mtype">说明对象定义解释词</span><span class="mkin">同类：self-driving cars end-user license agreements (EULAs) terms and conditions software products human-vehicle interaction</span></li>
+            <li class="mark"><b lang="en">what these systems can and cannot do</b><a class="p-pill" href="#p-1">P1</a><span class="mtype">事物属性功能描述词</span><span class="mkin">同类：system capabilities and limitations how to use the vehicles appropriately the nature of the requests system malfunction operating a car</span></li>
+            <li class="mark"><b lang="en">A recent study tackles the issue</b><a class="p-pill" href="#p-1">P1</a><span class="mtype">说明顺序与例证词</span><span class="mkin">同类：A recent study tackles Recent evidence points to One solution suggested A 2017 study shows For example</span></li>
+            <li class="mark"><b lang="en">similar to the terms and conditions</b><a class="p-pill" href="#p-2">P2</a><span class="mtype">说明顺序与例证词</span><span class="mkin">同类：similar to For example unlike using a smartphone app such as like</span></li>
+            <li class="mark"><b lang="en">The issue is that</b><a class="p-pill" href="#p-3">P3</a><span class="mtype">说明顺序与例证词</span><span class="mkin">同类：The problem is The challenge lies in The concern is The key point is The fact is that</span></li>
+            <li class="mark"><b lang="en">causes for concern</b><a class="p-pill" href="#p-4">P4</a><span class="mtype">事物属性功能描述词</span><span class="mkin">同类：limitations and concerns serious safety risks implications outcomes legal liability</span></li>
+            <li class="mark"><b lang="en">can help ensure that</b><a class="p-pill" href="#p-5">P5</a><span class="mtype">事物属性功能描述词</span><span class="mkin">同类：needs to occur is not going to should legally do to ensure designed to automate can and cannot do</span></li>
+          </ul>
+      </div>
+      </div>
+      <details class="fold">
+        <summary>修辞手法<span class="fold__count">5 处</span></summary>
+        <div class="fold__body"><div class="cards-2">
+          <div class="mini">
+            <h4>列数字 <a class="p-pill" href="#p-2">P2</a></h4>
+            <p>文章在第2段中通过 specific percentages 来揭示 EULA 的实际效果：91% of people 不读就同意，young people 中这个比例更是高达 97%。这些 precise numbers 不是随意的装饰，而是用 quantitative evidence 来支撑主旨中关于 current consent methods 存在 limitations 的核心论点。数字的 stark contrast（91% vs. 97%）还暗示了 younger demographics 可能面临更大的 risk，让读者对 EULA approach 的 inadequacy 产生更直观的认知。</p>
+            <p><span class="lbl">信号词</span>91 percent 97 percent 2017 study shows shows percent statistics data reveals findings indicate numbers demonstrate</p>
+            <p><span class="lbl">仿写</span>当你需要 demonstrate 某个 problem 的 seriousness 时，问自己：能否找到 statistical evidence 来替代 general statements？比如与其说 &#x27;many users ignore warnings&#x27;，不如说 &#x27;78% of surveyed users reported dismissing safety alerts&#x27;。模版可以是：&#x27;Research shows [具体百分比/数量] of [群体] [行为/现象]，而 [对比群体] 中这一比例为 [对比数字]&#x27;。关键是让数字 serve your central argument，而不是 decorative elements。</p>
+          </div>
+          <div class="mini">
+            <h4>举例子 <a class="p-pill" href="#p-4">P4</a></h4>
+            <p>第4段用 &#x27;For example&#x27; 引出两个 specific scenarios：driver 因为 continuous warnings 而产生 annoyance 选择 ignore messages，或者 in-motion messages 造成 distraction。这两个 concrete instances 不是 random illustrations，而是精准服务于文章主旨中 concerns about system misuse 的论证。通过 tangible situations，作者让 abstract concepts like &#x27;warning fatigue&#x27; 和 &#x27;distracted driving&#x27; 变得 vivid and relatable，帮助读者理解为什么 even consent mechanisms 也无法 fully protect automakers from liability。</p>
+            <p><span class="lbl">信号词</span>For example For instance such as consider take the case of to illustrate a case in point specifically in particular</p>
+            <p><span class="lbl">仿写</span>思考你的 main point 时问：能否想出一个 typical scenario 来 embody 这个观点？举例时遵循 &#x27;signal + scenario + implication&#x27; 的结构。比如要说明 interface design 的重要性，可以写：&#x27;For instance, when a user encounters an error message filled with technical jargon, they may abandon the task entirely rather than seek help&#x27;。模版：&#x27;For example/instance, [具体场景描述], [可能导致的结果/问题]&#x27;。关键是让 example 成为 argument 的 bridge，而非 digression。</p>
+          </div>
+          <div class="mini">
+            <h4>作诠释 <a class="p-pill" href="#p-3">P3</a></h4>
+            <p>第3段中 &#x27;The issue is that, unlike using a smartphone app, operating a car has serious safety risks&#x27; 这句通过 clarification 来 unpack 为什么 car automation 不能 simply adopt software industry 的 consent practices。这个 interpretive statement 不是在 define 或 compare，而是在 explain the underlying reason behind 前文提到的 EULA approach 的 inadequacy。它 bridges 前面关于 EULAs 的讨论和后面关于 safety concerns 的论述，让读者理解 consent mechanisms 必须 account for high-stakes nature of driving，这直接支撑文章主旨中关于 ensuring proper use 的 challenges。</p>
+            <p><span class="lbl">信号词</span>The issue is that This means In other words What this implies The point is Essentially Put differently The significance lies in This suggests</p>
+            <p><span class="lbl">仿写</span>当你需要 deepen understanding 而非 simply state facts 时，用诠释。问自己：这个 point 的 underlying significance 是什么？模版可以是：&#x27;The issue/point/key is that [解释性陈述]&#x27; 或 &#x27;This means/implies [阐释内容]&#x27;。比如说明 AI limitations，与其只说 &#x27;AI cannot understand context&#x27;，不如写：&#x27;The issue is that AI processes language statistically, which means it can miss nuances that humans grasp intuitively&#x27;。关键是 unpack implications 而不是 repeat surface information。</p>
+          </div>
+          <div class="mini">
+            <h4>引资料 <a class="p-pill" href="#p-1">P1</a><a class="p-pill" href="#p-2">P2</a><a class="p-pill" href="#p-5">P5</a></h4>
+            <p>文章在第1段中用 &#x27;Recent evidence points to&#x27; 和 &#x27;A recent study tackles&#x27;，在第2段中引用 &#x27;A 2017 study shows&#x27;，在第5段中提到 &#x27;Recent evidence shows&#x27;。这些 authoritative sources 不是 ornamental citations，而是为文章主旨中关于 driver understanding limitations 和 consent method inadequacy 的论证提供 empirical foundation。通过 referencing research findings，作者把 arguments 建立在 scholarly evidence 之上，让关于 self-driving cars 的 challenges 的论述具备 credibility 和 academic rigor。</p>
+            <p><span class="lbl">信号词</span>Recent evidence A recent study A 2017 study shows research shows studies indicate according to findings suggest evidence points to data from experts argue scholars note</p>
+            <p><span class="lbl">仿写</span>选择 citations 时问：这个 source 能否 directly support my specific claim？引用格式遵循 &#x27;attribution + finding&#x27; 结构。模版：&#x27;[时间/来源] + [study/research/evidence] + [动词 shows/indicates/reveals] + [具体发现]&#x27;。比如：&#x27;A 2023 survey conducted by X Institute reveals that 68% of developers struggle with legacy code maintenance&#x27;。避免 vague references like &#x27;studies show&#x27;，要 provide temporal context（recent, 2017）或 source type（study, evidence）来增加 specificity。关键是让引用 serve as evidence，not just name-dropping。</p>
+          </div>
+          <div class="mini">
+            <h4>作比较 <a class="p-pill" href="#p-3">P3</a></h4>
+            <p>第3段中 &#x27;unlike using a smartphone app, operating a car has serious safety risks&#x27; 通过 explicit contrast 来 highlight 为什么 automotive consent mechanisms 不能 mirror software industry practices。这个 comparison 不是简单的 juxtaposition，而是通过 contrasting stakes（convenience vs. safety）来 explain 为什么 current approaches like EULAs 是 inadequate。这直接 supports 文章主旨中 limitations of current consent methods 的论点，通过 showing what makes cars different，作者 justifies 为什么需要 more robust solutions。</p>
+            <p><span class="lbl">信号词</span>unlike in contrast to whereas while compared to as opposed to different from rather than on the other hand conversely</p>
+            <p><span class="lbl">仿写</span>使用比较时问：哪个 reference point 能最有效地 illuminate my subject？用 contrast markers 如 &#x27;unlike&#x27;, &#x27;whereas&#x27;, &#x27;in contrast to&#x27; 来建立 comparison framework。模版：&#x27;Unlike [对比对象], [主题对象] [关键差异]&#x27; 或 &#x27;While [X] does A, [Y] does B&#x27;。比如说明 serverless architecture：&#x27;Unlike traditional server setups that require constant maintenance, serverless functions scale automatically and charge only for actual usage&#x27;。关键是确保 comparison 不是 superficial pairing，而是 reveals meaningful distinctions 来 advance your argument。</p>
+          </div>
+        </div></div>
+      </details>
+      <details class="fold">
+        <summary>言外之意<span class="fold__count">5 处</span></summary>
+        <div class="fold__body"><div class="cards-2">
+          <div class="mini">
+            <h4>自动驾驶系统远未成熟可靠 <a class="p-pill" href="#p-1">P1</a></h4>
+            <blockquote lang="en">even systems designed to automate driving are far from being error-proof</blockquote>
+            <p><span class="lbl">信号</span>模糊限制语 far from hardly scarcely barely less than ideal not quite nowhere near</p>
+            <p><span class="lbl">解读</span>作者通过 far from error-proof 这个 understatement 实际在 signal 一个 fundamental problem：current autonomous systems 存在 serious reliability issues。这个 implication 为全文的 legal and safety concerns 奠定了 foundational premise，justify 了后续讨论 driver understanding 和 liability protection 的 necessity。它对 main thesis 的 value 在于建立了 the urgency：既然系统本身 unreliable，那么 ensuring proper use through understanding 就变得 critically important</p>
+          </div>
+          <div class="mini">
+            <h4>用户协议方案存在根本缺陷 <a class="p-pill" href="#p-2">P2</a></h4>
+            <blockquote lang="en">One solution suggested in the study involves requiring buyers to sign end-user license agreements (EULAs)... But this is far from ideal.</blockquote>
+            <p><span class="lbl">信号</span>转折类 But this is far from ideal but however yet nevertheless nonetheless although</p>
+            <p><span class="lbl">解读</span>通过 But this is far from ideal 加上后续的 evidence chain（confusion、low reading rates），作者 implicitly argues that EULAs 是一个 fundamentally flawed approach。这个 implication 服务于 main thesis，因为它 demonstrates that current legal mechanisms 无法 adequately address the understanding gap。对 article&#x27;s purpose 而言，这个 critique 推动了 argumentation forward，为最后提出 driver training 这个 alternative solution 铺垫了 logical necessity</p>
+          </div>
+          <div class="mini">
+            <h4>手机应用类比凸显驾驶风险特殊性 <a class="p-pill" href="#p-3">P3</a></h4>
+            <blockquote lang="en">unlike using a smartphone app, operating a car has serious safety risks</blockquote>
+            <p><span class="lbl">信号</span>对比类 unlike in contrast to whereas while compared to as opposed to different from</p>
+            <p><span class="lbl">解读</span>通过 unlike smartphone app 这个 contrast，作者 implicitly criticizes the EULA approach 背后的 flawed assumption：treating car consent like software consent。这个 implication 强调 autonomous vehicles 需要 qualitatively different consent mechanisms 因为 stakes 更高。对 main argument 的 contribution 是 establishing a categorical distinction，说明 borrowed solutions from software industry 无法 directly transfer，reinforcing 文章对 current approaches 的 skepticism 并支撑 the need for specialized solutions like training</p>
+          </div>
+          <div class="mini">
+            <h4>法律保护措施即使实施也不够 <a class="p-pill" href="#p-4">P4</a></h4>
+            <blockquote lang="en">even if this mode of obtaining consent is to move forward, it likely won&#x27;t fully protect automakers from their legal liability</blockquote>
+            <p><span class="lbl">信号</span>让步类 even if even though although while despite in spite of granted that</p>
+            <p><span class="lbl">解读</span>Even if 这个 concession 隐含了一个 devastating critique：就算 EULAs 被 implement 了，它们仍然 fundamentally inadequate for legal protection。这个 implication 对 article&#x27;s logic 至关重要，因为它 closes the door on incremental fixes，forcing the conclusion that qualitatively different approaches（like training）are necessary。这为第五段的 solution proposal 创造了 logical inevitability，使 driver training 成为 the only viable path forward 而不只是 one option among many</p>
+          </div>
+          <div class="mini">
+            <h4>自动驾驶前景不容乐观 <a class="p-pill" href="#p-5">P5</a></h4>
+            <blockquote lang="en">the road forward for self-driving cars is not going to be a smooth ride after all</blockquote>
+            <p><span class="lbl">信号</span>委婉表达 not... after all not exactly not quite not entirely hardly scarcely less than</p>
+            <p><span class="lbl">解读</span>Not smooth ride 这个 understatement 配合 after all（表示 contrary to optimistic expectations）传递了 a sobering conclusion：autonomous vehicle deployment 面临 substantial challenges。这个 implication 作为 article&#x27;s closing，synthesizes all the problems discussed（unreliable systems, ineffective consent, legal exposure），reinforcing the main thesis that driver understanding through training 虽然 necessary，但整个 autonomous vehicle landscape 仍然 fraught with difficulties。它给读者留下一个 realistic assessment，preventing overconfidence in quick technological solutions</p>
+          </div>
+        </div></div>
+      </details>
+      <details class="fold">
+        <summary>生词推断<span class="fold__count">4 个</span></summary>
+        <div class="fold__body"><div class="cards-2">
+          <div class="mini">
+            <div class="word-head"><span class="word-en" lang="en">malfunction</span><span class="word-def">故障;失灵;运行不正常</span></div>
+            <p><span class="lbl">推断</span>现在我们把三条 clues 串起来。首先，从 word structure 看，mal- 表示 bad，function 是功能，组合起来就是 &#x27;功能不良&#x27;。其次，context 中它和 accident 并列，都是 negative outcomes。最后，从 logical relationship 分析，它是导致 legal liability 的原因，在 automotive context 中指的是系统层面的问题。所有这些 evidence 指向同一个方向。</p>
+            <span class="chip">构词+并列+因果三层分析法</span>
+          </div>
+          <div class="mini">
+            <div class="word-head"><span class="word-en" lang="en">automate</span><span class="word-def">使自动化;自动操作;自动控制</span></div>
+            <p><span class="lbl">推断</span>让我们整合这些 clues。从 morphology 看，auto-（自我）+ -ate（使动）= 使自动。从 syntactic context 看，systems 的 purpose 是 automate driving，这说明原本需要 human control 的 driving 现在由 system 处理。从 thematic context 看，whole article 围绕 self-driving technology 展开，核心就是 human-to-machine 的 control transfer。所有 evidence 共同指向：让机器自动完成原本需要人工的任务。</p>
+            <span class="chip">技术前缀+目的分析+主题验证</span>
+          </div>
+          <div class="mini">
+            <div class="word-head"><span class="word-en" lang="en">consent</span><span class="word-def">同意;准许;允诺</span></div>
+            <p><span class="lbl">推断</span>综合这些 evidence。从 verb pattern 看，&#x27;consent to do&#x27; 表示在执行某动作前的 approval。从 cross-paragraph reference 看，it equals signing agreements，是 formal approval。从 legal framework 看，it&#x27;s a prerequisite for legal responsibility，具有 binding force。这三个 layers 都指向：formal, voluntary agreement with legal implications。</p>
+            <span class="chip">搭配+互指+话语功能三维定位</span>
+          </div>
+          <div class="mini">
+            <div class="word-head"><span class="word-en" lang="en">distract</span><span class="word-def">分散注意力;使分心</span></div>
+            <p><span class="lbl">推断</span>整合所有 clues。从 word formation 看，distract 是 verb root，distraction 是 action 的 result，distracted 是 resulting state。从 parallel structure 看，它和 warning fatigue 并列，都涉及 attention 问题，但 distract 强调 attention diversion。从 safety logic 看，在 driving context 中，这种 diversion 构成 hazard，因为 driver&#x27;s attention 应该 stay focused。所以核心含义是：使注意力转移、偏离原本焦点。</p>
+            <span class="chip">词族+对比+情境构建</span>
+          </div>
+        </div></div>
+      </details>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="words">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">06</div>
+        <div class="sec-titles">
+          <div class="eyebrow">High-frequency Words · 真题高频词</div>
+          <h2>本篇出现的四级真题高频词<span class="count">70 个</span></h2>
+          <p class="desc">在本篇出现、同时也在历年四级真题中高频出现的词；标注本篇出现次数与真题句频，按出现次数排序。</p>
+        </div>
+      </div>
+      <div class="hf-grid">
+        <div class="hf" title="system">
+          <div class="hf-top"><span class="hf-en" lang="en">system</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 系统</p>
+          <p class="hf-stat">本篇 10 次 · 真题 162 句</p>
+        </div>
+        <div class="hf" title="vehicle">
+          <div class="hf-top"><span class="hf-en" lang="en">vehicle</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 交通工具</p>
+          <p class="hf-stat">本篇 7 次 · 真题 40 句</p>
+        </div>
+        <div class="hf" title="driving">
+          <div class="hf-top"><span class="hf-en" lang="en">driving</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 驾驶</p>
+          <p class="hf-stat">本篇 5 次 · 真题 29 句</p>
+        </div>
+        <div class="hf" title="likely">
+          <div class="hf-top"><span class="hf-en" lang="en">likely</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">adj. 很可能的</p>
+          <p class="hf-stat">本篇 4 次 · 真题 224 句</p>
+        </div>
+        <div class="hf" title="sign">
+          <div class="hf-top"><span class="hf-en" lang="en">sign</span><span class="hf-cefr">A1</span></div>
+          <p class="hf-gloss">n. 标志</p>
+          <p class="hf-stat">本篇 4 次 · 真题 78 句</p>
+        </div>
+        <div class="hf" title="user">
+          <div class="hf-top"><span class="hf-en" lang="en">user</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 使用者</p>
+          <p class="hf-stat">本篇 4 次 · 真题 37 句</p>
+        </div>
+        <div class="hf" title="fully">
+          <div class="hf-top"><span class="hf-en" lang="en">fully</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adv. 完全地</p>
+          <p class="hf-stat">本篇 4 次 · 真题 26 句</p>
+        </div>
+        <div class="hf" title="warning">
+          <div class="hf-top"><span class="hf-en" lang="en">warning</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 警告</p>
+          <p class="hf-stat">本篇 4 次 · 真题 25 句</p>
+        </div>
+        <div class="hf" title="legal">
+          <div class="hf-top"><span class="hf-en" lang="en">legal</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adj. 法律的</p>
+          <p class="hf-stat">本篇 4 次 · 真题 23 句</p>
+        </div>
+        <div class="hf" title="ensure">
+          <div class="hf-top"><span class="hf-en" lang="en">ensure</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">v. 确保</p>
+          <p class="hf-stat">本篇 3 次 · 真题 54 句</p>
+        </div>
+        <div class="hf" title="software">
+          <div class="hf-top"><span class="hf-en" lang="en">software</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 软件（计算机程序）</p>
+          <p class="hf-stat">本篇 3 次 · 真题 35 句</p>
+        </div>
+        <div class="hf" title="manufacturer">
+          <div class="hf-top"><span class="hf-en" lang="en">manufacturer</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">n. 制造商</p>
+          <p class="hf-stat">本篇 3 次 · 真题 34 句</p>
+        </div>
+        <div class="hf" title="issue">
+          <div class="hf-top"><span class="hf-en" lang="en">issue</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 问题</p>
+          <p class="hf-stat">本篇 2 次 · 真题 83 句</p>
+        </div>
+        <div class="hf" title="concern">
+          <div class="hf-top"><span class="hf-en" lang="en">concern</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">v. 涉及</p>
+          <p class="hf-stat">本篇 2 次 · 真题 79 句</p>
+        </div>
+        <div class="hf" title="involve">
+          <div class="hf-top"><span class="hf-en" lang="en">involve</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">v. 包含</p>
+          <p class="hf-stat">本篇 2 次 · 真题 65 句</p>
+        </div>
+        <div class="hf" title="responsibility">
+          <div class="hf-top"><span class="hf-en" lang="en">responsibility</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 责任</p>
+          <p class="hf-stat">本篇 2 次 · 真题 55 句</p>
+        </div>
+        <div class="hf" title="evidence">
+          <div class="hf-top"><span class="hf-en" lang="en">evidence</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 证据</p>
+          <p class="hf-stat">本篇 2 次 · 真题 52 句</p>
+        </div>
+        <div class="hf" title="interaction">
+          <div class="hf-top"><span class="hf-en" lang="en">interaction</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">n. 相互作用</p>
+          <p class="hf-stat">本篇 2 次 · 真题 40 句</p>
+        </div>
+        <div class="hf" title="occur">
+          <div class="hf-top"><span class="hf-en" lang="en">occur</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">v. 发生，出现</p>
+          <p class="hf-stat">本篇 2 次 · 真题 36 句</p>
+        </div>
+        <div class="hf" title="driverless">
+          <div class="hf-top"><span class="hf-en" lang="en">driverless</span><span class="hf-cefr">C1</span></div>
+          <p class="hf-gloss">adj. 无人驾驶的</p>
+          <p class="hf-stat">本篇 2 次 · 真题 24 句</p>
+        </div>
+        <div class="hf" title="automatic">
+          <div class="hf-top"><span class="hf-en" lang="en">automatic</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adj. 自动的</p>
+          <p class="hf-stat">本篇 2 次 · 真题 12 句</p>
+        </div>
+        <div class="hf" title="capability">
+          <div class="hf-top"><span class="hf-en" lang="en">capability</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">n. 能力</p>
+          <p class="hf-stat">本篇 2 次 · 真题 9 句</p>
+        </div>
+        <div class="hf" title="author">
+          <div class="hf-top"><span class="hf-en" lang="en">author</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 作者</p>
+          <p class="hf-stat">本篇 1 次 · 真题 244 句</p>
+        </div>
+        <div class="hf" title="design">
+          <div class="hf-top"><span class="hf-en" lang="en">design</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 设计</p>
+          <p class="hf-stat">本篇 1 次 · 真题 132 句</p>
+        </div>
+        <div class="hf" title="product">
+          <div class="hf-top"><span class="hf-en" lang="en">product</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 产品</p>
+          <p class="hf-stat">本篇 1 次 · 真题 128 句</p>
+        </div>
+        <div class="hf" title="risk">
+          <div class="hf-top"><span class="hf-en" lang="en">risk</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 风险</p>
+          <p class="hf-stat">本篇 1 次 · 真题 108 句</p>
+        </div>
+        <div class="hf" title="case">
+          <div class="hf-top"><span class="hf-en" lang="en">case</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 情况</p>
+          <p class="hf-stat">本篇 1 次 · 真题 89 句</p>
+        </div>
+        <div class="hf" title="expert">
+          <div class="hf-top"><span class="hf-en" lang="en">expert</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 专家</p>
+          <p class="hf-stat">本篇 1 次 · 真题 89 句</p>
+        </div>
+        <div class="hf" title="access">
+          <div class="hf-top"><span class="hf-en" lang="en">access</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 进入</p>
+          <p class="hf-stat">本篇 1 次 · 真题 83 句</p>
+        </div>
+        <div class="hf" title="factor">
+          <div class="hf-top"><span class="hf-en" lang="en">factor</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 因素</p>
+          <p class="hf-stat">本篇 1 次 · 真题 77 句</p>
+        </div>
+        <div class="hf" title="contribute">
+          <div class="hf-top"><span class="hf-en" lang="en">contribute</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">v. 捐献</p>
+          <p class="hf-stat">本篇 1 次 · 真题 74 句</p>
+        </div>
+        <div class="hf" title="suffer">
+          <div class="hf-top"><span class="hf-en" lang="en">suffer</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">v. 遭受（痛苦、疾病、损失等）</p>
+          <p class="hf-stat">本篇 1 次 · 真题 64 句</p>
+        </div>
+        <div class="hf" title="function">
+          <div class="hf-top"><span class="hf-en" lang="en">function</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 功能</p>
+          <p class="hf-stat">本篇 1 次 · 真题 46 句</p>
+        </div>
+        <div class="hf" title="further">
+          <div class="hf-top"><span class="hf-en" lang="en">further</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adv. 更远地</p>
+          <p class="hf-stat">本篇 1 次 · 真题 41 句</p>
+        </div>
+        <div class="hf" title="despite">
+          <div class="hf-top"><span class="hf-en" lang="en">despite</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">prep. 尽管</p>
+          <p class="hf-stat">本篇 1 次 · 真题 40 句</p>
+        </div>
+        <div class="hf" title="purchase">
+          <div class="hf-top"><span class="hf-en" lang="en">purchase</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">v. 购买</p>
+          <p class="hf-stat">本篇 1 次 · 真题 39 句</p>
+        </div>
+        <div class="hf" title="smartphone">
+          <div class="hf-top"><span class="hf-en" lang="en">smartphone</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 智能手机</p>
+          <p class="hf-stat">本篇 1 次 · 真题 38 句</p>
+        </div>
+        <div class="hf" title="solution">
+          <div class="hf-top"><span class="hf-en" lang="en">solution</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 解决办法</p>
+          <p class="hf-stat">本篇 1 次 · 真题 38 句</p>
+        </div>
+        <div class="hf" title="rely">
+          <div class="hf-top"><span class="hf-en" lang="en">rely</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">v. 依赖;依靠</p>
+          <p class="hf-stat">本篇 1 次 · 真题 36 句</p>
+        </div>
+        <div class="hf" title="interact">
+          <div class="hf-top"><span class="hf-en" lang="en">interact</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">v. 相互作用</p>
+          <p class="hf-stat">本篇 1 次 · 真题 35 句</p>
+        </div>
+        <div class="hf" title="protection">
+          <div class="hf-top"><span class="hf-en" lang="en">protection</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 保护</p>
+          <p class="hf-stat">本篇 1 次 · 真题 32 句</p>
+        </div>
+        <div class="hf" title="outcome">
+          <div class="hf-top"><span class="hf-en" lang="en">outcome</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">n. 结果</p>
+          <p class="hf-stat">本篇 1 次 · 真题 31 句</p>
+        </div>
+        <div class="hf" title="aware">
+          <div class="hf-top"><span class="hf-en" lang="en">aware</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">adj. 知道的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 30 句</p>
+        </div>
+        <div class="hf" title="represent">
+          <div class="hf-top"><span class="hf-en" lang="en">represent</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">v. 代表</p>
+          <p class="hf-stat">本篇 1 次 · 真题 28 句</p>
+        </div>
+        <div class="hf" title="understanding">
+          <div class="hf-top"><span class="hf-en" lang="en">understanding</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 理解;领悟</p>
+          <p class="hf-stat">本篇 1 次 · 真题 28 句</p>
+        </div>
+        <div class="hf" title="app">
+          <div class="hf-top"><span class="hf-en" lang="en">app</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 应用程序</p>
+          <p class="hf-stat">本篇 1 次 · 真题 27 句</p>
+        </div>
+        <div class="hf" title="complex">
+          <div class="hf-top"><span class="hf-en" lang="en">complex</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">adj. 复杂的，难懂的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 26 句</p>
+        </div>
+        <div class="hf" title="ignore">
+          <div class="hf-top"><span class="hf-en" lang="en">ignore</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">v. 忽视;不理睬</p>
+          <p class="hf-stat">本篇 1 次 · 真题 26 句</p>
+        </div>
+        <div class="hf" title="request">
+          <div class="hf-top"><span class="hf-en" lang="en">request</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 请求</p>
+          <p class="hf-stat">本篇 1 次 · 真题 26 句</p>
+        </div>
+        <div class="hf" title="limited">
+          <div class="hf-top"><span class="hf-en" lang="en">limited</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adj. 有限的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 23 句</p>
+        </div>
+        <div class="hf" title="ideal">
+          <div class="hf-top"><span class="hf-en" lang="en">ideal</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">adj. 理想的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 20 句</p>
+        </div>
+        <div class="hf" title="error">
+          <div class="hf-top"><span class="hf-en" lang="en">error</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 错误</p>
+          <p class="hf-stat">本篇 1 次 · 真题 18 句</p>
+        </div>
+        <div class="hf" title="implication">
+          <div class="hf-top"><span class="hf-en" lang="en">implication</span><span class="hf-cefr">C1</span></div>
+          <p class="hf-gloss">n. 可能的影响或结果</p>
+          <p class="hf-stat">本篇 1 次 · 真题 18 句</p>
+        </div>
+        <div class="hf" title="immune">
+          <div class="hf-top"><span class="hf-en" lang="en">immune</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">adj. 有免疫力的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 17 句</p>
+        </div>
+        <div class="hf" title="properly">
+          <div class="hf-top"><span class="hf-en" lang="en">properly</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adv. 正确地</p>
+          <p class="hf-stat">本篇 1 次 · 真题 16 句</p>
+        </div>
+        <div class="hf" title="operate">
+          <div class="hf-top"><span class="hf-en" lang="en">operate</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">v. 运转</p>
+          <p class="hf-stat">本篇 1 次 · 真题 15 句</p>
+        </div>
+        <div class="hf" title="unlike">
+          <div class="hf-top"><span class="hf-en" lang="en">unlike</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">prep. 不像</p>
+          <p class="hf-stat">本篇 1 次 · 真题 15 句</p>
+        </div>
+        <div class="hf" title="guarantee">
+          <div class="hf-top"><span class="hf-en" lang="en">guarantee</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">n. 保证</p>
+          <p class="hf-stat">本篇 1 次 · 真题 14 句</p>
+        </div>
+        <div class="hf" title="cheating">
+          <div class="hf-top"><span class="hf-en" lang="en">cheating</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 作弊</p>
+          <p class="hf-stat">本篇 1 次 · 真题 13 句</p>
+        </div>
+        <div class="hf" title="distraction">
+          <div class="hf-top"><span class="hf-en" lang="en">distraction</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">n. 分心</p>
+          <p class="hf-stat">本篇 1 次 · 真题 13 句</p>
+        </div>
+        <div class="hf" title="facilitate">
+          <div class="hf-top"><span class="hf-en" lang="en">facilitate</span><span class="hf-cefr">C1</span></div>
+          <p class="hf-gloss">v. 促进</p>
+          <p class="hf-stat">本篇 1 次 · 真题 13 句</p>
+        </div>
+        <div class="hf" title="adequate">
+          <div class="hf-top"><span class="hf-en" lang="en">adequate</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">adj. 足够的，充分的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 12 句</p>
+        </div>
+        <div class="hf" title="confusion">
+          <div class="hf-top"><span class="hf-en" lang="en">confusion</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">n. 困惑</p>
+          <p class="hf-stat">本篇 1 次 · 真题 12 句</p>
+        </div>
+        <div class="hf" title="tackle">
+          <div class="hf-top"><span class="hf-en" lang="en">tackle</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">v. 处理</p>
+          <p class="hf-stat">本篇 1 次 · 真题 12 句</p>
+        </div>
+        <div class="hf" title="interpret">
+          <div class="hf-top"><span class="hf-en" lang="en">interpret</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">v. 解释</p>
+          <p class="hf-stat">本篇 1 次 · 真题 11 句</p>
+        </div>
+        <div class="hf" title="alike">
+          <div class="hf-top"><span class="hf-en" lang="en">alike</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adj. 相似的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 10 句</p>
+        </div>
+        <div class="hf" title="mechanism">
+          <div class="hf-top"><span class="hf-en" lang="en">mechanism</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">n. 机制</p>
+          <p class="hf-stat">本篇 1 次 · 真题 10 句</p>
+        </div>
+        <div class="hf" title="obtain">
+          <div class="hf-top"><span class="hf-en" lang="en">obtain</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">v. 获得</p>
+          <p class="hf-stat">本篇 1 次 · 真题 9 句</p>
+        </div>
+        <div class="hf" title="bother">
+          <div class="hf-top"><span class="hf-en" lang="en">bother</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">v. 打扰;烦扰</p>
+          <p class="hf-stat">本篇 1 次 · 真题 8 句</p>
+        </div>
+        <div class="hf" title="continuous">
+          <div class="hf-top"><span class="hf-en" lang="en">continuous</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">adj. 连续不断的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 8 句</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+  <footer class="footer">
+    <div class="wrap">
+      <p><strong>数据来源</strong>　懒笔记 · 英语四级阅读理解真题在线读（english-exam.lazynote.cn）。原文、逐段翻译、题目解析与精读方法均整理自该站公开页面，仅供个人学习使用，版权归原考试机构及原站点所有。</p>
+      <div class="links">
+        <a href="https://english-exam.lazynote.cn/cet4/articles/2024-12-3/part3-section-c-1/" target="_blank" rel="noopener">原文精读页 ↗</a>
+        <a href="https://english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-c-1/" target="_blank" rel="noopener">题目解析页 ↗</a>
+        <a href="./00-总目录.html">← 返回总目录</a>
+        <a class="site-link" href="https://sz-xhg.com" target="_blank" rel="noopener">官网 sz-xhg.com ↗</a>
+      </div>
+      <p>整理日期：2026-12-20 · 本合集第 23 / 56 篇</p>
+    </div>
+  </footer>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script>
+// ===== CET-4 精读手册 · 交互脚本（原生 JS，无依赖） =====
+(function () {
+  'use strict';
+
+  // 阅读进度条
+  var bar = document.querySelector('.progress');
+  var toTop = document.querySelector('.to-top');
+  function onScroll() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var y = window.scrollY || h.scrollTop;
+    if (bar) bar.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+    if (toTop) toTop.classList.toggle('show', y > 700);
+    // 当前章节高亮
+    var links = document.querySelectorAll('.topnav a');
+    var cur = '';
+    links.forEach(function (a) {
+      var id = a.getAttribute('href');
+      if (id && id.charAt(0) === '#') {
+        var el = document.querySelector(id);
+        if (el && el.getBoundingClientRect().top <= 130) cur = id;
+      }
+    });
+    links.forEach(function (a) {
+      a.classList.toggle('is-active', a.getAttribute('href') === cur);
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  if (toTop) {
+    toTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  // 双语 / 仅英文 切换
+  var segBtns = document.querySelectorAll('.seg [data-mode]');
+  segBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var mode = btn.getAttribute('data-mode');
+      document.body.classList.toggle('only-en', mode === 'en');
+      segBtns.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b === btn));
+      });
+    });
+  });
+
+  // 题目自测
+  document.querySelectorAll('.q-card').forEach(function (card) {
+    var answer = (card.getAttribute('data-answer') || '').trim().toUpperCase();
+    var feedback = card.querySelector('.q-feedback');
+    var opts = card.querySelectorAll('.opt');
+    opts.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        if (card.classList.contains('solved')) return;
+        var letter = (btn.getAttribute('data-letter') || '').trim().toUpperCase();
+        if (letter === answer) {
+          btn.classList.add('correct');
+          card.classList.add('solved');
+          if (feedback) {
+            feedback.textContent = '回答正确 · 答案 ' + answer;
+            feedback.className = 'q-feedback ok';
+          }
+        } else {
+          btn.classList.add('wrong');
+          btn.disabled = true;
+          btn.setAttribute('aria-disabled', 'true');
+          if (feedback) {
+            feedback.textContent = '不对，再想想（已排除所选干扰项）';
+            feedback.className = 'q-feedback bad';
+          }
+        }
+      });
+    });
+    // 展开 / 收起解析
+    var toggle = card.querySelector('.btn-analysis');
+    var panel = card.querySelector('.analysis');
+    if (toggle && panel) {
+      toggle.addEventListener('click', function () {
+        var open = panel.hasAttribute('hidden');
+        if (open) panel.removeAttribute('hidden');
+        else panel.setAttribute('hidden', '');
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.textContent = open ? '收起答案解析' : '查看答案解析';
+      });
+    }
+  });
+
+  // 一键展开 / 收起全部解析
+  var allBtn = document.querySelector('[data-toggle-all]');
+  if (allBtn) {
+    allBtn.addEventListener('click', function () {
+      var panels = Array.prototype.slice.call(document.querySelectorAll('.q-card .analysis'));
+      var shouldOpen = panels.some(function (p) { return p.hasAttribute('hidden'); });
+      panels.forEach(function (p) {
+        var card = p.closest('.q-card');
+        var btn = card ? card.querySelector('.btn-analysis') : null;
+        if (shouldOpen) p.removeAttribute('hidden');
+        else p.setAttribute('hidden', '');
+        if (btn) {
+          btn.setAttribute('aria-expanded', String(shouldOpen));
+          btn.textContent = shouldOpen ? '收起答案解析' : '查看答案解析';
+        }
+      });
+      allBtn.textContent = shouldOpen ? '收起全部解析' : '展开全部解析';
+    });
+  }
+
+  // 打印前自动展开全部折叠内容
+  window.addEventListener('beforeprint', function () {
+    document.querySelectorAll('details').forEach(function (d) { d.open = true; });
+    document.querySelectorAll('.q-card .analysis[hidden]').forEach(function (p) { p.removeAttribute('hidden'); });
+  });
+})();
+</script>
+</body>
+</html>

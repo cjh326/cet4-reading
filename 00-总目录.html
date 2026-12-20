@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四级阅读精读合集 · 2022–2026（56 篇）</title>
+<style>
+/* ============ CET-4 精读手册 · 内置样式 ============ */
+:root{
+  --bg:#f5f2ea;
+  --surface:#ffffff;
+  --surface-soft:#faf8f3;
+  --ink:#1e2630;
+  --ink-soft:#4a5563;
+  --muted:#7c8595;
+  --line:#e6dfd1;
+  --line-soft:#efe9dd;
+  --accent:#0e6f66;
+  --accent-strong:#0a564f;
+  --accent-soft:#e7f3f0;
+  --accent-tint:#f1f8f6;
+  --amber:#a85a12;
+  --amber-soft:#fbf1e2;
+  --ok:#177245;
+  --ok-soft:#eaf6ee;
+  --bad:#b42318;
+  --bad-soft:#fdf0ee;
+  --radius:16px;
+  --shadow:0 1px 2px rgba(30,38,48,.04), 0 14px 34px -22px rgba(30,38,48,.22);
+  --sans:"Segoe UI",-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  --serif:Georgia,"Iowan Old Style","Palatino Linotype","Book Antiqua","Times New Roman","Songti SC",serif;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(circle at 12% -4%, rgba(14,111,102,.075), transparent 38%),
+    radial-gradient(circle at 92% 4%, rgba(168,90,18,.06), transparent 34%);
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+}
+::selection{background:#bfe3dc;color:#0a3d38}
+a{color:var(--accent-strong);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+.wrap{width:min(100% - 40px, 980px);margin-inline:auto}
+
+/* 顶部进度条 */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),#43a99b);z-index:60;transition:width .08s linear}
+
+/* 顶部导航 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,242,234,.86);
+  backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);
+  border-bottom:1px solid rgba(230,223,209,.9);
+}
+.topbar__inner{display:flex;align-items:center;gap:18px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.02em;color:var(--ink);white-space:nowrap;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand__mark{
+  display:inline-grid;place-items:center;height:28px;padding:0 9px;border-radius:8px;
+  background:var(--accent);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.08em;
+}
+.brand__sub{font-weight:500;color:var(--muted);font-size:.86rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:34vw}
+.topnav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.topnav::-webkit-scrollbar{display:none}
+.topnav a{
+  color:var(--ink-soft);font-size:.86rem;padding:6px 10px;border-radius:999px;white-space:nowrap;
+}
+.topnav a:hover{background:var(--accent-soft);color:var(--accent-strong);text-decoration:none}
+.topnav a.is-active{background:var(--accent-soft);color:var(--accent-strong);font-weight:600}
+.topnav a.ext{margin-left:6px;color:var(--accent-strong);font-weight:700;border:1px solid #b9d6d0;background:rgba(255,255,255,.6)}
+.topnav a.ext:hover{background:var(--accent-soft);border-color:#8fc3b9}
+.hero__site{
+  display:inline-flex;align-items:center;gap:6px;margin:16px 0 0;font-size:.9rem;color:var(--ink-soft);
+  background:rgba(255,255,255,.65);border:1px dashed #b9d6d0;border-radius:999px;padding:6px 16px;
+}
+.hero__site a{color:var(--accent-strong);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.hero__site a:hover{color:#0a5a53}
+
+/* 头部 */
+.hero{padding:54px 0 26px}
+.hero__kicker{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-strong);font-weight:700}
+.hero__kicker .dot{width:5px;height:5px;border-radius:50%;background:#c7b89f;display:inline-block}
+.hero__kicker .plain{letter-spacing:.02em;text-transform:none;color:var(--ink-soft);font-weight:600}
+.hero h1{
+  font-family:var(--serif);font-weight:700;letter-spacing:-.012em;
+  font-size:clamp(1.8rem,3.9vw,2.85rem);line-height:1.2;margin:18px 0 14px;color:#17202a;
+  max-width:22em;
+}
+.hero__untitled{
+  display:inline-flex;align-items:center;gap:6px;margin:-4px 0 14px;
+  font-size:.8rem;color:#7a5a1f;background:#fbf1d9;border:1px solid #ecd9a8;
+  padding:4px 12px;border-radius:999px;
+}
+.hero__source{
+  margin:0 0 22px;color:var(--ink-soft);font-size:.94rem;max-width:48em;
+  padding-left:14px;border-left:3px solid #d8ccb6;
+}
+.hero__source b{color:var(--ink)}
+.meta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:10px}
+.meta{
+  background:rgba(255,255,255,.7);border:1px solid var(--line);border-radius:12px;padding:10px 14px;
+}
+.meta .k{display:block;font-size:.72rem;letter-spacing:.08em;color:var(--muted);margin-bottom:2px}
+.meta .v{display:block;font-weight:700;font-size:.98rem;color:var(--ink);line-height:1.4}
+.meta .v.eng{font-family:var(--serif)}
+.hero__types{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;padding:4px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink-soft)}
+.tag b{color:var(--accent-strong);font-weight:700}
+.tag--accent{background:var(--accent-soft);border-color:#cfe6e1;color:var(--accent-strong)}
+
+/* 章节 */
+.section{padding:34px 0 8px;scroll-margin-top:70px}
+.sec-head{display:flex;gap:16px;align-items:flex-start;margin-bottom:18px}
+.sec-num{font-family:var(--serif);font-size:2.3rem;line-height:1;font-weight:700;color:#cbbfa9;min-width:52px;padding-top:2px}
+.sec-titles h2{margin:0;font-size:1.42rem;line-height:1.35;letter-spacing:-.005em}
+.sec-titles .eyebrow{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:4px}
+.sec-titles .desc{margin:6px 0 0;color:var(--muted);font-size:.92rem}
+.count{display:inline-block;margin-left:8px;font-size:.78rem;font-weight:600;color:var(--accent-strong);background:var(--accent-soft);padding:1px 9px;border-radius:999px;vertical-align:2px}
+
+/* 卡片 */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* ===== 原文 ===== */
+.passage-card{padding:8px 30px 14px}
+.passage-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 10px;border-bottom:1px solid var(--line-soft);flex-wrap:wrap}
+.seg{display:inline-flex;background:#efe9dd;border-radius:999px;padding:3px;gap:2px}
+.seg button{
+  border:0;background:transparent;font:inherit;font-size:.83rem;padding:5px 14px;border-radius:999px;cursor:pointer;color:var(--ink-soft);
+}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--accent-strong);font-weight:700;box-shadow:0 1px 3px rgba(30,38,48,.12)}
+.passage-tip{font-size:.82rem;color:var(--muted)}
+.para{display:grid;grid-template-columns:46px 1fr;gap:16px;padding:22px 0;border-bottom:1px dashed var(--line);scroll-margin-top:86px;border-radius:8px;transition:background .25s}
+.para:last-child{border-bottom:0}
+.para:target{background:#fff6e2;box-shadow:0 0 0 10px #fff6e2}
+.para-no{
+  display:inline-grid;place-items:center;height:28px;margin-top:5px;border-radius:8px;
+  font-family:var(--mono);font-size:.78rem;font-weight:700;color:var(--accent-strong);
+  background:var(--accent-soft);border:1px solid #cfe6e1;letter-spacing:.02em;
+}
+.para-en{margin:0;font-family:var(--serif);font-size:1.13rem;line-height:1.92;color:#18212b;letter-spacing:.002em}
+.para-zh{
+  margin:12px 0 0;padding-left:14px;border-left:2px solid #ddd2be;
+  color:#66707f;font-size:.95rem;line-height:1.9;
+}
+.only-en .para-zh{display:none}
+
+/* ===== 题目自测 ===== */
+.quiz-tools{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.quiz-tools .hint{margin:0;color:var(--muted);font-size:.9rem}
+.btn{
+  font:inherit;font-size:.86rem;font-weight:600;padding:7px 16px;border-radius:999px;cursor:pointer;
+  border:1px solid #cfc4ae;background:var(--surface);color:var(--ink-soft);transition:all .18s;
+}
+.btn:hover{border-color:var(--accent);color:var(--accent-strong);background:var(--accent-tint)}
+.q-card{padding:26px 28px 22px;margin-bottom:18px;transition:border-color .2s}
+.q-card.solved{border-color:#bfe0cf}
+.q-head{display:flex;gap:16px;align-items:flex-start}
+.q-no{
+  flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;
+  background:var(--accent);color:#fff;font-family:var(--serif);font-size:1.02rem;font-weight:700;letter-spacing:.01em;
+  box-shadow:0 4px 12px -6px rgba(14,111,102,.6);
+}
+.q-stem{margin:6px 0 0;font-family:var(--serif);font-size:1.12rem;line-height:1.65;font-weight:700;color:#17202a}
+.q-stem-zh{margin:6px 0 0;color:var(--muted);font-size:.9rem}
+.q-options{display:grid;gap:9px;margin-top:18px}
+.opt{
+  display:flex;align-items:flex-start;gap:12px;width:100%;text-align:left;cursor:pointer;
+  font:inherit;font-size:.99rem;line-height:1.55;color:var(--ink);
+  padding:12px 15px;border-radius:12px;border:1px solid #e4ddcf;background:var(--surface-soft);
+  transition:border-color .16s, background .16s, transform .12s;
+}
+.opt:hover:not(:disabled){border-color:#8cc7be;background:var(--accent-tint)}
+.opt:active:not(:disabled){transform:scale(.997)}
+.opt:disabled{cursor:default}
+.opt-letter{
+  flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:8px;margin-top:1px;
+  font-family:var(--serif);font-size:.86rem;font-weight:700;background:#ece5d8;color:var(--ink-soft);
+}
+.opt-text{flex:1;font-family:var(--serif);font-size:1.01rem}
+.opt-mark{flex:none;font-size:.9rem;font-weight:700;margin-top:2px}
+.opt.correct{border-color:#7fc09a;background:var(--ok-soft)}
+.opt.correct .opt-letter{background:var(--ok);color:#fff}
+.opt.correct .opt-mark::after{content:"✓";color:var(--ok)}
+.opt.wrong{border-color:#e3a8a1;background:var(--bad-soft);opacity:.82}
+.opt.wrong .opt-letter{background:var(--bad);color:#fff}
+.opt.wrong .opt-mark::after{content:"✕";color:var(--bad)}
+.opt.wrong .opt-text{text-decoration:line-through;text-decoration-color:rgba(180,35,24,.45)}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.opt.wrong{animation:shake .22s ease}
+.q-actions{display:flex;align-items:center;gap:14px;margin-top:16px;flex-wrap:wrap}
+.btn-analysis{
+  font:inherit;font-size:.86rem;font-weight:700;padding:7px 16px;border-radius:999px;cursor:pointer;
+  border:1px solid #b8d8d2;background:var(--accent-soft);color:var(--accent-strong);
+}
+.btn-analysis:hover{background:#d8ece8}
+.q-feedback{font-size:.88rem;font-weight:600}
+.q-feedback.ok{color:var(--ok)}
+.q-feedback.bad{color:var(--bad)}
+.analysis{margin-top:18px;border:1px solid #e8e0d1;background:#f9f6ef;border-radius:14px;padding:20px 22px 18px}
+.ans-banner{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid #e8e0d1}
+.ans-banner .lab{font-size:.76rem;letter-spacing:.12em;color:var(--muted);font-weight:700}
+.ans-banner .ans{
+  display:inline-grid;place-items:center;min-width:38px;height:38px;padding:0 10px;border-radius:10px;
+  background:var(--accent);color:#fff;font-family:var(--serif);font-size:1.2rem;font-weight:700;
+}
+.ans-banner .qtype{font-size:.84rem;font-weight:700;color:var(--amber);background:var(--amber-soft);padding:3px 11px;border-radius:999px}
+.ans-banner .na{font-size:.82rem;color:var(--muted)}
+.ana-row{display:grid;grid-template-columns:72px 1fr;gap:14px;padding:13px 0;border-bottom:1px dashed #e6ddcc}
+.ana-row:last-child{border-bottom:0;padding-bottom:2px}
+.ana-row dt{font-size:.78rem;font-weight:800;color:var(--accent-strong);letter-spacing:.06em;padding-top:3px}
+.ana-row dt::before{content:"【";color:#b9ad97;font-weight:400}
+.ana-row dt::after{content:"】";color:#b9ad97;font-weight:400}
+.ana-row dd{margin:0;font-size:.94rem;color:var(--ink-soft);line-height:1.8}
+.locate{display:grid;gap:6px}
+.locate + .locate{margin-top:10px;padding-top:10px;border-top:1px dotted #e2d8c5}
+.locate-en{margin:0;font-family:var(--serif);font-size:.99rem;color:#1f2a36;line-height:1.75}
+.locate-zh{margin:0;font-size:.88rem;color:#75808f}
+.p-pill{
+  display:inline-grid;place-items:center;height:22px;padding:0 8px;margin-right:8px;border-radius:6px;
+  font-family:var(--mono);font-size:.74rem;font-weight:700;background:var(--accent-soft);color:var(--accent-strong);border:1px solid #cfe6e1;vertical-align:2px;
+}
+a.p-pill:hover{background:#d5ebe6;text-decoration:none}
+.verdicts{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.verdict{border:1px solid #e4dbca;border-radius:11px;padding:11px 14px;background:#fffdf9}
+.verdict.ok{border-color:#9fd0b3;background:var(--ok-soft)}
+.v-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.v-letter{font-family:var(--serif);font-weight:700;color:var(--ink)}
+.v-flag{font-size:.74rem;font-weight:700;padding:1px 8px;border-radius:999px;background:#efe5d3;color:#7a5a2c}
+.verdict.ok .v-flag{background:#cfe9d9;color:var(--ok)}
+.v-note{margin:2px 0 0;font-size:.9rem;line-height:1.75;color:var(--ink-soft)}
+.pairs{display:grid;gap:5px;margin:8px 0 6px}
+.pair{display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:.86rem}
+.pair-orig{font-family:var(--serif);background:#fff;border:1px solid #d6e7df;padding:2px 8px;border-radius:6px;color:#1d3b34}
+.pair-arrow{color:var(--accent);font-weight:700}
+.pair-opt{font-family:var(--serif);background:#fff;border:1px solid #e2d7c2;padding:2px 8px;border-radius:6px;color:#4a3a1f}
+.opt-zh{margin-top:10px;padding:12px 14px;background:#fffdf8;border:1px dashed #e0d4bd;border-radius:10px}
+.opt-zh h4{margin:0 0 6px;font-size:.78rem;letter-spacing:.08em;color:var(--muted);font-weight:700}
+.opt-zh ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.opt-zh li{font-size:.88rem;color:var(--ink-soft)}
+.opt-zh b{color:var(--accent-strong);font-family:var(--serif);margin-right:6px}
+
+/* ===== 逐段精读 ===== */
+.notes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.note-card{padding:18px 20px 16px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 1px 2px rgba(30,38,48,.03)}
+.note-card header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.note-card h3{margin:0;font-family:var(--serif);font-size:1.03rem;line-height:1.45;color:#17202a;flex:1;min-width:140px}
+.note-gist{margin:4px 0 8px;font-family:var(--serif);font-size:.94rem;color:#2c3a48;line-height:1.65}
+.note-gist span{font-family:var(--sans);font-size:.7rem;font-weight:800;letter-spacing:.08em;color:var(--accent);margin-right:6px}
+.note-read{margin:0;font-size:.9rem;color:var(--ink-soft);line-height:1.8}
+.chip{display:inline-block;margin-top:10px;font-size:.76rem;font-weight:700;color:var(--amber);background:var(--amber-soft);padding:2px 10px;border-radius:999px}
+
+/* ===== 主旨与结构 ===== */
+.idea-card{padding:26px 30px;margin-bottom:16px;position:relative;overflow:hidden;border-left:4px solid var(--accent)}
+.idea-card::after{content:"”";position:absolute;right:22px;top:-12px;font-family:var(--serif);font-size:7rem;line-height:1;color:rgba(14,111,102,.09);pointer-events:none}
+.idea-label{font-size:.74rem;letter-spacing:.16em;font-weight:800;color:var(--accent);margin-bottom:8px}
+.idea-zh{margin:0;font-size:1.08rem;line-height:1.9;color:var(--ink);font-weight:600;position:relative;z-index:1}
+.idea-en{margin:12px 0 0;font-family:var(--serif);font-size:.96rem;line-height:1.8;color:#6b7584;position:relative;z-index:1}
+.struct{list-style:none;margin:0;padding:0;counter-reset:sg}
+.sg-item{position:relative;padding:0 0 18px 34px}
+.sg-item::before{counter-increment:sg;content:counter(sg);position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font-size:.78rem;font-weight:700}
+.sg-item::after{content:"";position:absolute;left:11.5px;top:30px;bottom:2px;width:1px;background:#d8cfbd}
+.sg-item:last-child{padding-bottom:0}
+.sg-item:last-child::after{display:none}
+.sg-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.sg-type{font-size:.74rem;font-weight:800;letter-spacing:.08em;color:var(--accent-strong);background:var(--accent-soft);padding:2px 9px;border-radius:6px}
+.sg-item h3{margin:2px 0 6px;font-size:1.06rem;line-height:1.5}
+.sg-gist{margin:0 0 6px;font-size:.93rem;color:var(--ink-soft);line-height:1.8}
+.sg-role{margin:0;font-size:.9rem;color:#6f7a89;line-height:1.8}
+
+/* ===== 阅读方法 ===== */
+.stack{display:grid;gap:14px}
+.panel{padding:22px 26px}
+.panel-title{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:1.06rem}
+.panel-sub{color:var(--muted);font-size:.88rem;margin:-6px 0 12px}
+.att-label{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.att-zh{font-size:1.45rem;font-weight:800;color:var(--accent-strong);letter-spacing:.02em}
+.att-en{font-family:var(--serif);font-style:italic;color:var(--amber);font-size:1rem}
+.steps{margin:0;padding:0;list-style:none;counter-reset:st;display:grid;gap:12px}
+.step{position:relative;padding-left:30px}
+.step::before{counter-increment:st;content:counter(st);position:absolute;left:0;top:2px;width:21px;height:21px;border-radius:6px;display:grid;place-items:center;background:#ece4d4;color:var(--ink-soft);font-size:.74rem;font-weight:700}
+.step h4{margin:0 0 3px;font-size:.97rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);line-height:1.8}
+.sig-list{list-style:none;margin:14px 0 0;padding:14px 0 0;border-top:1px dashed var(--line);display:grid;gap:10px}
+.sig{border-left:3px solid #d9c9ad;padding:2px 0 2px 12px}
+.sig-en{font-family:var(--serif);font-weight:700;color:#1d2b3a}
+.sig-role{margin:2px 0 0;font-size:.88rem;color:var(--ink-soft);line-height:1.75}
+.sig-kin{margin:2px 0 0;font-size:.82rem;color:var(--muted)}
+.sig-kin b{color:var(--accent-strong);font-weight:700;margin-right:4px}
+.cards-2{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
+.mini{padding:16px 18px;border:1px solid var(--line);border-radius:13px;background:var(--surface-soft)}
+.mini h4{margin:0 0 6px;font-size:.98rem;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.mini p{margin:0 0 6px;font-size:.89rem;color:var(--ink-soft);line-height:1.78}
+.mini p:last-child{margin-bottom:0}
+.mini .lbl{font-size:.72rem;font-weight:800;color:var(--accent);letter-spacing:.06em;margin-right:4px}
+.mini blockquote{margin:0 0 8px;padding:8px 12px;background:#fff;border-left:3px solid #cbbfa9;border-radius:0 8px 8px 0;font-family:var(--serif);font-size:.93rem;line-height:1.7;color:#243240}
+.word-head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.word-en{font-family:var(--serif);font-size:1.16rem;font-weight:700;color:var(--accent-strong)}
+.word-def{font-size:.9rem;color:var(--ink)}
+.genre-block + .genre-block{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+.genre-q{margin:0 0 10px;font-size:1rem;font-weight:700;color:var(--ink)}
+.q-main{flex:1;min-width:0}
+.marks{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.mark{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:.88rem}
+.mark b{font-family:var(--serif);color:#1f2a36}
+.mark .mtype{color:var(--ink-soft)}
+.mark .mkin{color:var(--muted);font-size:.82rem}
+.fold{border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow);overflow:hidden}
+.fold > summary{cursor:pointer;list-style:none;padding:17px 24px;font-weight:700;display:flex;align-items:center;gap:10px;user-select:none}
+.fold > summary::-webkit-details-marker{display:none}
+.fold > summary::after{content:"+";margin-left:auto;font-size:1.25rem;font-weight:400;color:var(--muted);transition:transform .2s}
+.fold[open] > summary::after{transform:rotate(45deg)}
+.fold[open] > summary{border-bottom:1px solid var(--line-soft)}
+.fold__body{padding:20px 24px 22px}
+.fold__count{font-size:.76rem;font-weight:700;color:var(--accent-strong);background:var(--accent-soft);padding:1px 9px;border-radius:999px}
+
+/* ===== 高频词 ===== */
+.hf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:9px}
+.hf{
+  background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:10px 13px;
+  transition:border-color .15s, transform .15s;
+}
+.hf:hover{border-color:#9cc9c1;transform:translateY(-1px)}
+.hf-top{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.hf-en{font-family:var(--serif);font-weight:700;font-size:1rem;color:#16212c}
+.hf-cefr{font-size:.66rem;font-weight:700;color:var(--accent-strong);background:var(--accent-soft);padding:0 5px;border-radius:4px;letter-spacing:.03em}
+.hf-gloss{margin:2px 0 0;font-size:.83rem;color:var(--ink-soft);line-height:1.5}
+.hf-stat{margin:3px 0 0;font-size:.72rem;color:var(--muted)}
+
+/* 页脚 */
+.footer{margin-top:52px;padding:26px 0 44px;border-top:1px solid var(--line);color:var(--muted);font-size:.83rem;line-height:1.9}
+.footer strong{color:var(--ink-soft)}
+.footer a{color:var(--ink-soft);text-decoration:underline;text-underline-offset:2px}
+.footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:6px}
+.footer a.site-link{color:var(--accent-strong);font-weight:700}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:22px;bottom:24px;width:42px;height:42px;border-radius:50%;border:1px solid #d5cab6;
+  background:rgba(255,255,255,.92);color:var(--accent-strong);font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 20px -10px rgba(30,38,48,.35);opacity:0;pointer-events:none;transition:opacity .2s, transform .2s;z-index:40;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-2px)}
+
+/* 响应式 */
+@media (max-width:720px){
+  body{font-size:15.5px}
+  .wrap{width:min(100% - 26px, 980px)}
+  .brand__sub{display:none}
+  .hero{padding:34px 0 18px}
+  .hero h1{font-size:1.72rem}
+  .passage-card{padding:6px 18px 10px}
+  .para{grid-template-columns:38px 1fr;gap:11px;padding:18px 0}
+  .para-en{font-size:1.06rem;line-height:1.85}
+  .q-card{padding:20px 17px 18px}
+  .q-head{gap:12px}
+  .q-no{width:40px;height:40px;font-size:.92rem}
+  .analysis{padding:16px 14px}
+  .ana-row{grid-template-columns:1fr;gap:4px}
+  .ana-row dt{padding-top:0}
+  .idea-card{padding:20px 20px}
+  .sec-num{font-size:1.8rem;min-width:40px}
+  .sec-titles h2{font-size:1.24rem}
+  .panel{padding:18px 17px}
+  .fold > summary{padding:15px 17px}
+  .fold__body{padding:16px 15px 18px}
+}
+
+/* 打印 */
+@media print{
+  body{background:#fff;font-size:11pt}
+  .progress,.topbar,.quiz-tools,.passage-tools,.q-actions,.to-top{display:none !important}
+  .wrap{width:100%}
+  .card,.q-card,.note-card,.fold{box-shadow:none;break-inside:avoid}
+  .q-card{break-inside:avoid}
+  .analysis[hidden]{display:block !important}
+  .para-zh{display:block !important}
+  a{color:inherit;text-decoration:none}
+  .footer{break-inside:avoid}
+}
+
+.idx-tools{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:14px 0 4px;position:sticky;top:58px;z-index:30;background:rgba(245,242,234,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:12px 0;border-bottom:1px solid var(--line)}
+.idx-search{flex:1;min-width:220px;position:relative}
+.idx-search input{width:100%;font:inherit;font-size:.95rem;padding:9px 16px 9px 38px;border-radius:999px;border:1px solid #d8cdb9;background:#fff;color:var(--ink);outline:none;transition:border-color .15s, box-shadow .15s}
+.idx-search input:focus{border-color:#7fbdb3;box-shadow:0 0 0 3px rgba(14,111,102,.12)}
+.idx-search::before{content:"⌕";position:absolute;left:14px;top:50%;transform:translateY(-52%);font-size:1.15rem;color:var(--muted)}
+.idx-year{display:inline-flex;background:#ece5d8;border-radius:999px;padding:3px;gap:2px;flex-wrap:wrap}
+.idx-year button{border:0;background:transparent;font:inherit;font-size:.85rem;padding:5px 14px;border-radius:999px;cursor:pointer;color:var(--ink-soft)}
+.idx-year button[aria-pressed="true"]{background:#fff;color:var(--accent-strong);font-weight:700;box-shadow:0 1px 3px rgba(30,38,48,.12)}
+.idx-group{margin-top:28px}
+.idx-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font-size:1.12rem;margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.idx-h span{font-size:.82rem;font-weight:500;color:var(--muted)}
+.idx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:12px}
+.idx-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px 14px;color:inherit;box-shadow:0 1px 2px rgba(30,38,48,.03);transition:transform .16s, border-color .16s, box-shadow .16s}
+.idx-card:hover{text-decoration:none;transform:translateY(-2px);border-color:#9cc9c1;box-shadow:0 12px 26px -18px rgba(14,111,102,.5)}
+.idx-kicker{font-size:.74rem;font-weight:700;letter-spacing:.06em;color:var(--accent);display:flex;justify-content:space-between;gap:8px}
+.idx-kicker span{color:var(--muted);font-weight:600}
+.idx-card h3{font-family:var(--serif);font-size:1.05rem;line-height:1.45;margin:7px 0 8px;color:#17202a;flex:1}
+.idx-meta{display:flex;flex-wrap:wrap;gap:5px 6px;margin-bottom:10px}
+.idx-meta span{font-size:.74rem;color:var(--ink-soft);background:#f4f0e6;padding:2px 8px;border-radius:999px}
+.idx-arrow{font-size:.82rem;font-weight:700;color:var(--accent-strong)}
+.idx-empty{text-align:center;color:var(--muted);padding:40px 0}
+@media(max-width:720px){.idx-tools{top:58px}.idx-grid{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body id="top">
+<div class="progress" aria-hidden="true"></div>
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="#top"><span class="brand__mark">CET-4</span><span class="brand__sub">2022–2026 四级阅读精读合集</span></a>
+    <nav class="topnav" aria-label="页面导航"><a href="#top" class="is-active">目录</a><a class="ext" href="https://sz-xhg.com" target="_blank" rel="noopener">官网 ↗</a></nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero__kicker"><span>CET-4 Reading · 2022–2026</span><span class="dot"></span><span class="plain">近五年真题 · 仔细阅读（四选一）</span></div>
+      <h1>四级阅读精读合集</h1>
+      <p class="hero__source">收录 2022–2026 年英语四级仔细阅读真题 <b>56</b> 篇。每篇一个独立 HTML：原文与逐段翻译、<b>280</b> 道原题自测、逐题解析、逐段精读、主旨结构、作者态度与体裁判断、真题高频词。</p>
+      <div class="meta-grid">
+        <div class="meta"><span class="k">文章</span><span class="v">56 篇</span></div>
+        <div class="meta"><span class="k">题目</span><span class="v">280 题</span></div>
+        <div class="meta"><span class="k">段落</span><span class="v">352 段</span></div>
+        <div class="meta"><span class="k">高频词</span><span class="v">2875 词次</span></div>
+        <div class="meta"><span class="k">年份</span><span class="v">2022–2026</span></div>
+      </div>
+      <p class="hero__site">更多学习工具与资料，欢迎访问官网 <a href="https://sz-xhg.com" target="_blank" rel="noopener">sz-xhg.com ↗</a></p>
+    </div>
+  </section>
+  <div class="wrap">
+    <div class="idx-tools">
+      <div class="idx-search"><input id="q" type="search" placeholder="搜索标题、年份、题型…" aria-label="搜索文章"></div>
+      <div class="idx-year" id="yearSeg" role="group" aria-label="按年份筛选"><button type="button" data-year="all" aria-pressed="true">全部</button><button type="button" data-year="2026" aria-pressed="false">2026</button><button type="button" data-year="2025" aria-pressed="false">2025</button><button type="button" data-year="2024" aria-pressed="false">2024</button><button type="button" data-year="2023" aria-pressed="false">2023</button><button type="button" data-year="2022" aria-pressed="false">2022</button></div>
+    </div>
+    <section class="idx-group">
+      <h2 class="idx-h">2026年6月 <span>3 套 · 6 篇</span></h2>
+      <div class="idx-grid">
+        <a class="idx-card" href="2026%E5%B9%B406%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC1%E7%AF%87-Is%20organic%20food%20worth%20the%20higher%20price%20It%27s%20the%20classic.html" data-year="2026" data-search="is organic food worth the higher price? it&#x27;s the classic grocery store dilemma is organic food worth the higher price? it&#x27;s the classic grocery store dilemma 2026年6月 第1套 第1篇 议论文 细节题 4 题 · 推断题 1 题">
+          <div class="idx-kicker">第1套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Is organic food worth the higher price? It&#x27;s the classic grocery store dilemma</h3>
+          <div class="idx-meta"><span>347 词</span><span>CEFR B2</span><span>议论文</span><span>细节题 4 题 · 推断题 1 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2026%E5%B9%B406%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC2%E7%AF%87-Are%20humans%20inherently%20selfish%20or%20generous.html" data-year="2026" data-search="are humans inherently selfish or generous? are humans inherently selfish or generous? 2026年6月 第1套 第2篇 说明文 细节题 4 题 · 推断题 1 题">
+          <div class="idx-kicker">第1套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Are humans inherently selfish or generous?</h3>
+          <div class="idx-meta"><span>350 词</span><span>CEFR C1</span><span>说明文</span><span>细节题 4 题 · 推断题 1 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2026%E5%B9%B406%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC1%E7%AF%87-Impostor%20Phenomenon%20When%20self-doubt%20gets%20the%20upper%20hand.html" data-year="2026" data-search="impostor phenomenon: when self-doubt gets the upper hand impostor phenomenon: when self-doubt gets the upper hand 2026年6月 第2套 第1篇 说明文 细节题 5 题">
+          <div class="idx-kicker">第2套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Impostor Phenomenon: When self-doubt gets the upper hand</h3>
+          <div class="idx-meta"><span>351 词</span><span>CEFR C1</span><span>说明文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2026%E5%B9%B406%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC2%E7%AF%87-Music%20Is%20a%20Universal%20Language.html" data-year="2026" data-search="music is a universal language music is a universal language 2026年6月 第2套 第2篇 说明文 细节题 5 题">
+          <div class="idx-kicker">第2套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Music Is a Universal Language</h3>
+          <div class="idx-meta"><span>348 词</span><span>CEFR B2</span><span>说明文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2026%E5%B9%B406%E6%9C%88-%E7%AC%AC3%E5%A5%97-%E7%AC%AC1%E7%AF%87-Do%20children%20feel%20moral%20disgust.html" data-year="2026" data-search="do children feel moral disgust? do children feel moral disgust? 2026年6月 第3套 第1篇 说明文 细节题 3 题 · 推断题 2 题">
+          <div class="idx-kicker">第3套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Do children feel moral disgust?</h3>
+          <div class="idx-meta"><span>351 词</span><span>CEFR B2</span><span>说明文</span><span>细节题 3 题 · 推断题 2 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2026%E5%B9%B406%E6%9C%88-%E7%AC%AC3%E5%A5%97-%E7%AC%AC2%E7%AF%87-Knowledge%20about%20others%20reduces%20one%27s%20own%20sense%20of%20anonymity.html" data-year="2026" data-search="knowledge about others reduces one&#x27;s own sense of anonymity knowledge about others reduces one&#x27;s own sense of anonymity 2026年6月 第3套 第2篇 说明文 细节题 5 题">
+          <div class="idx-kicker">第3套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Knowledge about others reduces one&#x27;s own sense of anonymity</h3>
+          <div class="idx-meta"><span>350 词</span><span>CEFR B2</span><span>说明文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+      </div>
+    </section>
+    <section class="idx-group">
+      <h2 class="idx-h">2025年12月 <span>3 套 · 6 篇</span></h2>
+      <div class="idx-grid">
+        <a class="idx-card" href="2025%E5%B9%B412%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC1%E7%AF%87-Timing%20matters%20for%20medications%20-%20your%20circadian%20rhythm.html" data-year="2025" data-search="timing matters for medications – your circadian rhythm influences how well treatments work and how much they might harm you timing matters for medications – your circadian rhythm influences how well treatments work and how much they might harm you 2025年12月 第1套 第1篇 说明文 主旨题 1 题 · 细节题 4 题">
+          <div class="idx-kicker">第1套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Timing matters for medications – your circadian rhythm influences how well treatments work and how much they might harm you</h3>
+          <div class="idx-meta"><span>345 词</span><span>CEFR B2</span><span>说明文</span><span>主旨题 1 题 · 细节题 4 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2025%E5%B9%B412%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC2%E7%AF%87-The%20number%20of%20Americans%20working%20in%20their%2070s%20is%20skyrocketing.html" data-year="2025" data-search="the number of americans working in their 70s is skyrocketing the number of americans working in their 70s is skyrocketing 2025年12月 第1套 第2篇 新闻报道 细节题 5 题">
+          <div class="idx-kicker">第1套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">The number of Americans working in their 70s is skyrocketing</h3>
+          <div class="idx-meta"><span>353 词</span><span>CEFR B2</span><span>新闻报道</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2025%E5%B9%B412%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC1%E7%AF%87-Teens%20reject%20junk%20food%20when%20healthy%20eating%20is%20framed%20as.html" data-year="2025" data-search="teens reject junk food when healthy eating is framed as rebellion teens reject junk food when healthy eating is framed as rebellion 2025年12月 第2套 第1篇 说明文 主旨题 1 题 · 细节题 4 题">
+          <div class="idx-kicker">第2套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Teens reject junk food when healthy eating is framed as rebellion</h3>
+          <div class="idx-meta"><span>350 词</span><span>CEFR B2</span><span>说明文</span><span>主旨题 1 题 · 细节题 4 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2025%E5%B9%B412%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC2%E7%AF%87-What%20Do%20Babies%20Dream%20About.html" data-year="2025" data-search="what do babies dream about? what do babies dream about? 2025年12月 第2套 第2篇 说明文 细节题 3 题 · 推断题 2 题">
+          <div class="idx-kicker">第2套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">What Do Babies Dream About?</h3>
+          <div class="idx-meta"><span>348 词</span><span>CEFR B2</span><span>说明文</span><span>细节题 3 题 · 推断题 2 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2025%E5%B9%B412%E6%9C%88-%E7%AC%AC3%E5%A5%97-%E7%AC%AC1%E7%AF%87-Eleven%20Madison%20vegan%20restaurant%20in%20New%20York%20becomes%20the%20first.html" data-year="2025" data-search="eleven madison vegan restaurant in new york becomes the first to earn three michelin stars eleven madison vegan restaurant in new york becomes the first to earn three michelin stars 2025年12月 第3套 第1篇 新闻报道 细节题 4 题 · 推断题 1 题">
+          <div class="idx-kicker">第3套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Eleven Madison vegan restaurant in New York becomes the first to earn three Michelin stars</h3>
+          <div class="idx-meta"><span>351 词</span><span>CEFR B2</span><span>新闻报道</span><span>细节题 4 题 · 推断题 1 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2025%E5%B9%B412%E6%9C%88-%E7%AC%AC3%E5%A5%97-%E7%AC%AC2%E7%AF%87-How%20accurate%20are%20DNA%20tests.html" data-year="2025" data-search="how accurate are dna tests? how accurate are dna tests? 2025年12月 第3套 第2篇 说明文 细节题 5 题">
+          <div class="idx-kicker">第3套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">How accurate are DNA tests?</h3>
+          <div class="idx-meta"><span>349 词</span><span>CEFR B2</span><span>说明文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+      </div>
+    </section>
+    <section class="idx-group">
+      <h2 class="idx-h">2025年6月 <span>3 套 · 6 篇</span></h2>
+      <div class="idx-grid">
+        <a class="idx-card" href="2025%E5%B9%B406%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC1%E7%AF%87-Why%20discomfort%20could%20save%20pandas%20from%20extinction.html" data-year="2025" data-search="why discomfort could save pandas from extinction why discomfort could save pandas from extinction 2025年6月 第1套 第1篇 新闻报道 细节题 3 题 · 推断题 2 题">
+          <div class="idx-kicker">第1套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Why discomfort could save pandas from extinction</h3>
+          <div class="idx-meta"><span>343 词</span><span>CEFR B2</span><span>新闻报道</span><span>细节题 3 题 · 推断题 2 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2025%E5%B9%B406%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC2%E7%AF%87-With%20those%20born%20with%20natural%20talents%2C%20it.html" data-year="2025" data-search="2025年6月英语四级真题第1套 part ⅲ section c (2) with those born with natural talents, it feels as if they excel without really trying. 2025年6月 第1套 第2篇 议论文 主旨题 1 题 · 细节题 4 题">
+          <div class="idx-kicker">第1套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">With those born with natural talents, it feels as if they excel without really trying.</h3>
+          <div class="idx-meta"><span>345 词</span><span>CEFR B2</span><span>议论文</span><span>主旨题 1 题 · 细节题 4 题</span><span>原文无标题 · 取首句</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2025%E5%B9%B406%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC1%E7%AF%87-Behaviour%20and%20clothing%20choices%2C%20practices%20and%20effect%20and.html" data-year="2025" data-search="behaviour and clothing choices, practices and effect and clothing on the individual behaviour and clothing choices, practices and effect and clothing on the individual 2025年6月 第2套 第1篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第2套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Behaviour and clothing choices, practices and effect and clothing on the individual</h3>
+          <div class="idx-meta"><span>349 词</span><span>CEFR B2</span><span>议论文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2025%E5%B9%B406%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC2%E7%AF%87-Are%20Opera%20And%20Classical%20Music%20Still%20Important%20Today.html" data-year="2025" data-search="are opera and classical music still important today? are opera and classical music still important today? 2025年6月 第2套 第2篇 议论文 细节题 3 题 · 态度题 1 题 · 例证目的题 1 题">
+          <div class="idx-kicker">第2套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Are Opera And Classical Music Still Important Today?</h3>
+          <div class="idx-meta"><span>346 词</span><span>CEFR B2</span><span>议论文</span><span>细节题 3 题 · 态度题 1 题 · 例证目的题 1 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2025%E5%B9%B406%E6%9C%88-%E7%AC%AC3%E5%A5%97-%E7%AC%AC1%E7%AF%87-What%20Really%20Makes%20Us%20Beautiful.html" data-year="2025" data-search="what really makes us beautiful what really makes us beautiful 2025年6月 第3套 第1篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第3套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">What Really Makes Us Beautiful</h3>
+          <div class="idx-meta"><span>350 词</span><span>CEFR B2</span><span>议论文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2025%E5%B9%B406%E6%9C%88-%E7%AC%AC3%E5%A5%97-%E7%AC%AC2%E7%AF%87-What%20Exactly%20Is%20Meatless%20Meat.html" data-year="2025" data-search="what exactly is meatless meat? what exactly is meatless meat? 2025年6月 第3套 第2篇 说明文 细节题 4 题 · 推断题 1 题">
+          <div class="idx-kicker">第3套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">What Exactly Is Meatless Meat?</h3>
+          <div class="idx-meta"><span>346 词</span><span>CEFR B2</span><span>说明文</span><span>细节题 4 题 · 推断题 1 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+      </div>
+    </section>
+    <section class="idx-group">
+      <h2 class="idx-h">2024年12月 <span>3 套 · 6 篇</span></h2>
+      <div class="idx-grid">
+        <a class="idx-card" href="2024%E5%B9%B412%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC1%E7%AF%87-The%20Guardian%20view%20on%20guerrilla%20gardening%20go%20forth%20and%20grow.html" data-year="2024" data-search="the guardian view on guerrilla gardening: go forth and grow the guardian view on guerrilla gardening: go forth and grow 2024年12月 第1套 第1篇 议论文 主旨题 1 题 · 细节题 4 题">
+          <div class="idx-kicker">第1套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">The Guardian view on guerrilla gardening: go forth and grow</h3>
+          <div class="idx-meta"><span>344 词</span><span>CEFR C1</span><span>议论文</span><span>主旨题 1 题 · 细节题 4 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2024%E5%B9%B412%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC2%E7%AF%87-Trailblazing%20Women%20who%20Broke%20into%20Engineering%20in%20the%201970s.html" data-year="2024" data-search="trailblazing women who broke into engineering in the 1970s reflect on what’s changed trailblazing women who broke into engineering in the 1970s reflect on what’s changed 2024年12月 第1套 第2篇 新闻报道 细节题 4 题 · 推断题 1 题">
+          <div class="idx-kicker">第1套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Trailblazing Women who Broke into Engineering in the 1970s Reflect on What’s Changed</h3>
+          <div class="idx-meta"><span>347 词</span><span>CEFR B2</span><span>新闻报道</span><span>细节题 4 题 · 推断题 1 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2024%E5%B9%B412%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC1%E7%AF%87-Why%20Financial%20Literacy%20Should%20Be%20Taught%20in%20Schools.html" data-year="2024" data-search="why financial literacy should be taught in schools why financial literacy should be taught in schools 2024年12月 第2套 第1篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第2套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Why Financial Literacy Should Be Taught in Schools</h3>
+          <div class="idx-meta"><span>349 词</span><span>CEFR B2</span><span>议论文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2024%E5%B9%B412%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC2%E7%AF%87-Chocolate%20May%20Be%20Extinct%20by%202050%2C%20According%20to%20Scientists.html" data-year="2024" data-search="chocolate may be extinct by 2050, according to scientists chocolate may be extinct by 2050, according to scientists 2024年12月 第2套 第2篇 新闻报道 细节题 5 题">
+          <div class="idx-kicker">第2套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Chocolate May Be Extinct by 2050, According to Scientists</h3>
+          <div class="idx-meta"><span>349 词</span><span>CEFR B2</span><span>新闻报道</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2024%E5%B9%B412%E6%9C%88-%E7%AC%AC3%E5%A5%97-%E7%AC%AC1%E7%AF%87-Who%27s%20to%20blame%20when%20a%20self-driving%20car%20has%20an%20accident.html" data-year="2024" data-search="who’s to blame when a self-driving car has an accident? who’s to blame when a self-driving car has an accident? 2024年12月 第3套 第1篇 说明文 细节题 5 题">
+          <div class="idx-kicker">第3套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Who’s to blame when a self-driving car has an accident?</h3>
+          <div class="idx-meta"><span>349 词</span><span>CEFR C1</span><span>说明文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2024%E5%B9%B412%E6%9C%88-%E7%AC%AC3%E5%A5%97-%E7%AC%AC2%E7%AF%87-Decades%20of%20Hype%20Turned%20Protein%20Into%20a%20Superfood.html" data-year="2024" data-search="decades of hype turned protein into a superfood decades of hype turned protein into a superfood 2024年12月 第3套 第2篇 说明文 细节题 4 题 · 推断题 1 题">
+          <div class="idx-kicker">第3套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Decades of Hype Turned Protein Into a Superfood</h3>
+          <div class="idx-meta"><span>347 词</span><span>CEFR B2</span><span>说明文</span><span>细节题 4 题 · 推断题 1 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+      </div>
+    </section>
+    <section class="idx-group">
+      <h2 class="idx-h">2024年6月 <span>3 套 · 6 篇</span></h2>
+      <div class="idx-grid">
+        <a class="idx-card" href="2024%E5%B9%B406%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC1%E7%AF%87-Overcoming%20the%20Need%20to%20Please-Stop%20trying%20so%20hard%20to%20get.html" data-year="2024" data-search="overcoming the need to please—stop trying so hard to get others to like you, and start liking yourself overcoming the need to please—stop trying so hard to get others to like you, and start liking yourself 2024年6月 第1套 第1篇 议论文 细节题 4 题 · 推断题 1 题">
+          <div class="idx-kicker">第1套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Overcoming the Need to Please—Stop trying so hard to get others to like you, and start liking yourself</h3>
+          <div class="idx-meta"><span>349 词</span><span>CEFR C1</span><span>议论文</span><span>细节题 4 题 · 推断题 1 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2024%E5%B9%B406%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC2%E7%AF%87-Some%20people%20have%20said%20aging%20is%20more%20a%20slide.html" data-year="2024" data-search="2024年6月英语四级真题第1套 part ⅲ section c (2) some people have said aging is more a slide into forgetfulness than a journey towards wisdom. 2024年6月 第1套 第2篇 说明文 细节题 4 题 · 推断题 1 题">
+          <div class="idx-kicker">第1套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Some people have said aging is more a slide into forgetfulness than a journey towards…</h3>
+          <div class="idx-meta"><span>350 词</span><span>CEFR C1</span><span>说明文</span><span>细节题 4 题 · 推断题 1 题</span><span>原文无标题 · 取首句</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2024%E5%B9%B406%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC1%E7%AF%87-The%20Key%20To%20Success%20How%20To%20Improve%20Your%20Willpower.html" data-year="2024" data-search="the key to success: how to improve your willpower the key to success: how to improve your willpower 2024年6月 第2套 第1篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第2套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">The Key To Success: How To Improve Your Willpower</h3>
+          <div class="idx-meta"><span>349 词</span><span>CEFR B2</span><span>议论文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2024%E5%B9%B406%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC2%E7%AF%87-Who%20pays%20for%20science.html" data-year="2024" data-search="who pays for science? who pays for science? 2024年6月 第2套 第2篇 议论文 主旨题 1 题 · 细节题 4 题">
+          <div class="idx-kicker">第2套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Who pays for science?</h3>
+          <div class="idx-meta"><span>350 词</span><span>CEFR C1</span><span>议论文</span><span>主旨题 1 题 · 细节题 4 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2024%E5%B9%B406%E6%9C%88-%E7%AC%AC3%E5%A5%97-%E7%AC%AC1%E7%AF%87-Book%20review%20%27Dress%20Codes%27%20will%20change%20the%20way%20you%20think%20about.html" data-year="2024" data-search="book review: &#x27;dress codes&#x27; will change the way you think about fashion book review: &#x27;dress codes&#x27; will change the way you think about fashion 2024年6月 第3套 第1篇 议论文 主旨题 1 题 · 细节题 4 题">
+          <div class="idx-kicker">第3套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Book review: &#x27;Dress Codes&#x27; will change the way you think about fashion</h3>
+          <div class="idx-meta"><span>348 词</span><span>CEFR C1</span><span>议论文</span><span>主旨题 1 题 · 细节题 4 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2024%E5%B9%B406%E6%9C%88-%E7%AC%AC3%E5%A5%97-%E7%AC%AC2%E7%AF%87-The%20Art%20Of%20Persuasion.html" data-year="2024" data-search="the art of persuasion the art of persuasion 2024年6月 第3套 第2篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第3套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">The Art Of Persuasion</h3>
+          <div class="idx-meta"><span>349 词</span><span>CEFR B2</span><span>议论文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+      </div>
+    </section>
+    <section class="idx-group">
+      <h2 class="idx-h">2023年12月 <span>3 套 · 6 篇</span></h2>
+      <div class="idx-grid">
+        <a class="idx-card" href="2023%E5%B9%B412%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC1%E7%AF%87-Let%27s%20Stop%20Glorifying%20People%20for%20Never%20Taking%20Time%20Off.html" data-year="2023" data-search="let&#x27;s stop glorifying people for never taking time off let&#x27;s stop glorifying people for never taking time off 2023年12月 第1套 第1篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第1套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Let&#x27;s Stop Glorifying People for Never Taking Time Off</h3>
+          <div class="idx-meta"><span>350 词</span><span>CEFR B2</span><span>议论文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2023%E5%B9%B412%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC2%E7%AF%87-Female%20business%20travelers%20pay%20less%20than%20their%20male%20colleagues.html" data-year="2023" data-search="female business travelers pay less than their male colleagues because they tend to book earlier female business travelers pay less than their male colleagues because they tend to book earlier 2023年12月 第1套 第2篇 说明文 细节题 5 题">
+          <div class="idx-kicker">第1套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Female business travelers pay less than their male colleagues because they tend to book earlier</h3>
+          <div class="idx-meta"><span>347 词</span><span>CEFR C1</span><span>说明文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2023%E5%B9%B412%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC1%E7%AF%87-Competitive%20Rivals%20Can%20Make%20You%20More%20Successful-Just%20avoid.html" data-year="2023" data-search="competitive rivals can make you more successful-just avoid some common pitfalls, competitive rivals can make you more successful-just avoid some common pitfalls, 2023年12月 第2套 第1篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第2套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Competitive Rivals Can Make You More Successful-Just avoid some common pitfalls,</h3>
+          <div class="idx-meta"><span>348 词</span><span>CEFR C1</span><span>议论文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2023%E5%B9%B412%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC2%E7%AF%87-What%20is%20multitasking%20and%20what%20are%20its%20main%20pros%20and%20cons.html" data-year="2023" data-search="what is multitasking and what are its main pros and cons? what is multitasking and what are its main pros and cons? 2023年12月 第2套 第2篇 议论文 细节题 3 题 · 推断题 1 题 · 词义句意题 1 题">
+          <div class="idx-kicker">第2套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">What is multitasking and what are its main pros and cons?</h3>
+          <div class="idx-meta"><span>342 词</span><span>CEFR C1</span><span>议论文</span><span>细节题 3 题 · 推断题 1 题 · 词义句意题 1 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2023%E5%B9%B412%E6%9C%88-%E7%AC%AC3%E5%A5%97-%E7%AC%AC1%E7%AF%87-RED%20RUM-THE%20LEGENDARY%20THREE%20TIME%20GRAND%20NATIONAL%20WINNER.html" data-year="2023" data-search="red rum-the legendary three time grand national winner red rum-the legendary three time grand national winner 2023年12月 第3套 第1篇 记叙文 细节题 5 题">
+          <div class="idx-kicker">第3套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">RED RUM-THE LEGENDARY THREE TIME GRAND NATIONAL WINNER</h3>
+          <div class="idx-meta"><span>351 词</span><span>CEFR B2</span><span>记叙文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2023%E5%B9%B412%E6%9C%88-%E7%AC%AC3%E5%A5%97-%E7%AC%AC2%E7%AF%87-When%20to%20rely%20on%20intuition%20instead%20of%20analysis%20in%20your.html" data-year="2023" data-search="when to rely on intuition instead of analysis in your decision making when to rely on intuition instead of analysis in your decision making 2023年12月 第3套 第2篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第3套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">When to rely on intuition instead of analysis in your decision making</h3>
+          <div class="idx-meta"><span>343 词</span><span>CEFR C1</span><span>议论文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+      </div>
+    </section>
+    <section class="idx-group">
+      <h2 class="idx-h">2023年6月 <span>3 套 · 6 篇</span></h2>
+      <div class="idx-grid">
+        <a class="idx-card" href="2023%E5%B9%B406%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC1%E7%AF%87-The%20American%20Dream%20an%20ethical%20dilemma.html" data-year="2023" data-search="the american dream:an ethical dilemma? the american dream:an ethical dilemma? 2023年6月 第1套 第1篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第1套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">The American Dream:an ethical dilemma?</h3>
+          <div class="idx-meta"><span>349 词</span><span>CEFR C1</span><span>议论文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2023%E5%B9%B406%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC2%E7%AF%87-Most%20of%20us%20in%20the%20entrepreneurial%20community.html" data-year="2023" data-search="2023年6月英语四级真题第1套 part ⅲ section c (2) most of us in the entrepreneurial community are blessed—or cursed—with higher-than-average ambition. 2023年6月 第1套 第2篇 议论文 细节题 3 题 · 推断题 1 题 · 词义句意题 1 题">
+          <div class="idx-kicker">第1套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Most of us in the entrepreneurial community are blessed—or cursed—with…</h3>
+          <div class="idx-meta"><span>344 词</span><span>CEFR C1</span><span>议论文</span><span>细节题 3 题 · 推断题 1 题 · 词义句意题 1 题</span><span>原文无标题 · 取首句</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2023%E5%B9%B406%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC1%E7%AF%87-How%20Supermarkets%20Stay%20Open%EF%BC%8CEven%20in%20Pandemic.html" data-year="2023" data-search="how supermarkets stay open，even in pandemic how supermarkets stay open，even in pandemic 2023年6月 第2套 第1篇 说明文 细节题 5 题">
+          <div class="idx-kicker">第2套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">How Supermarkets Stay Open，Even in Pandemic</h3>
+          <div class="idx-meta"><span>347 词</span><span>CEFR C1</span><span>说明文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2023%E5%B9%B406%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC2%E7%AF%87-Top3%20Reasons%20The%20U.S%20Should%20Switch%20to%20Year-round%20Schooling.html" data-year="2023" data-search="top3 reasons the u.s should switch to year-round schooling top3 reasons the u.s should switch to year-round schooling 2023年6月 第2套 第2篇 议论文 细节题 4 题 · 态度题 1 题">
+          <div class="idx-kicker">第2套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Top3 Reasons The U.S Should Switch to Year-round Schooling</h3>
+          <div class="idx-meta"><span>349 词</span><span>CEFR B2</span><span>议论文</span><span>细节题 4 题 · 态度题 1 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2023%E5%B9%B406%E6%9C%88-%E7%AC%AC3%E5%A5%97-%E7%AC%AC1%E7%AF%87-Team-building%20exercises%20have%20become%20popular.html" data-year="2023" data-search="2023年6月英语四级真题第3套 part ⅲ section c (1) team-building exercises have become popular for managers trying to increase organisational and team harmony and productivity. 2023年6月 第3套 第1篇 新闻报道 细节题 5 题">
+          <div class="idx-kicker">第3套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Team-building exercises have become popular for managers trying to increase…</h3>
+          <div class="idx-meta"><span>342 词</span><span>CEFR C1</span><span>新闻报道</span><span>细节题 5 题</span><span>原文无标题 · 取首句</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2023%E5%B9%B406%E6%9C%88-%E7%AC%AC3%E5%A5%97-%E7%AC%AC2%E7%AF%87-There%20are%20close%20to%2058%2C000%20homeless%20people%20in.html" data-year="2023" data-search="2023年6月英语四级真题第3套 part ⅲ section c (2) there are close to 58,000 homeless people in los angeles county. 2023年6月 第3套 第2篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第3套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">There are close to 58,000 homeless people in Los Angeles county.</h3>
+          <div class="idx-meta"><span>344 词</span><span>CEFR C1</span><span>议论文</span><span>细节题 5 题</span><span>原文无标题 · 取首句</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+      </div>
+    </section>
+    <section class="idx-group">
+      <h2 class="idx-h">2023年3月 <span>1 套 · 2 篇</span></h2>
+      <div class="idx-grid">
+        <a class="idx-card" href="2023%E5%B9%B403%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC1%E7%AF%87-Why%20Smart%20People%20Act%20So%20Stupid.html" data-year="2023" data-search="why smart people act so stupid why smart people act so stupid 2023年3月 第1套 第1篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第1套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Why Smart People Act So Stupid</h3>
+          <div class="idx-meta"><span>351 词</span><span>CEFR C1</span><span>议论文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2023%E5%B9%B403%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC2%E7%AF%87-Refugees%20around%20the%20world%20can%20now%20take%20online%20classes%20for%20free.html" data-year="2023" data-search="refugees around the world can now take online classes for free refugees around the world can now take online classes for free 2023年3月 第1套 第2篇 新闻报道 细节题 5 题">
+          <div class="idx-kicker">第1套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Refugees around the world can now take online classes for free</h3>
+          <div class="idx-meta"><span>346 词</span><span>CEFR C1</span><span>新闻报道</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+      </div>
+    </section>
+    <section class="idx-group">
+      <h2 class="idx-h">2022年12月 <span>3 套 · 6 篇</span></h2>
+      <div class="idx-grid">
+        <a class="idx-card" href="2022%E5%B9%B412%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC1%E7%AF%87-To%20write%20his%202010%20book%2C%20The%205-Factor%20World.html" data-year="2022" data-search="2022年12月英语四级真题第1套 part iii section c (1) to write his 2010 book, the 5-factor world diet, nutritionist harley pasternak traveled to the healthiest countries around the world to learn more about what made their meals extra nourishing. 2022年12月 第1套 第1篇 说明文 细节题 5 题">
+          <div class="idx-kicker">第1套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">To write his 2010 book, The 5-Factor World Diet, nutritionist Harley Pasternak traveled…</h3>
+          <div class="idx-meta"><span>343 词</span><span>CEFR B2</span><span>说明文</span><span>细节题 5 题</span><span>原文无标题 · 取首句</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2022%E5%B9%B412%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC2%E7%AF%87-Recognizing%20when%20a%20friend%20or%20colleague%20feels.html" data-year="2022" data-search="2022年12月英语四级真题第1套 part iii section c (2) recognizing when a friend or colleague feels sad, angry or surprised is key to getting along with others. 2022年12月 第1套 第2篇 说明文 细节题 5 题">
+          <div class="idx-kicker">第1套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Recognizing when a friend or colleague feels sad, angry or surprised is key to getting…</h3>
+          <div class="idx-meta"><span>342 词</span><span>CEFR C1</span><span>说明文</span><span>细节题 5 题</span><span>原文无标题 · 取首句</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2022%E5%B9%B412%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC1%E7%AF%87-We%27re%20eating%20more%20fish%20than%20ever%20these%20days.html" data-year="2022" data-search="2022年12月英语四级真题第2套 part iii section c (1) we&#x27;re eating more fish than ever these days. 2022年12月 第2套 第1篇 说明文 细节题 4 题 · 推断题 1 题">
+          <div class="idx-kicker">第2套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">We&#x27;re eating more fish than ever these days.</h3>
+          <div class="idx-meta"><span>341 词</span><span>CEFR B2</span><span>说明文</span><span>细节题 4 题 · 推断题 1 题</span><span>原文无标题 · 取首句</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2022%E5%B9%B412%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC2%E7%AF%87-Saving%20the%20poor%20and%20vulnerable.html" data-year="2022" data-search="saving the poor and vulnerable saving the poor and vulnerable 2022年12月 第2套 第2篇 议论文 主旨题 1 题 · 细节题 4 题">
+          <div class="idx-kicker">第2套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Saving the poor and vulnerable</h3>
+          <div class="idx-meta"><span>332 词</span><span>CEFR C1</span><span>议论文</span><span>主旨题 1 题 · 细节题 4 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2022%E5%B9%B412%E6%9C%88-%E7%AC%AC3%E5%A5%97-%E7%AC%AC1%E7%AF%87-This%20Doctor%20Broke%20the%20Law%20to%20Engineer%20a%20Better%20Nursing%20Home.html" data-year="2022" data-search="this doctor broke the law to engineer a better nursing home, and the death rate plummeted this doctor broke the law to engineer a better nursing home, and the death rate plummeted 2022年12月 第3套 第1篇 新闻报道 细节题 5 题">
+          <div class="idx-kicker">第3套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">This Doctor Broke the Law to Engineer a Better Nursing Home, and the Death Rate Plummeted</h3>
+          <div class="idx-meta"><span>341 词</span><span>CEFR B2</span><span>新闻报道</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2022%E5%B9%B412%E6%9C%88-%E7%AC%AC3%E5%A5%97-%E7%AC%AC2%E7%AF%87-Time%20and%20money-the%20biggest%20hurdles%20to%20healthy%20eating.html" data-year="2022" data-search="time and money—the biggest hurdles to healthy eating time and money—the biggest hurdles to healthy eating 2022年12月 第3套 第2篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第3套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Time and money—the biggest hurdles to healthy eating</h3>
+          <div class="idx-meta"><span>349 词</span><span>CEFR C1</span><span>议论文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+      </div>
+    </section>
+    <section class="idx-group">
+      <h2 class="idx-h">2022年9月 <span>1 套 · 2 篇</span></h2>
+      <div class="idx-grid">
+        <a class="idx-card" href="2022%E5%B9%B409%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC1%E7%AF%87-Academic%20dishonesty%20is%20nothing%20new.html" data-year="2022" data-search="2022年9月英语四级真题第1套 part iii section c (1) academic dishonesty is nothing new. 2022年9月 第1套 第1篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第1套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Academic dishonesty is nothing new.</h3>
+          <div class="idx-meta"><span>348 词</span><span>CEFR B2</span><span>议论文</span><span>细节题 5 题</span><span>原文无标题 · 取首句</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2022%E5%B9%B409%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC2%E7%AF%87-Remote%20work%20is%20about%20more%20than%20just%20working.html" data-year="2022" data-search="2022年9月英语四级真题第1套 part iii section c (2) remote work is about more than just working from home—it means working differently. 2022年9月 第1套 第2篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第1套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Remote work is about more than just working from home—it means working differently.</h3>
+          <div class="idx-meta"><span>346 词</span><span>CEFR C1</span><span>议论文</span><span>细节题 5 题</span><span>原文无标题 · 取首句</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+      </div>
+    </section>
+    <section class="idx-group">
+      <h2 class="idx-h">2022年6月 <span>2 套 · 4 篇</span></h2>
+      <div class="idx-grid">
+        <a class="idx-card" href="2022%E5%B9%B406%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC1%E7%AF%87-Opinion%20Online%20classes%20are%20not%20effective%20in%20educating%20students.html" data-year="2022" data-search="opinion: online classes are not effective in educating students opinion: online classes are not effective in educating students 2022年6月 第1套 第1篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第1套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Opinion: Online classes are not effective in educating students</h3>
+          <div class="idx-meta"><span>346 词</span><span>CEFR B2</span><span>议论文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2022%E5%B9%B406%E6%9C%88-%E7%AC%AC1%E5%A5%97-%E7%AC%AC2%E7%AF%87-Public%20debate%20is%20good%20for%20science.html" data-year="2022" data-search="public debate is good for science public debate is good for science 2022年6月 第1套 第2篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第1套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Public debate is good for science</h3>
+          <div class="idx-meta"><span>348 词</span><span>CEFR C1</span><span>议论文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2022%E5%B9%B406%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC1%E7%AF%87-Employees%20Who%20Use%20Social%20Media%20for%20Work%20Are%20More%20Engaged-but.html" data-year="2022" data-search="employees who use social media for work are more engaged-but also more likely to leave their jobs employees who use social media for work are more engaged-but also more likely to leave their jobs 2022年6月 第2套 第1篇 议论文 细节题 5 题">
+          <div class="idx-kicker">第2套 · 第1篇 <span>46–50 题</span></div>
+          <h3 lang="en">Employees Who Use Social Media for Work Are More Engaged-but Also More Likely to Leave Their Jobs</h3>
+          <div class="idx-meta"><span>350 词</span><span>CEFR C1</span><span>议论文</span><span>细节题 5 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+        <a class="idx-card" href="2022%E5%B9%B406%E6%9C%88-%E7%AC%AC2%E5%A5%97-%E7%AC%AC2%E7%AF%87-Op-Ed%20Distance%20learning%20Even%20my%20students%20will%20tell%20you%20that%27s.html" data-year="2022" data-search="op-ed: distance learning? even my students will tell you that&#x27;s not the future op-ed: distance learning? even my students will tell you that&#x27;s not the future 2022年6月 第2套 第2篇 议论文 细节题 4 题 · 态度题 1 题">
+          <div class="idx-kicker">第2套 · 第2篇 <span>51–55 题</span></div>
+          <h3 lang="en">Op-Ed: Distance learning? Even my students will tell you that&#x27;s not the future</h3>
+          <div class="idx-meta"><span>348 词</span><span>CEFR C1</span><span>议论文</span><span>细节题 4 题 · 态度题 1 题</span></div>
+          <span class="idx-arrow">打开精读 →</span>
+        </a>
+      </div>
+    </section>
+    <p class="idx-empty" hidden>没有匹配的文章，换个关键词试试。</p>
+  </div>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>数据来源</strong>　懒笔记 · 英语四级阅读理解真题在线读（english-exam.lazynote.cn）。原文、逐段翻译、题目解析与精读方法均整理自该站公开页面，仅供个人学习使用，版权归原考试机构及原站点所有。</p>
+    <div class="links">
+      <a class="site-link" href="https://sz-xhg.com" target="_blank" rel="noopener">官网 sz-xhg.com ↗</a>
+    </div>
+    <p>整理日期：2026-12-20 · 共 56 篇 · 点击卡片打开对应文章</p>
+  </div>
+</footer>
+<script>
+// ===== CET-4 精读手册 · 交互脚本（原生 JS，无依赖） =====
+(function () {
+  'use strict';
+
+  // 阅读进度条
+  var bar = document.querySelector('.progress');
+  var toTop = document.querySelector('.to-top');
+  function onScroll() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var y = window.scrollY || h.scrollTop;
+    if (bar) bar.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+    if (toTop) toTop.classList.toggle('show', y > 700);
+    // 当前章节高亮
+    var links = document.querySelectorAll('.topnav a');
+    var cur = '';
+    links.forEach(function (a) {
+      var id = a.getAttribute('href');
+      if (id && id.charAt(0) === '#') {
+        var el = document.querySelector(id);
+        if (el && el.getBoundingClientRect().top <= 130) cur = id;
+      }
+    });
+    links.forEach(function (a) {
+      a.classList.toggle('is-active', a.getAttribute('href') === cur);
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  if (toTop) {
+    toTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  // 双语 / 仅英文 切换
+  var segBtns = document.querySelectorAll('.seg [data-mode]');
+  segBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var mode = btn.getAttribute('data-mode');
+      document.body.classList.toggle('only-en', mode === 'en');
+      segBtns.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b === btn));
+      });
+    });
+  });
+
+  // 题目自测
+  document.querySelectorAll('.q-card').forEach(function (card) {
+    var answer = (card.getAttribute('data-answer') || '').trim().toUpperCase();
+    var feedback = card.querySelector('.q-feedback');
+    var opts = card.querySelectorAll('.opt');
+    opts.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        if (card.classList.contains('solved')) return;
+        var letter = (btn.getAttribute('data-letter') || '').trim().toUpperCase();
+        if (letter === answer) {
+          btn.classList.add('correct');
+          card.classList.add('solved');
+          if (feedback) {
+            feedback.textContent = '回答正确 · 答案 ' + answer;
+            feedback.className = 'q-feedback ok';
+          }
+        } else {
+          btn.classList.add('wrong');
+          btn.disabled = true;
+          btn.setAttribute('aria-disabled', 'true');
+          if (feedback) {
+            feedback.textContent = '不对，再想想（已排除所选干扰项）';
+            feedback.className = 'q-feedback bad';
+          }
+        }
+      });
+    });
+    // 展开 / 收起解析
+    var toggle = card.querySelector('.btn-analysis');
+    var panel = card.querySelector('.analysis');
+    if (toggle && panel) {
+      toggle.addEventListener('click', function () {
+        var open = panel.hasAttribute('hidden');
+        if (open) panel.removeAttribute('hidden');
+        else panel.setAttribute('hidden', '');
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.textContent = open ? '收起答案解析' : '查看答案解析';
+      });
+    }
+  });
+
+  // 一键展开 / 收起全部解析
+  var allBtn = document.querySelector('[data-toggle-all]');
+  if (allBtn) {
+    allBtn.addEventListener('click', function () {
+      var panels = Array.prototype.slice.call(document.querySelectorAll('.q-card .analysis'));
+      var shouldOpen = panels.some(function (p) { return p.hasAttribute('hidden'); });
+      panels.forEach(function (p) {
+        var card = p.closest('.q-card');
+        var btn = card ? card.querySelector('.btn-analysis') : null;
+        if (shouldOpen) p.removeAttribute('hidden');
+        else p.setAttribute('hidden', '');
+        if (btn) {
+          btn.setAttribute('aria-expanded', String(shouldOpen));
+          btn.textContent = shouldOpen ? '收起答案解析' : '查看答案解析';
+        }
+      });
+      allBtn.textContent = shouldOpen ? '收起全部解析' : '展开全部解析';
+    });
+  }
+
+  // 打印前自动展开全部折叠内容
+  window.addEventListener('beforeprint', function () {
+    document.querySelectorAll('details').forEach(function (d) { d.open = true; });
+    document.querySelectorAll('.q-card .analysis[hidden]').forEach(function (p) { p.removeAttribute('hidden'); });
+  });
+})();
+
+(function(){
+  var q = document.getElementById('q');
+  var btns = document.querySelectorAll('#yearSeg button');
+  var groups = document.querySelectorAll('.idx-group');
+  var cards = document.querySelectorAll('.idx-card');
+  var empty = document.querySelector('.idx-empty');
+  var year = 'all';
+  function apply(){
+    var kw = (q.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var okYear = (year === 'all') || c.getAttribute('data-year') === year;
+      var text = (c.getAttribute('data-search') || '').toLowerCase();
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okYear && okKw;
+      c.style.display = show ? '' : 'none';
+      if (show) shown++;
+    });
+    groups.forEach(function(g){
+      var any = Array.prototype.some.call(g.querySelectorAll('.idx-card'), function(c){ return c.style.display !== 'none'; });
+      g.style.display = any ? '' : 'none';
+    });
+    empty.hidden = shown !== 0;
+  }
+  if (q) q.addEventListener('input', apply);
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      year = b.getAttribute('data-year');
+      btns.forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+      apply();
+    });
+  });
+})();
+
+</script>
+</body>
+</html>

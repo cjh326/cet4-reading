@@ -1,0 +1,1441 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is multitasking and what are its main pros and cons? · 2023年12月第2套第2篇 | CET-4 阅读精读</title>
+<meta name="description" content="2023年12月英语四级真题第2套 第2篇 What is multitasking and what are its main pros and cons?：原文、逐段中文翻译、5 道真题自测与逐题解析。">
+<style>
+/* ============ CET-4 精读手册 · 内置样式 ============ */
+:root{
+  --bg:#f5f2ea;
+  --surface:#ffffff;
+  --surface-soft:#faf8f3;
+  --ink:#1e2630;
+  --ink-soft:#4a5563;
+  --muted:#7c8595;
+  --line:#e6dfd1;
+  --line-soft:#efe9dd;
+  --accent:#0e6f66;
+  --accent-strong:#0a564f;
+  --accent-soft:#e7f3f0;
+  --accent-tint:#f1f8f6;
+  --amber:#a85a12;
+  --amber-soft:#fbf1e2;
+  --ok:#177245;
+  --ok-soft:#eaf6ee;
+  --bad:#b42318;
+  --bad-soft:#fdf0ee;
+  --radius:16px;
+  --shadow:0 1px 2px rgba(30,38,48,.04), 0 14px 34px -22px rgba(30,38,48,.22);
+  --sans:"Segoe UI",-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  --serif:Georgia,"Iowan Old Style","Palatino Linotype","Book Antiqua","Times New Roman","Songti SC",serif;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(circle at 12% -4%, rgba(14,111,102,.075), transparent 38%),
+    radial-gradient(circle at 92% 4%, rgba(168,90,18,.06), transparent 34%);
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+}
+::selection{background:#bfe3dc;color:#0a3d38}
+a{color:var(--accent-strong);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+.wrap{width:min(100% - 40px, 980px);margin-inline:auto}
+
+/* 顶部进度条 */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),#43a99b);z-index:60;transition:width .08s linear}
+
+/* 顶部导航 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,242,234,.86);
+  backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);
+  border-bottom:1px solid rgba(230,223,209,.9);
+}
+.topbar__inner{display:flex;align-items:center;gap:18px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.02em;color:var(--ink);white-space:nowrap;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand__mark{
+  display:inline-grid;place-items:center;height:28px;padding:0 9px;border-radius:8px;
+  background:var(--accent);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.08em;
+}
+.brand__sub{font-weight:500;color:var(--muted);font-size:.86rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:34vw}
+.topnav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.topnav::-webkit-scrollbar{display:none}
+.topnav a{
+  color:var(--ink-soft);font-size:.86rem;padding:6px 10px;border-radius:999px;white-space:nowrap;
+}
+.topnav a:hover{background:var(--accent-soft);color:var(--accent-strong);text-decoration:none}
+.topnav a.is-active{background:var(--accent-soft);color:var(--accent-strong);font-weight:600}
+.topnav a.ext{margin-left:6px;color:var(--accent-strong);font-weight:700;border:1px solid #b9d6d0;background:rgba(255,255,255,.6)}
+.topnav a.ext:hover{background:var(--accent-soft);border-color:#8fc3b9}
+.hero__site{
+  display:inline-flex;align-items:center;gap:6px;margin:16px 0 0;font-size:.9rem;color:var(--ink-soft);
+  background:rgba(255,255,255,.65);border:1px dashed #b9d6d0;border-radius:999px;padding:6px 16px;
+}
+.hero__site a{color:var(--accent-strong);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.hero__site a:hover{color:#0a5a53}
+
+/* 头部 */
+.hero{padding:54px 0 26px}
+.hero__kicker{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-strong);font-weight:700}
+.hero__kicker .dot{width:5px;height:5px;border-radius:50%;background:#c7b89f;display:inline-block}
+.hero__kicker .plain{letter-spacing:.02em;text-transform:none;color:var(--ink-soft);font-weight:600}
+.hero h1{
+  font-family:var(--serif);font-weight:700;letter-spacing:-.012em;
+  font-size:clamp(1.8rem,3.9vw,2.85rem);line-height:1.2;margin:18px 0 14px;color:#17202a;
+  max-width:22em;
+}
+.hero__untitled{
+  display:inline-flex;align-items:center;gap:6px;margin:-4px 0 14px;
+  font-size:.8rem;color:#7a5a1f;background:#fbf1d9;border:1px solid #ecd9a8;
+  padding:4px 12px;border-radius:999px;
+}
+.hero__source{
+  margin:0 0 22px;color:var(--ink-soft);font-size:.94rem;max-width:48em;
+  padding-left:14px;border-left:3px solid #d8ccb6;
+}
+.hero__source b{color:var(--ink)}
+.meta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:10px}
+.meta{
+  background:rgba(255,255,255,.7);border:1px solid var(--line);border-radius:12px;padding:10px 14px;
+}
+.meta .k{display:block;font-size:.72rem;letter-spacing:.08em;color:var(--muted);margin-bottom:2px}
+.meta .v{display:block;font-weight:700;font-size:.98rem;color:var(--ink);line-height:1.4}
+.meta .v.eng{font-family:var(--serif)}
+.hero__types{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;padding:4px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink-soft)}
+.tag b{color:var(--accent-strong);font-weight:700}
+.tag--accent{background:var(--accent-soft);border-color:#cfe6e1;color:var(--accent-strong)}
+
+/* 章节 */
+.section{padding:34px 0 8px;scroll-margin-top:70px}
+.sec-head{display:flex;gap:16px;align-items:flex-start;margin-bottom:18px}
+.sec-num{font-family:var(--serif);font-size:2.3rem;line-height:1;font-weight:700;color:#cbbfa9;min-width:52px;padding-top:2px}
+.sec-titles h2{margin:0;font-size:1.42rem;line-height:1.35;letter-spacing:-.005em}
+.sec-titles .eyebrow{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:4px}
+.sec-titles .desc{margin:6px 0 0;color:var(--muted);font-size:.92rem}
+.count{display:inline-block;margin-left:8px;font-size:.78rem;font-weight:600;color:var(--accent-strong);background:var(--accent-soft);padding:1px 9px;border-radius:999px;vertical-align:2px}
+
+/* 卡片 */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* ===== 原文 ===== */
+.passage-card{padding:8px 30px 14px}
+.passage-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 10px;border-bottom:1px solid var(--line-soft);flex-wrap:wrap}
+.seg{display:inline-flex;background:#efe9dd;border-radius:999px;padding:3px;gap:2px}
+.seg button{
+  border:0;background:transparent;font:inherit;font-size:.83rem;padding:5px 14px;border-radius:999px;cursor:pointer;color:var(--ink-soft);
+}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--accent-strong);font-weight:700;box-shadow:0 1px 3px rgba(30,38,48,.12)}
+.passage-tip{font-size:.82rem;color:var(--muted)}
+.para{display:grid;grid-template-columns:46px 1fr;gap:16px;padding:22px 0;border-bottom:1px dashed var(--line);scroll-margin-top:86px;border-radius:8px;transition:background .25s}
+.para:last-child{border-bottom:0}
+.para:target{background:#fff6e2;box-shadow:0 0 0 10px #fff6e2}
+.para-no{
+  display:inline-grid;place-items:center;height:28px;margin-top:5px;border-radius:8px;
+  font-family:var(--mono);font-size:.78rem;font-weight:700;color:var(--accent-strong);
+  background:var(--accent-soft);border:1px solid #cfe6e1;letter-spacing:.02em;
+}
+.para-en{margin:0;font-family:var(--serif);font-size:1.13rem;line-height:1.92;color:#18212b;letter-spacing:.002em}
+.para-zh{
+  margin:12px 0 0;padding-left:14px;border-left:2px solid #ddd2be;
+  color:#66707f;font-size:.95rem;line-height:1.9;
+}
+.only-en .para-zh{display:none}
+
+/* ===== 题目自测 ===== */
+.quiz-tools{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.quiz-tools .hint{margin:0;color:var(--muted);font-size:.9rem}
+.btn{
+  font:inherit;font-size:.86rem;font-weight:600;padding:7px 16px;border-radius:999px;cursor:pointer;
+  border:1px solid #cfc4ae;background:var(--surface);color:var(--ink-soft);transition:all .18s;
+}
+.btn:hover{border-color:var(--accent);color:var(--accent-strong);background:var(--accent-tint)}
+.q-card{padding:26px 28px 22px;margin-bottom:18px;transition:border-color .2s}
+.q-card.solved{border-color:#bfe0cf}
+.q-head{display:flex;gap:16px;align-items:flex-start}
+.q-no{
+  flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;
+  background:var(--accent);color:#fff;font-family:var(--serif);font-size:1.02rem;font-weight:700;letter-spacing:.01em;
+  box-shadow:0 4px 12px -6px rgba(14,111,102,.6);
+}
+.q-stem{margin:6px 0 0;font-family:var(--serif);font-size:1.12rem;line-height:1.65;font-weight:700;color:#17202a}
+.q-stem-zh{margin:6px 0 0;color:var(--muted);font-size:.9rem}
+.q-options{display:grid;gap:9px;margin-top:18px}
+.opt{
+  display:flex;align-items:flex-start;gap:12px;width:100%;text-align:left;cursor:pointer;
+  font:inherit;font-size:.99rem;line-height:1.55;color:var(--ink);
+  padding:12px 15px;border-radius:12px;border:1px solid #e4ddcf;background:var(--surface-soft);
+  transition:border-color .16s, background .16s, transform .12s;
+}
+.opt:hover:not(:disabled){border-color:#8cc7be;background:var(--accent-tint)}
+.opt:active:not(:disabled){transform:scale(.997)}
+.opt:disabled{cursor:default}
+.opt-letter{
+  flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:8px;margin-top:1px;
+  font-family:var(--serif);font-size:.86rem;font-weight:700;background:#ece5d8;color:var(--ink-soft);
+}
+.opt-text{flex:1;font-family:var(--serif);font-size:1.01rem}
+.opt-mark{flex:none;font-size:.9rem;font-weight:700;margin-top:2px}
+.opt.correct{border-color:#7fc09a;background:var(--ok-soft)}
+.opt.correct .opt-letter{background:var(--ok);color:#fff}
+.opt.correct .opt-mark::after{content:"✓";color:var(--ok)}
+.opt.wrong{border-color:#e3a8a1;background:var(--bad-soft);opacity:.82}
+.opt.wrong .opt-letter{background:var(--bad);color:#fff}
+.opt.wrong .opt-mark::after{content:"✕";color:var(--bad)}
+.opt.wrong .opt-text{text-decoration:line-through;text-decoration-color:rgba(180,35,24,.45)}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.opt.wrong{animation:shake .22s ease}
+.q-actions{display:flex;align-items:center;gap:14px;margin-top:16px;flex-wrap:wrap}
+.btn-analysis{
+  font:inherit;font-size:.86rem;font-weight:700;padding:7px 16px;border-radius:999px;cursor:pointer;
+  border:1px solid #b8d8d2;background:var(--accent-soft);color:var(--accent-strong);
+}
+.btn-analysis:hover{background:#d8ece8}
+.q-feedback{font-size:.88rem;font-weight:600}
+.q-feedback.ok{color:var(--ok)}
+.q-feedback.bad{color:var(--bad)}
+.analysis{margin-top:18px;border:1px solid #e8e0d1;background:#f9f6ef;border-radius:14px;padding:20px 22px 18px}
+.ans-banner{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid #e8e0d1}
+.ans-banner .lab{font-size:.76rem;letter-spacing:.12em;color:var(--muted);font-weight:700}
+.ans-banner .ans{
+  display:inline-grid;place-items:center;min-width:38px;height:38px;padding:0 10px;border-radius:10px;
+  background:var(--accent);color:#fff;font-family:var(--serif);font-size:1.2rem;font-weight:700;
+}
+.ans-banner .qtype{font-size:.84rem;font-weight:700;color:var(--amber);background:var(--amber-soft);padding:3px 11px;border-radius:999px}
+.ans-banner .na{font-size:.82rem;color:var(--muted)}
+.ana-row{display:grid;grid-template-columns:72px 1fr;gap:14px;padding:13px 0;border-bottom:1px dashed #e6ddcc}
+.ana-row:last-child{border-bottom:0;padding-bottom:2px}
+.ana-row dt{font-size:.78rem;font-weight:800;color:var(--accent-strong);letter-spacing:.06em;padding-top:3px}
+.ana-row dt::before{content:"【";color:#b9ad97;font-weight:400}
+.ana-row dt::after{content:"】";color:#b9ad97;font-weight:400}
+.ana-row dd{margin:0;font-size:.94rem;color:var(--ink-soft);line-height:1.8}
+.locate{display:grid;gap:6px}
+.locate + .locate{margin-top:10px;padding-top:10px;border-top:1px dotted #e2d8c5}
+.locate-en{margin:0;font-family:var(--serif);font-size:.99rem;color:#1f2a36;line-height:1.75}
+.locate-zh{margin:0;font-size:.88rem;color:#75808f}
+.p-pill{
+  display:inline-grid;place-items:center;height:22px;padding:0 8px;margin-right:8px;border-radius:6px;
+  font-family:var(--mono);font-size:.74rem;font-weight:700;background:var(--accent-soft);color:var(--accent-strong);border:1px solid #cfe6e1;vertical-align:2px;
+}
+a.p-pill:hover{background:#d5ebe6;text-decoration:none}
+.verdicts{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.verdict{border:1px solid #e4dbca;border-radius:11px;padding:11px 14px;background:#fffdf9}
+.verdict.ok{border-color:#9fd0b3;background:var(--ok-soft)}
+.v-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.v-letter{font-family:var(--serif);font-weight:700;color:var(--ink)}
+.v-flag{font-size:.74rem;font-weight:700;padding:1px 8px;border-radius:999px;background:#efe5d3;color:#7a5a2c}
+.verdict.ok .v-flag{background:#cfe9d9;color:var(--ok)}
+.v-note{margin:2px 0 0;font-size:.9rem;line-height:1.75;color:var(--ink-soft)}
+.pairs{display:grid;gap:5px;margin:8px 0 6px}
+.pair{display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:.86rem}
+.pair-orig{font-family:var(--serif);background:#fff;border:1px solid #d6e7df;padding:2px 8px;border-radius:6px;color:#1d3b34}
+.pair-arrow{color:var(--accent);font-weight:700}
+.pair-opt{font-family:var(--serif);background:#fff;border:1px solid #e2d7c2;padding:2px 8px;border-radius:6px;color:#4a3a1f}
+.opt-zh{margin-top:10px;padding:12px 14px;background:#fffdf8;border:1px dashed #e0d4bd;border-radius:10px}
+.opt-zh h4{margin:0 0 6px;font-size:.78rem;letter-spacing:.08em;color:var(--muted);font-weight:700}
+.opt-zh ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.opt-zh li{font-size:.88rem;color:var(--ink-soft)}
+.opt-zh b{color:var(--accent-strong);font-family:var(--serif);margin-right:6px}
+
+/* ===== 逐段精读 ===== */
+.notes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.note-card{padding:18px 20px 16px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 1px 2px rgba(30,38,48,.03)}
+.note-card header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.note-card h3{margin:0;font-family:var(--serif);font-size:1.03rem;line-height:1.45;color:#17202a;flex:1;min-width:140px}
+.note-gist{margin:4px 0 8px;font-family:var(--serif);font-size:.94rem;color:#2c3a48;line-height:1.65}
+.note-gist span{font-family:var(--sans);font-size:.7rem;font-weight:800;letter-spacing:.08em;color:var(--accent);margin-right:6px}
+.note-read{margin:0;font-size:.9rem;color:var(--ink-soft);line-height:1.8}
+.chip{display:inline-block;margin-top:10px;font-size:.76rem;font-weight:700;color:var(--amber);background:var(--amber-soft);padding:2px 10px;border-radius:999px}
+
+/* ===== 主旨与结构 ===== */
+.idea-card{padding:26px 30px;margin-bottom:16px;position:relative;overflow:hidden;border-left:4px solid var(--accent)}
+.idea-card::after{content:"”";position:absolute;right:22px;top:-12px;font-family:var(--serif);font-size:7rem;line-height:1;color:rgba(14,111,102,.09);pointer-events:none}
+.idea-label{font-size:.74rem;letter-spacing:.16em;font-weight:800;color:var(--accent);margin-bottom:8px}
+.idea-zh{margin:0;font-size:1.08rem;line-height:1.9;color:var(--ink);font-weight:600;position:relative;z-index:1}
+.idea-en{margin:12px 0 0;font-family:var(--serif);font-size:.96rem;line-height:1.8;color:#6b7584;position:relative;z-index:1}
+.struct{list-style:none;margin:0;padding:0;counter-reset:sg}
+.sg-item{position:relative;padding:0 0 18px 34px}
+.sg-item::before{counter-increment:sg;content:counter(sg);position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font-size:.78rem;font-weight:700}
+.sg-item::after{content:"";position:absolute;left:11.5px;top:30px;bottom:2px;width:1px;background:#d8cfbd}
+.sg-item:last-child{padding-bottom:0}
+.sg-item:last-child::after{display:none}
+.sg-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.sg-type{font-size:.74rem;font-weight:800;letter-spacing:.08em;color:var(--accent-strong);background:var(--accent-soft);padding:2px 9px;border-radius:6px}
+.sg-item h3{margin:2px 0 6px;font-size:1.06rem;line-height:1.5}
+.sg-gist{margin:0 0 6px;font-size:.93rem;color:var(--ink-soft);line-height:1.8}
+.sg-role{margin:0;font-size:.9rem;color:#6f7a89;line-height:1.8}
+
+/* ===== 阅读方法 ===== */
+.stack{display:grid;gap:14px}
+.panel{padding:22px 26px}
+.panel-title{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:1.06rem}
+.panel-sub{color:var(--muted);font-size:.88rem;margin:-6px 0 12px}
+.att-label{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.att-zh{font-size:1.45rem;font-weight:800;color:var(--accent-strong);letter-spacing:.02em}
+.att-en{font-family:var(--serif);font-style:italic;color:var(--amber);font-size:1rem}
+.steps{margin:0;padding:0;list-style:none;counter-reset:st;display:grid;gap:12px}
+.step{position:relative;padding-left:30px}
+.step::before{counter-increment:st;content:counter(st);position:absolute;left:0;top:2px;width:21px;height:21px;border-radius:6px;display:grid;place-items:center;background:#ece4d4;color:var(--ink-soft);font-size:.74rem;font-weight:700}
+.step h4{margin:0 0 3px;font-size:.97rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);line-height:1.8}
+.sig-list{list-style:none;margin:14px 0 0;padding:14px 0 0;border-top:1px dashed var(--line);display:grid;gap:10px}
+.sig{border-left:3px solid #d9c9ad;padding:2px 0 2px 12px}
+.sig-en{font-family:var(--serif);font-weight:700;color:#1d2b3a}
+.sig-role{margin:2px 0 0;font-size:.88rem;color:var(--ink-soft);line-height:1.75}
+.sig-kin{margin:2px 0 0;font-size:.82rem;color:var(--muted)}
+.sig-kin b{color:var(--accent-strong);font-weight:700;margin-right:4px}
+.cards-2{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
+.mini{padding:16px 18px;border:1px solid var(--line);border-radius:13px;background:var(--surface-soft)}
+.mini h4{margin:0 0 6px;font-size:.98rem;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.mini p{margin:0 0 6px;font-size:.89rem;color:var(--ink-soft);line-height:1.78}
+.mini p:last-child{margin-bottom:0}
+.mini .lbl{font-size:.72rem;font-weight:800;color:var(--accent);letter-spacing:.06em;margin-right:4px}
+.mini blockquote{margin:0 0 8px;padding:8px 12px;background:#fff;border-left:3px solid #cbbfa9;border-radius:0 8px 8px 0;font-family:var(--serif);font-size:.93rem;line-height:1.7;color:#243240}
+.word-head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.word-en{font-family:var(--serif);font-size:1.16rem;font-weight:700;color:var(--accent-strong)}
+.word-def{font-size:.9rem;color:var(--ink)}
+.genre-block + .genre-block{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+.genre-q{margin:0 0 10px;font-size:1rem;font-weight:700;color:var(--ink)}
+.q-main{flex:1;min-width:0}
+.marks{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.mark{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:.88rem}
+.mark b{font-family:var(--serif);color:#1f2a36}
+.mark .mtype{color:var(--ink-soft)}
+.mark .mkin{color:var(--muted);font-size:.82rem}
+.fold{border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow);overflow:hidden}
+.fold > summary{cursor:pointer;list-style:none;padding:17px 24px;font-weight:700;display:flex;align-items:center;gap:10px;user-select:none}
+.fold > summary::-webkit-details-marker{display:none}
+.fold > summary::after{content:"+";margin-left:auto;font-size:1.25rem;font-weight:400;color:var(--muted);transition:transform .2s}
+.fold[open] > summary::after{transform:rotate(45deg)}
+.fold[open] > summary{border-bottom:1px solid var(--line-soft)}
+.fold__body{padding:20px 24px 22px}
+.fold__count{font-size:.76rem;font-weight:700;color:var(--accent-strong);background:var(--accent-soft);padding:1px 9px;border-radius:999px}
+
+/* ===== 高频词 ===== */
+.hf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:9px}
+.hf{
+  background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:10px 13px;
+  transition:border-color .15s, transform .15s;
+}
+.hf:hover{border-color:#9cc9c1;transform:translateY(-1px)}
+.hf-top{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.hf-en{font-family:var(--serif);font-weight:700;font-size:1rem;color:#16212c}
+.hf-cefr{font-size:.66rem;font-weight:700;color:var(--accent-strong);background:var(--accent-soft);padding:0 5px;border-radius:4px;letter-spacing:.03em}
+.hf-gloss{margin:2px 0 0;font-size:.83rem;color:var(--ink-soft);line-height:1.5}
+.hf-stat{margin:3px 0 0;font-size:.72rem;color:var(--muted)}
+
+/* 页脚 */
+.footer{margin-top:52px;padding:26px 0 44px;border-top:1px solid var(--line);color:var(--muted);font-size:.83rem;line-height:1.9}
+.footer strong{color:var(--ink-soft)}
+.footer a{color:var(--ink-soft);text-decoration:underline;text-underline-offset:2px}
+.footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:6px}
+.footer a.site-link{color:var(--accent-strong);font-weight:700}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:22px;bottom:24px;width:42px;height:42px;border-radius:50%;border:1px solid #d5cab6;
+  background:rgba(255,255,255,.92);color:var(--accent-strong);font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 20px -10px rgba(30,38,48,.35);opacity:0;pointer-events:none;transition:opacity .2s, transform .2s;z-index:40;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-2px)}
+
+/* 响应式 */
+@media (max-width:720px){
+  body{font-size:15.5px}
+  .wrap{width:min(100% - 26px, 980px)}
+  .brand__sub{display:none}
+  .hero{padding:34px 0 18px}
+  .hero h1{font-size:1.72rem}
+  .passage-card{padding:6px 18px 10px}
+  .para{grid-template-columns:38px 1fr;gap:11px;padding:18px 0}
+  .para-en{font-size:1.06rem;line-height:1.85}
+  .q-card{padding:20px 17px 18px}
+  .q-head{gap:12px}
+  .q-no{width:40px;height:40px;font-size:.92rem}
+  .analysis{padding:16px 14px}
+  .ana-row{grid-template-columns:1fr;gap:4px}
+  .ana-row dt{padding-top:0}
+  .idea-card{padding:20px 20px}
+  .sec-num{font-size:1.8rem;min-width:40px}
+  .sec-titles h2{font-size:1.24rem}
+  .panel{padding:18px 17px}
+  .fold > summary{padding:15px 17px}
+  .fold__body{padding:16px 15px 18px}
+}
+
+/* 打印 */
+@media print{
+  body{background:#fff;font-size:11pt}
+  .progress,.topbar,.quiz-tools,.passage-tools,.q-actions,.to-top{display:none !important}
+  .wrap{width:100%}
+  .card,.q-card,.note-card,.fold{box-shadow:none;break-inside:avoid}
+  .q-card{break-inside:avoid}
+  .analysis[hidden]{display:block !important}
+  .para-zh{display:block !important}
+  a{color:inherit;text-decoration:none}
+  .footer{break-inside:avoid}
+}
+</style>
+</head>
+<body id="top">
+<div class="progress" aria-hidden="true"></div>
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="#top"><span class="brand__mark">CET-4</span><span class="brand__sub">精读 · 2023年12月 第2套 第2篇</span></a>
+    <nav class="topnav" aria-label="页面导航"><a href="#passage">原文</a><a href="#quiz">自测</a><a href="#notes">逐段精读</a><a href="#idea">主旨结构</a><a href="#skills">阅读方法</a><a href="#words">高频词</a><a class="ext" href="https://sz-xhg.com" target="_blank" rel="noopener">官网 ↗</a></nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero__kicker">
+        <span>CET-4 · Reading</span><span class="dot"></span>
+        <span class="plain">2023年12月 · 第2套 · 第2篇（51–55 题）</span>
+      </div>
+      <h1 lang="en">What is multitasking and what are its main pros and cons?</h1>
+      
+      <p class="hero__source"><b>选文出处</b>　本文节选自网站www.iberdrola.com发表的一篇题为“What is multitasking and what are its main pros and cons?”的文章。</p>
+      <div class="meta-grid">
+        <div class="meta"><span class="k">词数</span><span class="v">342 词</span></div>
+        <div class="meta"><span class="k">段落</span><span class="v">5 段</span></div>
+        <div class="meta"><span class="k">CEFR 难度</span><span class="v">C1</span></div>
+        <div class="meta"><span class="k">体裁</span><span class="v">议论文</span></div>
+        <div class="meta"><span class="k">作者态度</span><span class="v">客观中立</span></div>
+        <div class="meta"><span class="k">题量</span><span class="v">5 题（51–55）</span></div>
+      </div>
+      <div class="hero__types"><span class="tag">卷面位置 <b>Part Ⅲ Section C (2)</b></span><span class="tag">题型构成 <b>细节题 3 题 · 推断题 1 题 · 词义句意题 1 题</b></span><span class="tag">答案分布 <b>A 1 题 / B 1 题 / C 2 题 / D 1 题</b></span></div>
+    </div>
+  </section>
+  <section class="section" id="passage">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">01</div>
+        <div class="sec-titles">
+          <div class="eyebrow">Passage · 原文</div>
+          <h2>文章原文与逐段翻译<span class="count">5 段 · 342 词</span></h2>
+          <p class="desc">英文原文按段落编号 P1–P5；每段下方附中文翻译，可切换为「仅英文」先自测，做完题再回来看。</p>
+        </div>
+      </div>
+      <div class="card passage-card">
+        <div class="passage-tools">
+          <div class="seg" role="group" aria-label="译文显示方式">
+            <button type="button" data-mode="bi" aria-pressed="true">双语对照</button>
+            <button type="button" data-mode="en" aria-pressed="false">仅英文</button>
+          </div>
+          <span class="passage-tip">解析里的 P 编号可点击，直接跳回对应段落</span>
+        </div>
+      <div class="para" id="p-1">
+        <div class="para-no" aria-label="第 1 段">P1</div>
+        <div class="para-main">
+          <p class="para-en" lang="en">A multitasker is one who can perform two or more tasks effectively at the same time, which—apart from the obvious differences—is similar to what a computer does. The concept does indeed come from the realms of technology, where it is used to refer to an operating system that can execute multiple tasks at the same time. However, the question is: can a person really be a multitasker?</p>
+          <p class="para-zh" lang="zh-CN">多任务处理者是指能够同时有效完成两项或更多任务的人，这与计算机所做的事情相似，只是存在明显的差异。这个概念确实来自技术领域，用于指代能够同时执行多项任务的操作系统。然而,问题是:一个人真的能成为多任务处理者吗?</p>
+        </div>
+      </div>
+      <div class="para" id="p-2">
+        <div class="para-no" aria-label="第 2 段">P2</div>
+        <div class="para-main">
+          <p class="para-en" lang="en">For most scientists, the answer is no. So much so that, according to experts in neuroscience(神经系统科学), our brains do not handle multitasking situations well. As soon as two tasks require our attention, productivity suffers. What we call multitasking, therefore, is in reality the ability to move more or less quickly from one task to another. This requires two essential conditions: that one of the tasks needs to be automatic, like walking or eating, and that they both need different mental processes. Answering the phone and writing at the same time, for example.</p>
+          <p class="para-zh" lang="zh-CN">对于大多数科学家来说,答案是否定的。以至于根据神经系统科学专家的说法,我们的大脑无法很好地处理多任务情况。一旦两项任务需要我们的注意力,生产力就会下降。因此,我们所说的多任务处理,实际上是或多或少快速地从一项任务转换到另一项任务的能力。这需要两个基本条件:其中一项任务需要是自动的,比如走路或吃饭,并且两项任务都需要不同的心理过程。例如,同时接电话和写作。</p>
+        </div>
+      </div>
+      <div class="para" id="p-3">
+        <div class="para-no" aria-label="第 3 段">P3</div>
+        <div class="para-main">
+          <p class="para-en" lang="en">However, on the other side of the coin there are people who maintain that it is possible to be, or at least seem to be, multitasking. A recent study concluded that regardless of whether people are actually handling several tasks or not, the mere fact that they perceive this activity as multitasking has a positive effect on their performance.</p>
+          <p class="para-zh" lang="zh-CN">然而,从另一个角度来看,有些人坚持认为成为或至少看起来像是多任务处理者是可能的。最近的一项研究得出结论,无论人们是否真正在处理多项任务,仅仅是他们将这种活动视为多任务处理这一事实,就对他们的表现产生了积极影响。</p>
+        </div>
+      </div>
+      <div class="para" id="p-4">
+        <div class="para-no" aria-label="第 4 段">P4</div>
+        <div class="para-main">
+          <p class="para-en" lang="en">The business perspective offers a different view: multitasking is understood as the ability to adapt to all types of environment within a company and effectively undertake different activities within a set time frame. Indeed, many companies look for people who are skilled in multitasking to improve their productivity. From this different perspective, you can not only be multitasking but this ability can also be taught: something that is easier in fluid organisations, which favour flexibility in their working practices.</p>
+          <p class="para-zh" lang="zh-CN">商业视角提供了不同的观点:多任务处理被理解为适应公司内所有类型环境并在规定时间框架内有效承担不同活动的能力。事实上,许多公司寻找擅长多任务处理的人来提高生产力。从这个不同的角度来看,你不仅可以进行多任务处理,而且这种能力也可以被传授:这在灵活的组织中更容易实现,这些组织在工作实践中倾向于灵活性。</p>
+        </div>
+      </div>
+      <div class="para" id="p-5">
+        <div class="para-no" aria-label="第 5 段">P5</div>
+        <div class="para-main">
+          <p class="para-en" lang="en">The benefits of multitasking are clear. Being quicker and more efficient increases our performance and the number of tasks completed. But having to pay attention to several things at once means that the powers of concentration are reduced and that can lead to more mistakes.</p>
+          <p class="para-zh" lang="zh-CN">多任务处理的好处是显而易见的。更快更高效地工作可以提高我们的表现和完成的任务数量。但是必须同时注意几件事意味着注意力会降低,这可能导致更多错误。</p>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="quiz">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">02</div>
+        <div class="sec-titles">
+          <div class="eyebrow">Quiz · 题目自测</div>
+          <h2>5 道真题 · 先做后看解析<span class="count">第 51–55 题</span></h2>
+          <p class="desc">点击选项即可判分：选对会锁定并显示正确答案，选错会排除该干扰项。解析默认折叠，建议全部做完再展开。</p>
+        </div>
+      </div>
+      <div class="quiz-tools">
+        <p class="hint">答题区不含提示；解析含答案、题型判定、定位句与逐项干扰分析。</p>
+        <button type="button" class="btn" data-toggle-all>展开全部解析</button>
+      </div>
+      <article class="q-card card" id="q-51" data-answer="A">
+        <header class="q-head">
+          <div class="q-no" aria-hidden="true">51</div>
+          <div class="q-main">
+            <p class="q-stem" lang="en">What does a &quot;multitasker&quot; originally refer to?</p>
+          <p class="q-stem-zh">&quot;多任务处理者&quot;最初指的是什么?</p>
+          </div>
+        </header>
+        <div class="q-options" role="group" aria-label="第 51 题选项">
+          <button type="button" class="opt" data-letter="A"><span class="opt-letter">A</span><span class="opt-text" lang="en">An operating system capable of doing several tasks at once.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="B"><span class="opt-letter">B</span><span class="opt-text" lang="en">A skilled worker executing more than one task at the same time.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="C"><span class="opt-letter">C</span><span class="opt-text" lang="en">A sophisticated technology doing several tasks effectively at once.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="D"><span class="opt-letter">D</span><span class="opt-text" lang="en">An efficient person able to perform multiple tasks at the same time.</span><span class="opt-mark" aria-hidden="true"></span></button>
+        </div>
+        <div class="q-actions">
+          <button type="button" class="btn-analysis" aria-expanded="false">查看答案解析</button>
+          <span class="q-feedback" aria-live="polite"></span>
+        </div>
+        <div class="analysis" hidden>
+          <div class="ans-banner">
+            <span class="lab">正确答案</span><span class="ans">A</span><span class="qtype">词义句意题</span>
+          </div>
+          <div class="ana-rows">
+          <div class="ana-row"><dt>判型</dt><dd>题干 What does a &quot;multitasker&quot; originally refer to 直接问一个词「原本指什么」，考的是文中对该词来源含义的界定。</dd></div>
+          <div class="ana-row"><dt>拆句</dt><dd>句子主干是 What does a &quot;multitasker&quot; originally refer to，结构平铺，refer to 意为「指代、指的是」，originally 作状语修饰 refer to，意为「最初指的是」。无陷阱。</dd></div>
+          <div class="ana-row"><dt>定位</dt><dd>
+            <div class="locate">
+              <p class="locate-en" lang="en"><a class="p-pill" href="#p-1">P1</a>The concept does indeed come from the realms of technology, where it is used to refer to an operating system that can execute multiple tasks at the same time.</p>
+              <p class="locate-zh">这个概念确实来自科技领域，在那里它被用来指一种能够同时执行多项任务的操作系统。</p>
+            </div>
+          </dd></div>
+          <div class="ana-row"><dt>选项</dt><dd><div class="opt-zh"><h4>选项中文</h4><ul><li><b>A</b>一种能够同时执行多项任务的操作系统。</li><li><b>B</b>一名同时执行多项任务的熟练工人。</li><li><b>C</b>一种能同时有效完成多项任务的复杂技术。</li><li><b>D</b>一个能够同时执行多项任务的高效率的人。</li></ul></div><ul class="verdicts"><li class="verdict ok"><div class="v-head"><span class="v-letter">A</span><span class="v-flag">正确</span></div><div class="pairs"><div class="pair"><span class="pair-orig" lang="en">an operating system that can execute multiple tasks at the same time</span><span class="pair-arrow">↔</span><span class="pair-opt" lang="en">An operating system capable of doing several tasks at once</span></div></div><p class="v-note">预判要的「能同时多任务的操作系统」与 An operating system capable of doing several tasks at once 完全吻合，主体、能力、同时性三点都对上。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">B</span><span class="v-flag">偷换概念</span></div><p class="v-note">A skilled worker（熟练工人）把主体说成人，而原词最初指的是操作系统，主体张冠李戴。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">C</span><span class="v-flag">偷换概念</span></div><p class="v-note">A sophisticated technology（一种复杂技术）只取了原文「来自科技领域」的背景，却没说成「操作系统」，主体被放大成笼统的「技术」，与原文具体所指不符。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">D</span><span class="v-flag">答非所问</span></div><p class="v-note">An efficient person（高效的人）把主体说成人，对应的是首句对 multitasker 的「现今」描述，而非题干要的「最初」所指，时间与主体都错。</p></li></ul></dd></div>
+          </div>
+        </div>
+      </article>
+      <article class="q-card card" id="q-52" data-answer="C">
+        <header class="q-head">
+          <div class="q-no" aria-hidden="true">52</div>
+          <div class="q-main">
+            <p class="q-stem" lang="en">Why can&#x27;t people really be multitaskers according to neuroscientists?</p>
+          <p class="q-stem-zh">根据神经科学家的观点,为什么人们实际上无法成为多任务处理者?</p>
+          </div>
+        </header>
+        <div class="q-options" role="group" aria-label="第 52 题选项">
+          <button type="button" class="opt" data-letter="A"><span class="opt-letter">A</span><span class="opt-text" lang="en">They are not sufficiently exposed to multitasking situations.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="B"><span class="opt-letter">B</span><span class="opt-text" lang="en">They are not comparable to mechanical operating systems.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="C"><span class="opt-letter">C</span><span class="opt-text" lang="en">Their brains do not allow them to multitask.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="D"><span class="opt-letter">D</span><span class="opt-text" lang="en">Their attention span cannot be expanded.</span><span class="opt-mark" aria-hidden="true"></span></button>
+        </div>
+        <div class="q-actions">
+          <button type="button" class="btn-analysis" aria-expanded="false">查看答案解析</button>
+          <span class="q-feedback" aria-live="polite"></span>
+        </div>
+        <div class="analysis" hidden>
+          <div class="ans-banner">
+            <span class="lab">正确答案</span><span class="ans">C</span><span class="qtype">细节题</span>
+          </div>
+          <div class="ana-rows">
+          <div class="ana-row"><dt>判型</dt><dd>题干 Why can&#x27;t people really be multitaskers according to neuroscientists 问的是某方观点下的具体理由，答案能在原文直接找到对应句。</dd></div>
+          <div class="ana-row"><dt>拆句</dt><dd>Why can&#x27;t people really be multitaskers according to neuroscientists：主干是 why ... can&#x27;t people be multitaskers（人为什么不能成为多任务者），really 加强语气，according to neuroscientists 是状语，限定「按神经科学家的看法」。really 易让人误读为「真的能吗」，其实它服务于全句的否定，意为「人确实当不了」。</dd></div>
+          <div class="ana-row"><dt>定位</dt><dd>
+            <div class="locate">
+              <p class="locate-en" lang="en"><a class="p-pill" href="#p-2">P2</a>So much so that, according to experts in neuroscience(神经系统科学), our brains do not handle multitasking situations well.</p>
+              <p class="locate-zh">以至于，按照神经科学专家的说法，我们的大脑并不能很好地处理多任务情境。</p>
+            </div>
+          </dd></div>
+          <div class="ana-row"><dt>选项</dt><dd><div class="opt-zh"><h4>选项中文</h4><ul><li><b>A</b>他们没有充分接触多任务处理的情境。</li><li><b>B</b>他们无法与机械操作系统相比。</li><li><b>C</b>他们的大脑不允许他们进行多任务处理。</li><li><b>D</b>他们的注意力持续时间无法延长。</li></ul></div><ul class="verdicts"><li class="verdict bad"><div class="v-head"><span class="v-letter">A</span><span class="v-flag">无中生有</span></div><p class="v-note">not sufficiently exposed to multitasking situations（接触多任务情境不够）文中从未提及，原文讲的是大脑机能，不是接触多少。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">B</span><span class="v-flag">答非所问</span></div><p class="v-note">not comparable to mechanical operating systems（无法与机械操作系统相比）只是首段把人和电脑作类比的延伸，并非神经科学家给出的不能多任务的理由。</p></li><li class="verdict ok"><div class="v-head"><span class="v-letter">C</span><span class="v-flag">正确</span></div><div class="pairs"><div class="pair"><span class="pair-orig" lang="en">our brains do not handle multitasking situations well</span><span class="pair-arrow">↔</span><span class="pair-opt" lang="en">Their brains do not allow them to multitask</span></div></div><p class="v-note">预判的「大脑处理不好」与 Their brains do not allow them to multitask 一致，把原因归于大脑这一生理层面，正合定位句。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">D</span><span class="v-flag">无中生有</span></div><p class="v-note">attention span cannot be expanded（注意力广度无法扩展）文中并无此说，原文只说两项任务争夺注意力时效率下降，没谈注意力能否扩展。</p></li></ul></dd></div>
+          </div>
+        </div>
+      </article>
+      <article class="q-card card" id="q-53" data-answer="B">
+        <header class="q-head">
+          <div class="q-no" aria-hidden="true">53</div>
+          <div class="q-main">
+            <p class="q-stem" lang="en">What do we learn from the conclusion of a recent study on multitasking?</p>
+          <p class="q-stem-zh">从最近一项关于多任务处理的研究结论中我们了解到什么?</p>
+          </div>
+        </header>
+        <div class="q-options" role="group" aria-label="第 53 题选项">
+          <button type="button" class="opt" data-letter="A"><span class="opt-letter">A</span><span class="opt-text" lang="en">People make greater achievements by maintaining whatever they are doing is multitasking.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="B"><span class="opt-letter">B</span><span class="opt-text" lang="en">People&#x27;s performance benefits from the perception of what they are doing as multitasking.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="C"><span class="opt-letter">C</span><span class="opt-text" lang="en">People&#x27;s active mental processes exert a positive effect on their multitasking.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="D"><span class="opt-letter">D</span><span class="opt-text" lang="en">People can improve their capabilities by handling multitasking situations.</span><span class="opt-mark" aria-hidden="true"></span></button>
+        </div>
+        <div class="q-actions">
+          <button type="button" class="btn-analysis" aria-expanded="false">查看答案解析</button>
+          <span class="q-feedback" aria-live="polite"></span>
+        </div>
+        <div class="analysis" hidden>
+          <div class="ans-banner">
+            <span class="lab">正确答案</span><span class="ans">B</span><span class="qtype">细节题</span>
+          </div>
+          <div class="ana-rows">
+          <div class="ana-row"><dt>判型</dt><dd>题干 What do we learn from the conclusion of a recent study 问一项具体研究的结论，原文有对应明示句，属可直接定位的细节。</dd></div>
+          <div class="ana-row"><dt>拆句</dt><dd>What do we learn from the conclusion of a recent study on multitasking：主干 what do we learn（我们了解到什么），from the conclusion of a recent study 是状语，on multitasking 修饰 study，指「一项关于多任务的近期研究的结论」。结构平铺，无陷阱。</dd></div>
+          <div class="ana-row"><dt>定位</dt><dd>
+            <div class="locate">
+              <p class="locate-en" lang="en"><a class="p-pill" href="#p-3">P3</a>A recent study concluded that regardless of whether people are actually handling several tasks or not, the mere fact that they perceive this activity as multitasking has a positive effect on their performance.</p>
+              <p class="locate-zh">一项近期研究得出结论：无论人们是否真的在处理多项任务，仅仅是他们把这一活动感知为多任务这个事实，就对他们的表现有正面影响。</p>
+            </div>
+          </dd></div>
+          <div class="ana-row"><dt>选项</dt><dd><div class="opt-zh"><h4>选项中文</h4><ul><li><b>A</b>人们通过保持他们正在做的事情是多任务处理这一认知而取得更大成就。</li><li><b>B</b>人们对他们正在做的事情作为多任务处理的感知使其表现受益。</li><li><b>C</b>人们活跃的心理过程对他们的多任务处理产生积极影响。</li><li><b>D</b>人们可以通过处理多任务处理情境来提高他们的能力。</li></ul></div><ul class="verdicts"><li class="verdict bad"><div class="v-head"><span class="v-letter">A</span><span class="v-flag">偷换概念</span></div><p class="v-note">maintaining whatever they are doing is multitasking 用 maintaining（坚持主张/坚持做）替换原文的 perceive（感知），「坚称是多任务」不等于「感知为多任务」，把主观认知偷换成口头主张。</p></li><li class="verdict ok"><div class="v-head"><span class="v-letter">B</span><span class="v-flag">正确</span></div><div class="pairs"><div class="pair"><span class="pair-orig" lang="en">they perceive this activity as multitasking</span><span class="pair-arrow">↔</span><span class="pair-opt" lang="en">the perception of what they are doing as multitasking</span></div><div class="pair"><span class="pair-orig" lang="en">has a positive effect on their performance</span><span class="pair-arrow">↔</span><span class="pair-opt" lang="en">performance benefits from</span></div></div><p class="v-note">预判的「感知为多任务即提升表现」与 People&#x27;s performance benefits from the perception of what they are doing as multitasking 完全对应，落点都在「感知」这一主观因素。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">C</span><span class="v-flag">张冠李戴</span></div><p class="v-note">active mental processes（积极的心理过程）借的是第二段讲切换需要不同 mental processes 的内容，与本研究结论的「感知」无关。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">D</span><span class="v-flag">与原文相反</span></div><p class="v-note">improve their capabilities by handling multitasking situations 说「靠处理多任务来提升能力」，而原文强调的恰是「无论是否真在处理多任务」，重点在感知而非实际处理，方向相反。</p></li></ul></dd></div>
+          </div>
+        </div>
+      </article>
+      <article class="q-card card" id="q-54" data-answer="D">
+        <header class="q-head">
+          <div class="q-no" aria-hidden="true">54</div>
+          <div class="q-main">
+            <p class="q-stem" lang="en">How does the business world view multitasking?</p>
+          <p class="q-stem-zh">商业界如何看待多任务处理?</p>
+          </div>
+        </header>
+        <div class="q-options" role="group" aria-label="第 54 题选项">
+          <button type="button" class="opt" data-letter="A"><span class="opt-letter">A</span><span class="opt-text" lang="en">It is a rare skill often found in fluid organisations.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="B"><span class="opt-letter">B</span><span class="opt-text" lang="en">It is an adaptable capability required of all workers.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="C"><span class="opt-letter">C</span><span class="opt-text" lang="en">It is an essential quality many employees lack.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="D"><span class="opt-letter">D</span><span class="opt-text" lang="en">It is a desirable ability that can be developed.</span><span class="opt-mark" aria-hidden="true"></span></button>
+        </div>
+        <div class="q-actions">
+          <button type="button" class="btn-analysis" aria-expanded="false">查看答案解析</button>
+          <span class="q-feedback" aria-live="polite"></span>
+        </div>
+        <div class="analysis" hidden>
+          <div class="ans-banner">
+            <span class="lab">正确答案</span><span class="ans">D</span><span class="qtype">细节题</span>
+          </div>
+          <div class="ana-rows">
+          <div class="ana-row"><dt>判型</dt><dd>题干 How does the business world view multitasking 问商业界如何看待多任务，原文有专段陈述该立场，属可定位细节。</dd></div>
+          <div class="ana-row"><dt>拆句</dt><dd>How does the business world view multitasking：view 在此是动词「看待」，主干为 the business world view multitasking（商业界如何看待多任务）。需注意 view 此处不是名词「景观」而是动词，属熟词的常见用法。</dd></div>
+          <div class="ana-row"><dt>定位</dt><dd>
+            <div class="locate">
+              <p class="locate-en" lang="en"><a class="p-pill" href="#p-4">P4</a>From this different perspective, you can not only be multitasking but this ability can also be taught: something that is easier in fluid organisations, which favour flexibility in their working practices.</p>
+              <p class="locate-zh">从这一不同视角看，你不仅可以做到多任务，而且这种能力还可以被传授：这在灵活的组织里更容易做到，这类组织在工作方式上崇尚灵活性。</p>
+            </div>
+          </dd></div>
+          <div class="ana-row"><dt>选项</dt><dd><div class="opt-zh"><h4>选项中文</h4><ul><li><b>A</b>它是一种在灵活组织中常见的稀有技能。</li><li><b>B</b>它是所有员工都需要具备的适应性能力。</li><li><b>C</b>它是许多员工缺乏的一种基本素质。</li><li><b>D</b>它是一种可以培养的理想能力。</li></ul></div><ul class="verdicts"><li class="verdict bad"><div class="v-head"><span class="v-letter">A</span><span class="v-flag">与原文相反</span></div><p class="v-note">a rare skill（罕见技能）与原文 many companies look for people who are skilled in multitasking 矛盾——能被许多公司寻得且可传授，说明并不罕见。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">B</span><span class="v-flag">以偏概全</span></div><p class="v-note">required of all workers（对所有员工的要求）把范围夸大成「全体员工」，原文只说 many companies look for people who are skilled in multitasking，是企业青睐某些人，而非要求所有人都具备。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">C</span><span class="v-flag">无中生有</span></div><p class="v-note">many employees lack（许多员工缺乏）文中并无此说，原文谈的是公司想要、能力可教，没有说员工普遍缺乏这种能力。</p></li><li class="verdict ok"><div class="v-head"><span class="v-letter">D</span><span class="v-flag">正确</span></div><div class="pairs"><div class="pair"><span class="pair-orig" lang="en">many companies look for people who are skilled in multitasking</span><span class="pair-arrow">↔</span><span class="pair-opt" lang="en">a desirable ability</span></div><div class="pair"><span class="pair-orig" lang="en">this ability can also be taught</span><span class="pair-arrow">↔</span><span class="pair-opt" lang="en">that can be developed</span></div></div><p class="v-note">预判的「可培养的实用能力」与 a desirable ability that can be developed 两点全中：desirable 对应被公司追求，can be developed 对应可教。</p></li></ul></dd></div>
+          </div>
+        </div>
+      </article>
+      <article class="q-card card" id="q-55" data-answer="C">
+        <header class="q-head">
+          <div class="q-no" aria-hidden="true">55</div>
+          <div class="q-main">
+            <p class="q-stem" lang="en">What does the author imply we should do if we have to focus on some task and do it well?</p>
+          <p class="q-stem-zh">如果我们必须专注于某项任务并把它做好,作者暗示我们应该做什么?</p>
+          </div>
+        </header>
+        <div class="q-options" role="group" aria-label="第 55 题选项">
+          <button type="button" class="opt" data-letter="A"><span class="opt-letter">A</span><span class="opt-text" lang="en">Work in a flexible way.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="B"><span class="opt-letter">B</span><span class="opt-text" lang="en">Learn from mistakes.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="C"><span class="opt-letter">C</span><span class="opt-text" lang="en">Avoid multitasking.</span><span class="opt-mark" aria-hidden="true"></span></button>
+          <button type="button" class="opt" data-letter="D"><span class="opt-letter">D</span><span class="opt-text" lang="en">Increase efficiency</span><span class="opt-mark" aria-hidden="true"></span></button>
+        </div>
+        <div class="q-actions">
+          <button type="button" class="btn-analysis" aria-expanded="false">查看答案解析</button>
+          <span class="q-feedback" aria-live="polite"></span>
+        </div>
+        <div class="analysis" hidden>
+          <div class="ans-banner">
+            <span class="lab">正确答案</span><span class="ans">C</span><span class="qtype">推断题</span>
+          </div>
+          <div class="ana-rows">
+          <div class="ana-row"><dt>判型</dt><dd>题干 What does the author imply we should do 用 imply 问作者「暗示」我们该怎么做，答案需基于原文推理而非直接摘录。</dd></div>
+          <div class="ana-row"><dt>拆句</dt><dd>What does the author imply we should do if we have to focus on some task and do it well：主干 what does the author imply we should do（作者暗示我们该做什么），if 引导条件状语从句 if we have to focus on some task and do it well（如果我们必须专注某项任务并把它做好）。从句是答案成立的前提，须连同主句一起理解。</dd></div>
+          <div class="ana-row"><dt>定位</dt><dd>
+            <div class="locate">
+              <p class="locate-en" lang="en"><a class="p-pill" href="#p-5">P5</a>But having to pay attention to several things at once means that the powers of concentration are reduced and that can lead to more mistakes.</p>
+              <p class="locate-zh">但不得不同时关注好几件事，意味着专注力会下降，而这会导致更多错误。</p>
+            </div>
+          </dd></div>
+          <div class="ana-row"><dt>选项</dt><dd><div class="opt-zh"><h4>选项中文</h4><ul><li><b>A</b>以灵活的方式工作。</li><li><b>B</b>从错误中学习。</li><li><b>C</b>避免多任务处理。</li><li><b>D</b>提高效率。</li></ul></div><ul class="verdicts"><li class="verdict bad"><div class="v-head"><span class="v-letter">A</span><span class="v-flag">张冠李戴</span></div><p class="v-note">Work in a flexible way（以灵活方式工作）取自第四段商业视角的 favour flexibility in their working practices，与末段「要专注做好该怎么办」无关。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">B</span><span class="v-flag">无中生有</span></div><p class="v-note">Learn from mistakes（从错误中学习）只是借了末段 mistakes 一词，原文说的是多任务会「导致」更多错误，从未建议「从错误中学习」。</p></li><li class="verdict ok"><div class="v-head"><span class="v-letter">C</span><span class="v-flag">正确</span></div><div class="pairs"><div class="pair"><span class="pair-orig" lang="en">having to pay attention to several things at once means that the powers of concentration are reduced</span><span class="pair-arrow">↔</span><span class="pair-opt" lang="en">Avoid multitasking</span></div></div><p class="v-note">预判的「别同时做多件事」与 Avoid multitasking 一致——既然多任务降低专注、引发错误，那要做好就该避免它。</p></li><li class="verdict bad"><div class="v-head"><span class="v-letter">D</span><span class="v-flag">答非所问</span></div><p class="v-note">Increase efficiency（提高效率）对应原文 Being quicker and more efficient，但那是多任务的「好处」一面，并非「要专注做好」的对策；况且追求效率与多任务相伴，恰是降低专注的根源。</p></li></ul></dd></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="section" id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">03</div>
+        <div class="sec-titles">
+          <div class="eyebrow">Paragraphs · 逐段精读</div>
+          <h2>逐段主旨与解读<span class="count">5 段</span></h2>
+          <p class="desc">每段给出英文段落标题、英文一句话主旨（Gist）、中文解读，并提炼一条「这段为什么这样读」的方法。</p>
+        </div>
+      </div>
+      <div class="notes-grid">
+        <article class="note-card">
+          <header><a class="p-pill" href="#p-1">P1</a><h3 lang="en">Can Humans Truly Multitask?</h3></header>
+          <p class="note-gist" lang="en"><span>GIST</span>The paragraph defines multitasking and raises the question of whether humans can truly do it.</p>
+          <p class="note-read">本段承担 opening 的作用，它把来自 technology 的 multitasking 概念引入人的现实行为，并设置全文需要回答的 central question。没有这一问题，后文科学界、心理感知和商业界的不同 views 就无法形成统一的讨论主线。</p>
+          <span class="chip">定义后锁定核心问题</span>
+        </article>
+        <article class="note-card">
+          <header><a class="p-pill" href="#p-2">P2</a><h3 lang="en">The Scientific View: Task Switching, Not Multitasking</h3></header>
+          <p class="note-gist" lang="en"><span>GIST</span>Scientists argue that humans do not truly multitask but switch between tasks, usually with lower productivity.</p>
+          <p class="note-read">本段是全文的主要 negative argument，它对第一段提出的问题作出“不能真正 multitask”的科学回答。它也为后文的 However 埋下逻辑空间，使文章能够转入相反或补充性的观点。</p>
+          <span class="chip">专家否定真多任务</span>
+        </article>
+        <article class="note-card">
+          <header><a class="p-pill" href="#p-3">P3</a><h3 lang="en">The Performance Effect of Perceived Multitasking</h3></header>
+          <p class="note-gist" lang="en"><span>GIST</span>An opposing view suggests that believing one is multitasking can improve performance.</p>
+          <p class="note-read">本段为文章加入 psychological perspective，它没有彻底推翻科学界的结论，却指出 perceived multitasking 可能带来积极的 performance effect。这样，文章从“能不能”扩展到“相信自己在做会怎样”的层面。</p>
+          <span class="chip">区分真实行为与主观感知</span>
+        </article>
+        <article class="note-card">
+          <header><a class="p-pill" href="#p-4">P4</a><h3 lang="en">Multitasking as a Business Skill</h3></header>
+          <p class="note-gist" lang="en"><span>GIST</span>From a business perspective, multitasking is a valuable and teachable ability to adapt and handle varied work efficiently.</p>
+          <p class="note-read">本段将讨论带入 workplace，说明即使严格意义上的真 multitasking 存疑，企业仍会把灵活完成多类工作的能力视为 valuable skill。它补足了文章的现实应用维度，并强化了多任务概念的多义性。</p>
+          <span class="chip">识别商业语境的新定义</span>
+        </article>
+        <article class="note-card">
+          <header><a class="p-pill" href="#p-5">P5</a><h3 lang="en">The Trade-off of Multitasking</h3></header>
+          <p class="note-gist" lang="en"><span>GIST</span>Multitasking may improve speed and output, but it weakens concentration and increases mistakes.</p>
+          <p class="note-read">本段作为 concluding evaluation，回收全文关于 multitasking 的讨论并给出平衡判断。它说明多任务处理即使能提高 output，也会付出注意力下降和错误增加的代价，从而使全文主旨落在“效率与准确性之间的权衡”上。</p>
+          <span class="chip">用转折统摄利弊</span>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="idea">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">04</div>
+        <div class="sec-titles">
+          <div class="eyebrow">Main Idea &amp; Structure · 主旨与结构</div>
+          <h2>这篇文章在说什么、怎么展开</h2>
+          <p class="desc">先看主旨，再俯瞰作者的谋篇布局；读完逐段精读后回到这里，整篇文章的骨架会清楚很多。</p>
+        </div>
+      </div>
+      <div class="card idea-card">
+        <div class="idea-label">MAIN IDEA · 文章主旨</div>
+        <p class="idea-zh">文章探讨了真正的多任务处理是否可能。科学家认为人类无法真正多任务处理,只是快速切换任务。然而,对多任务的感知可能提升表现,企业也看重适应力强的员工。尽管多任务处理提高效率,但会降低专注力并增加错误。</p>
+        <p class="idea-en" lang="en">The article debates whether true multitasking is possible. Scientists argue humans cannot genuinely multitask but rapidly switch between tasks. However, perception of multitasking may enhance performance, and businesses value adaptable employees. While multitasking increases efficiency, it reduces concentration and increases errors.</p>
+      </div>
+      <div class="card panel">
+        <h3 class="panel-title">篇章结构<span class="count">5 个意群</span></h3>
+        <ol class="struct">
+          <li class="sg-item">
+            <div class="sg-meta"><span class="sg-type">引言</span><a class="p-pill" href="#p-1">P1</a></div>
+            <h3>多任务处理概念引入与核心问题提出</h3>
+            <p class="sg-gist">这个 opening paragraph 首先 introduce 了 multitasker 的 definition，指出它源自 technology 领域中 operating system 的 concept，然后通过一个 key question 来 challenge 这个 notion：can a person really be a multitasker? 这个 rhetorical question 为整篇 article 的 debate 定下了基调。</p>
+            <p class="sg-role">这个 introduction 通过 presenting 一个 controversial question 来 establish 文章的 central topic，为后续的 arguments 和 perspectives 搭建了 framework，让 readers 明白接下来将围绕 human multitasking capability 展开 discussion。</p>
+            <span class="chip">提出核心争议问题</span>
+          </li>
+          <li class="sg-item">
+            <div class="sg-meta"><span class="sg-type">分论点</span><a class="p-pill" href="#p-2">P2</a></div>
+            <h3>科学界否定观点：真正多任务不可能</h3>
+            <p class="sg-gist">这个 paragraph presents 来自 scientists 和 neuroscience experts 的 perspective，明确 answer 引言的 question with &quot;no&quot;。它 explains 人脑 cannot handle multitasking situations well，所谓的 multitasking 实际是 rapid task-switching，并 specifies 两个 essential conditions：one task 必须是 automatic，两个 tasks 需要 different mental processes。</p>
+            <p class="sg-role">这个 body paragraph 提供了 debate 的第一个 major viewpoint，用 scientific evidence 和 expert opinions 来 support 一个 negative stance。它为整个 argument 建立了一个 authoritative perspective，同时 clarifies 什么是 true multitasking versus task-switching 的 distinction。</p>
+            <span class="chip">科学证据否定论</span>
+          </li>
+          <li class="sg-item">
+            <div class="sg-meta"><span class="sg-type">分论点</span><a class="p-pill" href="#p-3">P3</a></div>
+            <h3>心理学研究的肯定观点：感知即有效</h3>
+            <p class="sg-gist">这个 paragraph introduces 一个 contrasting perspective，用 &quot;on the other side of the coin&quot; 这样的 transitional phrase 来 signal 观点的 shift。它 presents 一个 recent study 的 findings，arguing 即使 people 不是真的在 handling multiple tasks，只要他们 perceive 自己在 multitasking，这种 perception 本身就能 produce positive effects on performance。</p>
+            <p class="sg-role">这个 contrasting viewpoint 为 debate 增添了 complexity，showing 即使 scientific neuroscience 说 true multitasking 不可能，从 psychological perspective 来看，perception 可以 create real benefits。这 enriches 文章的 argumentative depth，demonstrating 这个 issue 并非 black-and-white。</p>
+            <span class="chip">感知效应支持论</span>
+          </li>
+          <li class="sg-item">
+            <div class="sg-meta"><span class="sg-type">分论点</span><a class="p-pill" href="#p-4">P4</a></div>
+            <h3>商业视角的实用观点：能力可培养</h3>
+            <p class="sg-gist">这个 paragraph shifts to 一个 completely different perspective—business viewpoint。它 redefines multitasking as the ability to adapt to different environments 和 undertake various activities within timeframes。重要的是，从这个 practical angle 来看，multitasking 不仅是 possible 的，而且 can be taught and developed，especially in flexible organizations。Many companies actively seek 这样的 employees。</p>
+            <p class="sg-role">这个 third perspective further complicates the debate by introducing a pragmatic, business-oriented viewpoint。它 demonstrates that the question of whether multitasking exists 可能 depends on how we define it and from which angle we approach it。这 adds 另一个 layer to 文章的 multi-dimensional analysis。</p>
+            <span class="chip">企业价值认可论</span>
+          </li>
+          <li class="sg-item">
+            <div class="sg-meta"><span class="sg-type">结论</span><a class="p-pill" href="#p-5">P5</a></div>
+            <h3>综合评价：利弊权衡总结</h3>
+            <p class="sg-gist">这个 concluding paragraph synthesizes 前面的 various perspectives by acknowledging both sides。它 first recognizes the benefits (quicker, more efficient, increased performance)，然后 points out the drawbacks (reduced concentration, more mistakes)。这个 balanced summary 没有 impose 一个 definitive answer，而是 presents the trade-offs inherent in multitasking debate。</p>
+            <p class="sg-role">这个 conclusion 通过 presenting 一个 nuanced, balanced view 来 wrap up the debate。它 doesn&#x27;t declare 一个 winner in the argument，而是 acknowledges that multitasking involves trade-offs—有 clear benefits 也有 significant costs。这 reflects the complexity of the issue 并给 readers 留下 space for their own judgment。</p>
+            <span class="chip">利弊双面总结</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">05</div>
+        <div class="sec-titles">
+          <div class="eyebrow">Reading Skills · 阅读方法</div>
+          <h2>态度、体裁与进阶读法</h2>
+          <p class="desc">从这一篇里提炼可迁移到其他真题的判断方法：先看作者态度与体裁，再按需展开修辞、言外之意与生词推断。</p>
+        </div>
+      </div>
+      <div class="stack">
+      <div class="card panel">
+        <h3 class="panel-title">作者态度 <span class="att-zh">客观中立</span> <span class="att-en" lang="en">Balanced and Analytical</span></h3>
+        <p class="panel-sub">按步骤还原作者的立场，再对照文中的态度信号词。</p>
+        <ol class="steps">
+        <li class="step">
+          <h4>多视角并列结构 <a class="p-pill" href="#p-1">P1</a><a class="p-pill" href="#p-2">P2</a><a class="p-pill" href="#p-3">P3</a><a class="p-pill" href="#p-4">P4</a></h4>
+          <p>在议论文中，如果作者 systematically 系统性地展示不同 sides 方面的观点，通常表明作者采取的是 neutral and objective 中立客观的 stance 立场，而不是强烈 advocate 倡导某一方</p>
+        </li>
+        <li class="step">
+          <h4>限定性语言密度 <a class="p-pill" href="#p-1">P1</a><a class="p-pill" href="#p-2">P2</a><a class="p-pill" href="#p-3">P3</a><a class="p-pill" href="#p-4">P4</a></h4>
+          <p>在议论文中，大量使用 &#x27;can&#x27;, &#x27;may&#x27;, &#x27;seem to be&#x27;, &#x27;maintain that&#x27; 等 modal verbs 情态动词和 tentative language 试探性语言，表明作者 not making absolute claims 不做绝对断言，而是保持 analytical distance 分析距离</p>
+        </li>
+        <li class="step">
+          <h4>结论双向权衡 <a class="p-pill" href="#p-5">P5</a></h4>
+          <p>议论文的 conclusion 结论最能 reveal 揭示作者的 ultimate stance 最终立场。如果结尾 acknowledges both benefits and drawbacks 既承认好处又承认缺点，using &#x27;but&#x27; 来 balance 平衡两方面，说明作者 maintains objectivity 保持客观性 throughout 始终</p>
+        </li>
+        <li class="step">
+          <h4>全文意图识别 <a class="p-pill" href="#p-1">P1</a><a class="p-pill" href="#p-2">P2</a><a class="p-pill" href="#p-3">P3</a><a class="p-pill" href="#p-4">P4</a><a class="p-pill" href="#p-5">P5</a></h4>
+          <p>通过前面步骤的 evidence 证据积累，我们看到作者 presents 呈现了 scientific view 科学观点（第2段），alternative perspective 替代视角（第3段），business angle 商业角度（第4段），最后 weighs advantages and disadvantages 权衡优劣（第5段）。这种 exploratory approach 探索性方法 clearly indicates 清楚表明作者的 purpose 目的是 analyze 分析而非 persuade 说服</p>
+        </li>
+        </ol>
+        <ul class="sig-list">
+          <li class="sig">
+            <div class="sig-en" lang="en">“However, the question is” <a class="p-pill" href="#p-1">P1</a></div>
+            <p class="sig-role">这个 phrase 短语通过 raising a question 提出问题而非 making a statement 做出陈述，shows 显示作者采取 inquiry-based approach 探究式方法。在议论文中，用 questioning 提问来 open discussion 展开讨论是 neutral stance 中立立场的 classic marker 经典标记</p>
+            <p class="sig-kin"><b>同类表达</b>the issue is it remains unclear one wonders the debate continues</p>
+          </li>
+          <li class="sig">
+            <div class="sig-en" lang="en">“For most scientists, the answer is no” <a class="p-pill" href="#p-2">P2</a></div>
+            <p class="sig-role">使用 &#x27;For most scientists&#x27; 而非 &#x27;Scientists prove&#x27; 或 &#x27;It is true that&#x27;，作者是 attributing 归因 viewpoint 观点给 external sources 外部来源，而非 personally endorsing 个人认可。这种 reporting style 转述风格在议论文中 maintains 保持 authorial distance 作者距离</p>
+            <p class="sig-kin"><b>同类表达</b>For most scientists According to experts Research suggests Studies indicate Scholars argue</p>
+          </li>
+          <li class="sig">
+            <div class="sig-en" lang="en">“on the other side of the coin” <a class="p-pill" href="#p-3">P3</a></div>
+            <p class="sig-role">这个 contrastive marker 对比标记 explicitly signals 明确标志作者正在 switching 转换到 opposing viewpoint 对立观点。在议论文中，这样的 discourse markers 话语标记表明作者 deliberately presenting 刻意呈现 multiple sides 多个方面，这是 balanced approach 平衡方法的 key indicator 关键指标</p>
+            <p class="sig-kin"><b>同类表达</b>on the other side conversely alternatively in contrast from another perspective</p>
+          </li>
+          <li class="sig">
+            <div class="sig-en" lang="en">“maintain” <a class="p-pill" href="#p-3">P3</a></div>
+            <p class="sig-role">使用 neutral reporting verb 中立转述动词 &#x27;maintain&#x27; 而非 &#x27;prove&#x27; 或 &#x27;wrongly believe&#x27;，shows 显示作者 not evaluating 不评价 validity 有效性 of the claim 主张。这种 non-committal language 不表态语言在议论文中 indicates 表明 objective reporting 客观报道</p>
+            <p class="sig-kin"><b>同类表达</b>claim argue suggest contend assert</p>
+          </li>
+          <li class="sig">
+            <div class="sig-en" lang="en">“offers a different view” <a class="p-pill" href="#p-4">P4</a></div>
+            <p class="sig-role">用 &#x27;offers a different view&#x27; 来 introduce 引入新的 perspective 视角，作者是 treating 对待 each viewpoint 每个观点作为 legitimate contribution 合法贡献 to the discussion 讨论。这种 inclusive language 包容性语言在议论文中 signals 标志 pluralistic 多元的 attitude 态度</p>
+            <p class="sig-kin"><b>同类表达</b>presents another angle provides an alternative perspective takes a different approach</p>
+          </li>
+          <li class="sig">
+            <div class="sig-en" lang="en">“The benefits...are clear. But” <a class="p-pill" href="#p-5">P5</a></div>
+            <p class="sig-role">在 conclusion 结论中使用 &#x27;benefits...clear. But&#x27; 这个 contrastive structure 对比结构，作者 deliberately balances 刻意平衡 positive 积极和 negative 消极 aspects 方面。这种 two-sided summary 双面总结是议论文中 analytical neutrality 分析中立性的 strongest signal 最强信号</p>
+            <p class="sig-kin"><b>同类表达</b>Benefits...but drawbacks Advantages...however disadvantages Positive aspects...yet negative consequences Pros...but cons</p>
+          </li>
+        </ul>
+      </div>
+      <div class="card panel">
+        <h3 class="panel-title">体裁速判：议论文</h3>
+        <p class="panel-sub">以本文为例，30 秒判断文章体裁；同样的步骤可以迁移到其他四级真题文章。</p>
+      <div class="genre-block">
+        <h4 class="genre-q">如何快速判断这是一篇议论文？</h4>
+          <ol class="steps">
+            <li class="step"><h4>开篇提出争议性问题 <a class="p-pill" href="#p-1">P1</a></h4><p>本文第1段最后明确抛出 &#x27;can a person really be a multitasker?&#x27; 这个 question,这是典型的 argumentative essay 的 opening strategy。说明文会直接 explain what multitasking is,新闻报道会 report a specific event,而不会用 rhetorical question 来引发 debate。</p></li>
+            <li class="step"><h4>呈现对立观点 <a class="p-pill" href="#p-2">P2</a><a class="p-pill" href="#p-3">P3</a><a class="p-pill" href="#p-4">P4</a></h4><p>第2段用 &#x27;For most scientists, the answer is no&#x27; 呈现 one side,第3段用 &#x27;However, on the other side&#x27; 引出 opposing view,第4段又用 &#x27;different perspective&#x27; 引入 another angle。这种 multi-perspective structure 是议论文的 hallmark,说明文只会 explain one truth,新闻报道虽然可能引用 different sources 但不会系统性地 present opposing arguments。</p></li>
+            <li class="step"><h4>权衡利弊评价 <a class="p-pill" href="#p-5">P5</a></h4><p>第5段明确用 &#x27;The benefits of multitasking are clear&#x27; 然后用 &#x27;But&#x27; 转折引出 drawbacks,这是典型的 evaluation paragraph。议论文需要 weigh different aspects 来帮助 reader 形成 informed opinion,而说明文只是 neutral explanation,新闻报道是 factual reporting 而非 evaluation。</p></li>
+            <li class="step"><h4>三步结构扫描 <a class="p-pill" href="#p-1">P1</a><a class="p-pill" href="#p-2">P2</a><a class="p-pill" href="#p-3">P3</a><a class="p-pill" href="#p-4">P4</a><a class="p-pill" href="#p-5">P5</a></h4><p>本文完美符合议论文的 three-part structure:第1段提出 &#x27;can people multitask&#x27; 的 question,第2段-4 呈现 scientists/believers/business 三种 different perspectives with clear contrast markers,第5段 evaluate benefits and drawbacks。这个 structure 与说明文的 definition-explanation-example pattern 和新闻报道的 inverted pyramid structure 完全不同,是 argumentative essay 的 canonical form。</p></li>
+          </ol>
+      </div>
+      <div class="genre-block">
+        <h4 class="genre-q">哪些词暴露了议论文体裁？</h4>
+          <ul class="marks">
+            <li class="mark"><b lang="en">the question is</b><a class="p-pill" href="#p-1">P1</a><span class="mtype">问题引导词</span><span class="mkin">同类：the issue is the problem is one might ask we must ask it raises the question</span></li>
+            <li class="mark"><b lang="en">However</b><a class="p-pill" href="#p-3">P3</a><span class="mtype">对比转折连接词</span><span class="mkin">同类：however nevertheless nonetheless on the contrary conversely</span></li>
+            <li class="mark"><b lang="en">For most scientists, the answer is no</b><a class="p-pill" href="#p-2">P2</a><span class="mtype">立场表态词</span><span class="mkin">同类：the answer is scientists argue experts claim researchers maintain critics contend</span></li>
+            <li class="mark"><b lang="en">maintain</b><a class="p-pill" href="#p-3">P3</a><span class="mtype">观点持守动词</span><span class="mkin">同类：argue claim assert contend insist</span></li>
+            <li class="mark"><b lang="en">offers a different view</b><a class="p-pill" href="#p-4">P4</a><span class="mtype">视角转换标记</span><span class="mkin">同类：from another perspective another angle is a different approach looking at it differently alternatively</span></li>
+            <li class="mark"><b lang="en">are clear</b><a class="p-pill" href="#p-5">P5</a><span class="mtype">评价性判断词</span><span class="mkin">同类：are obvious are significant are important are crucial it is evident that</span></li>
+            <li class="mark"><b lang="en">But</b><a class="p-pill" href="#p-5">P5</a><span class="mtype">论证平衡转折词</span><span class="mkin">同类：but yet still though although</span></li>
+            <li class="mark"><b lang="en">understood as</b><a class="p-pill" href="#p-4">P4</a><span class="mtype">定义重构标记</span><span class="mkin">同类：defined as viewed as conceptualized as interpreted as seen as</span></li>
+          </ul>
+      </div>
+      </div>
+      <details class="fold">
+        <summary>修辞手法<span class="fold__count">6 处</span></summary>
+        <div class="fold__body"><div class="cards-2">
+          <div class="mini">
+            <h4>类比论证 <a class="p-pill" href="#p-1">P1</a></h4>
+            <p>文章开头将 multitasker（多任务处理者）比作 computer（计算机），指出 person 执行 multiple tasks 的能力 similar to 计算机的 operating system。这个 analogy 为全文的 debate 搭建了 framework，让读者立刻理解 multitasking 的 concept，同时也为后文科学家反驳这种 comparison 埋下伏笔，增强了论证的 logical progression。</p>
+            <p><span class="lbl">信号词</span>similar to like as just as comparable to analogous to in the same way likewise parallels resembles</p>
+            <p><span class="lbl">仿写</span>写作时要选择读者 familiar 的 reference point。比如讨论 time management，可以说 &quot;Managing time is like managing a budget&quot;。模版：【Topic A】is similar to/like 【Topic B (familiar)】, where/in that 【specific similarity explanation】。关键是确保 analogy 既 accessible 又能 illuminate 你的 main argument。</p>
+          </div>
+          <div class="mini">
+            <h4>引用论证 <a class="p-pill" href="#p-2">P2</a></h4>
+            <p>第二段引用 scientists 和 experts in neuroscience 的 professional opinion，明确表示 &quot;the answer is no&quot;。这种 authority-based evidence 为文章的 scientific perspective 提供了 credibility，让关于 multitasking impossibility 的 claim 不仅仅是 personal view，而是有 expert consensus 支撑的 position。这增强了 argument 的 persuasive power。</p>
+            <p><span class="lbl">信号词</span>according to experts maintain research shows studies indicate scientists argue scholars suggest evidence demonstrates findings reveal data confirms authorities claim</p>
+            <p><span class="lbl">仿写</span>使用引用时要明确 source 的 authority。模版：According to 【experts/studies in field】, 【claim】。或者 【Specific expert/organization】 maintains/argues/concludes that 【position】。注意要 paraphrase 而非直接 quote（除非原文 particularly powerful），并确保 cited authority 与你的 topic relevant。在四六级作文中，即使是 generalized reference（&quot;experts believe&quot;）也能增加 credibility。</p>
+          </div>
+          <div class="mini">
+            <h4>对比论证 <a class="p-pill" href="#p-2">P2</a><a class="p-pill" href="#p-3">P3</a></h4>
+            <p>文章在第2段和第3段之间形成鲜明 contrast：scientists 认为 multitasking impossible，而第3段用 &quot;on the other side of the coin&quot; 引出 opposing view，即 perception of multitasking 能产生 positive effect。这种 two-sided presentation 让文章不是 one-dimensional argument，而是 balanced discussion，体现了议论文的 objectivity 和 comprehensiveness。通过 juxtapose different perspectives，作者帮助读者 understand the complexity of the issue。</p>
+            <p><span class="lbl">信号词</span>on the other side however in contrast conversely on the contrary whereas while yet nevertheless but alternatively different view</p>
+            <p><span class="lbl">仿写</span>构建 contrast 时要明确 transition。模版：【Position A】... However/On the other hand/In contrast, 【Position B】...。关键是确保两个 sides truly oppose or differ significantly。比如讨论 online vs traditional learning，先 present benefits of one approach，然后用 &quot;however&quot; 或 &quot;conversely&quot; 引出 alternative perspective。要让 contrast serve your purpose——是为了 show balance，还是为了 refute one side？</p>
+          </div>
+          <div class="mini">
+            <h4>举例论证 <a class="p-pill" href="#p-2">P2</a></h4>
+            <p>第2段中给出 concrete example：&quot;Answering the phone and writing at the same time&quot;，用来 illustrate 什么是 task-switching 而非 true multitasking。这个 specific instance 让 abstract concept 变得 tangible and relatable，帮助读者 visualize 作者描述的 scenario。Example 的作用是 ground theoretical discussion in reality，让 argument 更有 persuasive power。</p>
+            <p><span class="lbl">信号词</span>for example for instance such as like including namely to illustrate as an illustration a case in point specifically in particular</p>
+            <p><span class="lbl">仿写</span>选择 examples 要 relevant and representative。模版：For example/For instance, 【specific case】。或者直接 embed example：【General statement】, like/such as 【specific instance】。关键是 example 要 clearly illustrate your point。比如讨论 time management challenges，可以说 &quot;For instance, checking emails while attending meetings reduces focus on both tasks&quot;。Ensure your example is concrete enough to be vivid but general enough to be relatable。</p>
+          </div>
+          <div class="mini">
+            <h4>因果论证 <a class="p-pill" href="#p-5">P5</a></h4>
+            <p>第5段中明确建立 causal relationships：&quot;having to pay attention to several things at once&quot; leads to &quot;powers of concentration are reduced&quot;，which then &quot;can lead to more mistakes&quot;。这个 cause-effect chain 解释了 multitasking 的 negative consequences，让读者理解 why it&#x27;s problematic。因果论证在此处 complete the argument by showing not just what happens, but why it happens，增强了文章的 logical rigor。</p>
+            <p><span class="lbl">信号词</span>lead to result in cause because since therefore thus consequently as a result due to owing to means that brings about</p>
+            <p><span class="lbl">仿写</span>构建因果关系时要明确 causation direction。模版：【Cause】 leads to/results in/causes 【effect】。或者 Because/Since 【cause】, 【effect】。也可以用 consequence structure：【Action】 means that 【result】。比如 &quot;Procrastination leads to rushed work, which results in lower quality output&quot;。关键是 ensure the causal link is logical and defensible，avoid claiming causation when only correlation exists。</p>
+          </div>
+          <div class="mini">
+            <h4>反问修辞 <a class="p-pill" href="#p-1">P1</a></h4>
+            <p>第1段结尾的 rhetorical question &quot;can a person really be a multitasker?&quot; 不是 seeking genuine answer，而是 engage readers 并 set up 文章的 central debate。这个 question 引导读者 think critically about the topic，同时 signal 作者将 explore this very issue。Rhetorical question 在此 create suspense 并 establish the article&#x27;s argumentative focus。</p>
+            <p><span class="lbl">信号词</span>can is it possible do we really but however should we would could might</p>
+            <p><span class="lbl">仿写</span>使用反问时要确保 question 有 clear implied answer 或 provocative purpose。模版：【Challenging question about assumption】? 或 But 【question that introduces doubt】? 比如讨论 social media addiction，可以写 &quot;But can we truly call it &#x27;connection&#x27; when we&#x27;re staring at screens instead of faces?&quot; 关键是 question 要 relevant to your argument 并 create momentum for discussion that follows。</p>
+          </div>
+        </div></div>
+      </details>
+      <details class="fold">
+        <summary>言外之意<span class="fold__count">7 处</span></summary>
+        <div class="fold__body"><div class="cards-2">
+          <div class="mini">
+            <h4>技术类比引出质疑 <a class="p-pill" href="#p-1">P1</a></h4>
+            <blockquote lang="en">However, the question is: can a person really be a multitasker?</blockquote>
+            <p><span class="lbl">信号</span>转折类 However however but yet nevertheless nonetheless on the contrary</p>
+            <p><span class="lbl">解读</span>表面上作者在 introduce multitasking concept 并 explain 它的 technological origin,但 however 引出的 rhetorical question 暗示:作者对 human multitasking ability 持有 doubt。这个 implied meaning 的 function 是 establish critical tone,为后文 present scientific evidence against multitasking 做 foundation。它对 main thesis 的 value 在于:通过 questioning 而非 direct statement 的方式,invite readers 去 think critically,让整篇 debate 显得更 objective 和 thought-provoking,而不是 one-sided assertion。</p>
+          </div>
+          <div class="mini">
+            <h4>科学权威否定论 <a class="p-pill" href="#p-2">P2</a></h4>
+            <blockquote lang="en">For most scientists, the answer is no. So much so that, according to experts in neuroscience, our brains do not handle multitasking situations well.</blockquote>
+            <p><span class="lbl">信号</span>权威引用型否定 For most scientists, the answer is no scientists claim experts argue researchers found studies show according to specialists evidence suggests</p>
+            <p><span class="lbl">解读</span>表面是 present scientific position,但 implied meaning 是:真正的 multitasking 在 neuroscience 层面已被 disproven,这是 scientific fact 而非 open debate。&quot;So much so that&quot; 这个 intensifier 暗示 consensus 的 strength 非常高,达到了 undeniable 的程度。对 main thesis 的 contribution 是 establish 文章的 primary stance with credibility:通过 scientific authority 定调,让读者理解作者 lean toward 否定 true multitasking 的存在,为 present evidence 和 counterarguments 奠定 framework。这种 authoritative dismissal 也为后文 &quot;however, on the other side&quot; 形成 contrast setup。</p>
+          </div>
+          <div class="mini">
+            <h4>任务条件严格限定 <a class="p-pill" href="#p-2">P2</a></h4>
+            <blockquote lang="en">This requires two essential conditions: that one of the tasks needs to be automatic, like walking or eating, and that they both need different mental processes.</blockquote>
+            <p><span class="lbl">信号</span>模糊限制语 requires two essential conditions only if provided that requires that on condition that essential conditions necessary prerequisites</p>
+            <p><span class="lbl">解读</span>表面在 explain multitasking 可能实现的 scenario,但 implied message 是:真正的 multitasking 几乎不存在,因为 conditions 太 restrictive。一个任务必须 automatic,两者必须用 different mental processes,这些 criteria 极大地 limit 了所谓 multitasking 的 occurrence。对 thesis 的 role 是 reinforce scientific skepticism:即使承认某种形式的 &quot;multitasking&quot;,也被 reduced to very specific, limited scenarios,本质上还是 task-switching 而非 genuine simultaneous processing。这种 qualified acknowledgment 实际上是 strategic concession,让 argument 显得 nuanced 的同时,maintain 核心立场。</p>
+          </div>
+          <div class="mini">
+            <h4>对立观点引入 <a class="p-pill" href="#p-3">P3</a></h4>
+            <blockquote lang="en">However, on the other side of the coin there are people who maintain that it is possible to be, or at least seem to be, multitasking.</blockquote>
+            <p><span class="lbl">信号</span>对比类转折 However, on the other side of the coin on the other side on the flip side conversely by contrast alternatively from another perspective</p>
+            <p><span class="lbl">解读</span>表面是 present alternative perspective 来 maintain objectivity,但 implied meaning 是这个 counterargument 比较 weak。&quot;People who maintain&quot; 相比前段的 &quot;scientists&quot; 和 &quot;experts in neuroscience&quot; 缺乏 professional authority;&quot;or at least seem to be&quot; 这个 hedge 暗示连支持者都不确定是否 truly multitasking,只是 appear to be。对 thesis 的 function 是通过 present 对立面但 simultaneously undermine 它,让 article 显得 balanced 的同时,subtly guide readers 认为 scientific view 更 credible。这是 rhetorical strategy:acknowledge opposition but weaken it through language choices。</p>
+          </div>
+          <div class="mini">
+            <h4>感知效应的弱证据 <a class="p-pill" href="#p-3">P3</a></h4>
+            <blockquote lang="en">regardless of whether people are actually handling several tasks or not, the mere fact that they perceive this activity as multitasking has a positive effect</blockquote>
+            <p><span class="lbl">信号</span>让步类 regardless of whether even if whether or not irrespective of no matter whether despite whether independent of whether</p>
+            <p><span class="lbl">解读</span>表面引用 study 来 support multitasking 的 possibility,但 implied message 是这个 evidence 实际上 doesn&#x27;t address whether true multitasking exists。&quot;Regardless of whether...actually...or not&quot; 暗示 study 本身没有 verify 真实 multitasking,只是发现 perception 有 positive effect。&quot;Mere fact&quot; 进一步 minimize 这个 finding 的 significance。对 thesis 的 contribution 是 present counterevidence 但 simultaneously undermine 它:这个 study 支持的是 placebo effect,不是 genuine capability,因此不真正 challenge 科学界的 negative stance。这种 strategic presentation 维持了文章倾向科学怀疑论的 overall argument。</p>
+          </div>
+          <div class="mini">
+            <h4>商业视角的重新定义 <a class="p-pill" href="#p-4">P4</a></h4>
+            <blockquote lang="en">The business perspective offers a different view: multitasking is understood as the ability to adapt to all types of environment within a company and effectively undertake different activities within a set time frame.</blockquote>
+            <p><span class="lbl">信号</span>视角转换类 offers a different view from X perspective in X context X defines it as from a practical standpoint in the real world industry views it as</p>
+            <p><span class="lbl">解读</span>表面是 present business sector 的 positive view on multitasking,但 implied meaning 是商业定义和科学定义 talk past each other。Business 把 multitasking redefine 为 adaptability 和 sequential task completion,而非 simultaneous processing。&quot;Different view&quot; 暗示这不是对前述 debate 的 resolution,而是 parallel discussion about different concept。对 thesis 的 role 是 show multitasking 的 ambiguity:在 practical business context 它很 valuable,但这不 contradict 神经科学说人脑不能 truly multitask,因为两者定义不同。这个 paragraph 通过 reveal definitional gap 来 explain 为什么 debate 存在,实际上 support 了作者的 nuanced stance。</p>
+          </div>
+          <div class="mini">
+            <h4>利弊并存的平衡总结 <a class="p-pill" href="#p-5">P5</a></h4>
+            <blockquote lang="en">The benefits of multitasking are clear. Being quicker and more efficient increases our performance and the number of tasks completed. But having to pay attention to several things at once means that the powers of concentration are reduced and that can lead to more mistakes.</blockquote>
+            <p><span class="lbl">信号</span>转折类 But but however yet on the downside the drawback is the cost is</p>
+            <p><span class="lbl">解读</span>表面是 present balanced pros and cons,但 implied message 是 downsides 更值得关注。Benefits 被 briefly acknowledged with vague terms (&quot;clear&quot;, &quot;increases performance&quot;),而 drawbacks 得到 detailed causal explanation。&quot;But&quot; 后面跟着的 specific negative consequences (reduced concentration, more mistakes) 在 recency effect 下更 memorable。对 thesis 的 final contribution 是 leave readers with cautionary note:即使 multitasking 有效率优势,quality and accuracy 的 compromise 是 significant concern。这个 ending 的 implied stance 是 lean toward 谨慎态度,align with 前文科学界的 skepticism,提醒读者 multitasking 的 costs 可能 outweigh benefits。</p>
+          </div>
+        </div></div>
+      </details>
+      <details class="fold">
+        <summary>生词推断<span class="fold__count">4 个</span></summary>
+        <div class="fold__body"><div class="cards-2">
+          <div class="mini">
+            <div class="word-head"><span class="word-en" lang="en">realm</span><span class="word-def">领域;范畴</span></div>
+            <p><span class="lbl">推断</span>让我们把这些 clues 串联起来:首先,from...of 的 structure 表明这是在说 origin 或 source;其次,plural form 提示这是可以 divided 的 categories;最后,整个 context 是在 trace 一个 concept 的 source,说它来自 technology 这个 sphere。所有这些 evidence 共同指向:realm 表示&#x27;领域&#x27;或&#x27;范畴&#x27;,是一个 specific area of knowledge or activity。</p>
+            <span class="chip">抽象名词的三维定位法</span>
+          </div>
+          <div class="mini">
+            <div class="word-head"><span class="word-en" lang="en">productivity</span><span class="word-def">生产力;效率</span></div>
+            <p><span class="lbl">推断</span>综合这些 evidence:morphologically,它从 product 派生而来,指 producing 的 capacity;contextually,它是 companies want to improve 的东西,而且 multitasking affects it;semantically,它可以 suffer 或 increase,是个 measurable quality。所有这些 point to:productivity 指&#x27;生产力&#x27;或&#x27;工作效率&#x27;,即在 given time 内 produce 或 accomplish 的 capacity。</p>
+            <span class="chip">派生词的形义境三角验证</span>
+          </div>
+          <div class="mini">
+            <div class="word-head"><span class="word-en" lang="en">perceive</span><span class="word-def">感知;认为;理解</span></div>
+            <p><span class="lbl">推断</span>让我们 integrate 这些 clues:首先,它和 actually 形成 contrast,说明它指 subjective aspect;其次,perceive...as 的 structure 表明它是 regard 或 view 的 meaning;最后,整个 argument 建立在 perception vs reality 的 distinction 上。结合这些,perceive 必然表示&#x27;感知&#x27;或&#x27;认为&#x27;,指 how someone mentally interprets a situation。</p>
+            <span class="chip">认知动词的对比框架定位</span>
+          </div>
+          <div class="mini">
+            <div class="word-head"><span class="word-en" lang="en">fluid</span><span class="word-def">灵活的;流动的;易变通的</span></div>
+            <p><span class="lbl">推断</span>Combining 这些 threads:grammatically,它被 flexibility 这个 clause 所 defined;contextually,它描述能够 facilitate teaching 和 adaptation 的 organisational quality;metaphorically,它借用 liquid 的 properties 来 characterize adaptability。所有这些 converge on:fluid 表示&#x27;灵活的&#x27;或&#x27;易变通的&#x27;,强调 adaptability 和 absence of rigidity。</p>
+            <span class="chip">隐喻形容词的三层剥离法</span>
+          </div>
+        </div></div>
+      </details>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="words">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">06</div>
+        <div class="sec-titles">
+          <div class="eyebrow">High-frequency Words · 真题高频词</div>
+          <h2>本篇出现的四级真题高频词<span class="count">64 个</span></h2>
+          <p class="desc">在本篇出现、同时也在历年四级真题中高频出现的词；标注本篇出现次数与真题句频，按出现次数排序。</p>
+        </div>
+      </div>
+      <div class="hf-grid">
+        <div class="hf" title="multitasking">
+          <div class="hf-top"><span class="hf-en" lang="en">multitasking</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">n. 同时处理多项任务</p>
+          <p class="hf-stat">本篇 12 次 · 真题 12 句</p>
+        </div>
+        <div class="hf" title="system">
+          <div class="hf-top"><span class="hf-en" lang="en">system</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 系统</p>
+          <p class="hf-stat">本篇 3 次 · 真题 162 句</p>
+        </div>
+        <div class="hf" title="performance">
+          <div class="hf-top"><span class="hf-en" lang="en">performance</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 表演</p>
+          <p class="hf-stat">本篇 3 次 · 真题 66 句</p>
+        </div>
+        <div class="hf" title="handle">
+          <div class="hf-top"><span class="hf-en" lang="en">handle</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">v. 处理</p>
+          <p class="hf-stat">本篇 3 次 · 真题 28 句</p>
+        </div>
+        <div class="hf" title="effectively">
+          <div class="hf-top"><span class="hf-en" lang="en">effectively</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">adv. 有效地</p>
+          <p class="hf-stat">本篇 3 次 · 真题 17 句</p>
+        </div>
+        <div class="hf" title="benefit">
+          <div class="hf-top"><span class="hf-en" lang="en">benefit</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 好处</p>
+          <p class="hf-stat">本篇 2 次 · 真题 169 句</p>
+        </div>
+        <div class="hf" title="effect">
+          <div class="hf-top"><span class="hf-en" lang="en">effect</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 影响</p>
+          <p class="hf-stat">本篇 2 次 · 真题 156 句</p>
+        </div>
+        <div class="hf" title="process">
+          <div class="hf-top"><span class="hf-en" lang="en">process</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 过程</p>
+          <p class="hf-stat">本篇 2 次 · 真题 108 句</p>
+        </div>
+        <div class="hf" title="mental">
+          <div class="hf-top"><span class="hf-en" lang="en">mental</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adj. 精神的</p>
+          <p class="hf-stat">本篇 2 次 · 真题 86 句</p>
+        </div>
+        <div class="hf" title="view">
+          <div class="hf-top"><span class="hf-en" lang="en">view</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 观点，看法</p>
+          <p class="hf-stat">本篇 2 次 · 真题 85 句</p>
+        </div>
+        <div class="hf" title="positive">
+          <div class="hf-top"><span class="hf-en" lang="en">positive</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adj. 积极的</p>
+          <p class="hf-stat">本篇 2 次 · 真题 62 句</p>
+        </div>
+        <div class="hf" title="perform">
+          <div class="hf-top"><span class="hf-en" lang="en">perform</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">v. 执行</p>
+          <p class="hf-stat">本篇 2 次 · 真题 52 句</p>
+        </div>
+        <div class="hf" title="maintain">
+          <div class="hf-top"><span class="hf-en" lang="en">maintain</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">v. 维持</p>
+          <p class="hf-stat">本篇 2 次 · 真题 44 句</p>
+        </div>
+        <div class="hf" title="essential">
+          <div class="hf-top"><span class="hf-en" lang="en">essential</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adj. 必不可少的</p>
+          <p class="hf-stat">本篇 2 次 · 真题 30 句</p>
+        </div>
+        <div class="hf" title="productivity">
+          <div class="hf-top"><span class="hf-en" lang="en">productivity</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">n. 生产率</p>
+          <p class="hf-stat">本篇 2 次 · 真题 30 句</p>
+        </div>
+        <div class="hf" title="indeed">
+          <div class="hf-top"><span class="hf-en" lang="en">indeed</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adv. 确实，的确（强调肯定）</p>
+          <p class="hf-stat">本篇 2 次 · 真题 25 句</p>
+        </div>
+        <div class="hf" title="multiple">
+          <div class="hf-top"><span class="hf-en" lang="en">multiple</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">adj. 多个的</p>
+          <p class="hf-stat">本篇 2 次 · 真题 21 句</p>
+        </div>
+        <div class="hf" title="organisation">
+          <div class="hf-top"><span class="hf-en" lang="en">organisation</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 组织;机构</p>
+          <p class="hf-stat">本篇 2 次 · 真题 20 句</p>
+        </div>
+        <div class="hf" title="efficient">
+          <div class="hf-top"><span class="hf-en" lang="en">efficient</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">adj. 效率高的</p>
+          <p class="hf-stat">本篇 2 次 · 真题 15 句</p>
+        </div>
+        <div class="hf" title="perspective">
+          <div class="hf-top"><span class="hf-en" lang="en">perspective</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">n. 观点</p>
+          <p class="hf-stat">本篇 2 次 · 真题 15 句</p>
+        </div>
+        <div class="hf" title="skilled">
+          <div class="hf-top"><span class="hf-en" lang="en">skilled</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adj. 熟练的</p>
+          <p class="hf-stat">本篇 2 次 · 真题 12 句</p>
+        </div>
+        <div class="hf" title="capability">
+          <div class="hf-top"><span class="hf-en" lang="en">capability</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">n. 能力</p>
+          <p class="hf-stat">本篇 2 次 · 真题 9 句</p>
+        </div>
+        <div class="hf" title="author">
+          <div class="hf-top"><span class="hf-en" lang="en">author</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 作者</p>
+          <p class="hf-stat">本篇 1 次 · 真题 244 句</p>
+        </div>
+        <div class="hf" title="less">
+          <div class="hf-top"><span class="hf-en" lang="en">less</span><span class="hf-cefr">A1</span></div>
+          <p class="hf-gloss">det. 较少的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 224 句</p>
+        </div>
+        <div class="hf" title="employee">
+          <div class="hf-top"><span class="hf-en" lang="en">employee</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 雇员，员工</p>
+          <p class="hf-stat">本篇 1 次 · 真题 194 句</p>
+        </div>
+        <div class="hf" title="accord">
+          <div class="hf-top"><span class="hf-en" lang="en">accord</span><span class="hf-cefr">C1</span></div>
+          <p class="hf-gloss">n. （国家、团体间的）协议</p>
+          <p class="hf-stat">本篇 1 次 · 真题 174 句</p>
+        </div>
+        <div class="hf" title="actually">
+          <div class="hf-top"><span class="hf-en" lang="en">actually</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">adv. 实际上，事实上（用于纠正或补充信息）</p>
+          <p class="hf-stat">本篇 1 次 · 真题 148 句</p>
+        </div>
+        <div class="hf" title="reduce">
+          <div class="hf-top"><span class="hf-en" lang="en">reduce</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">v. 减少，降低（数量、大小、程度等）</p>
+          <p class="hf-stat">本篇 1 次 · 真题 118 句</p>
+        </div>
+        <div class="hf" title="lack">
+          <div class="hf-top"><span class="hf-en" lang="en">lack</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">v. 缺少</p>
+          <p class="hf-stat">本篇 1 次 · 真题 115 句</p>
+        </div>
+        <div class="hf" title="focus">
+          <div class="hf-top"><span class="hf-en" lang="en">focus</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 重点</p>
+          <p class="hf-stat">本篇 1 次 · 真题 107 句</p>
+        </div>
+        <div class="hf" title="quality">
+          <div class="hf-top"><span class="hf-en" lang="en">quality</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 质量</p>
+          <p class="hf-stat">本篇 1 次 · 真题 100 句</p>
+        </div>
+        <div class="hf" title="type">
+          <div class="hf-top"><span class="hf-en" lang="en">type</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 类型</p>
+          <p class="hf-stat">本篇 1 次 · 真题 97 句</p>
+        </div>
+        <div class="hf" title="expert">
+          <div class="hf-top"><span class="hf-en" lang="en">expert</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 专家</p>
+          <p class="hf-stat">本篇 1 次 · 真题 89 句</p>
+        </div>
+        <div class="hf" title="according">
+          <div class="hf-top"><span class="hf-en" lang="en">according</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">prep. 根据</p>
+          <p class="hf-stat">本篇 1 次 · 真题 88 句</p>
+        </div>
+        <div class="hf" title="least">
+          <div class="hf-top"><span class="hf-en" lang="en">least</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">det. 最少的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 84 句</p>
+        </div>
+        <div class="hf" title="suffer">
+          <div class="hf-top"><span class="hf-en" lang="en">suffer</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">v. 遭受（痛苦、疾病、损失等）</p>
+          <p class="hf-stat">本篇 1 次 · 真题 64 句</p>
+        </div>
+        <div class="hf" title="power">
+          <div class="hf-top"><span class="hf-en" lang="en">power</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">n. 权力</p>
+          <p class="hf-stat">本篇 1 次 · 真题 59 句</p>
+        </div>
+        <div class="hf" title="adapt">
+          <div class="hf-top"><span class="hf-en" lang="en">adapt</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">v. 适应，适合（新环境、新情况）</p>
+          <p class="hf-stat">本篇 1 次 · 真题 42 句</p>
+        </div>
+        <div class="hf" title="working">
+          <div class="hf-top"><span class="hf-en" lang="en">working</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">adj. 有工作的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 39 句</p>
+        </div>
+        <div class="hf" title="concept">
+          <div class="hf-top"><span class="hf-en" lang="en">concept</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">n. 概念</p>
+          <p class="hf-stat">本篇 1 次 · 真题 38 句</p>
+        </div>
+        <div class="hf" title="quickly">
+          <div class="hf-top"><span class="hf-en" lang="en">quickly</span><span class="hf-cefr">A2</span></div>
+          <p class="hf-gloss">adv. 快速地</p>
+          <p class="hf-stat">本篇 1 次 · 真题 38 句</p>
+        </div>
+        <div class="hf" title="reality">
+          <div class="hf-top"><span class="hf-en" lang="en">reality</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 现实</p>
+          <p class="hf-stat">本篇 1 次 · 真题 38 句</p>
+        </div>
+        <div class="hf" title="conclude">
+          <div class="hf-top"><span class="hf-en" lang="en">conclude</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">v. 断定;推断出</p>
+          <p class="hf-stat">本篇 1 次 · 真题 36 句</p>
+        </div>
+        <div class="hf" title="expand">
+          <div class="hf-top"><span class="hf-en" lang="en">expand</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">v. 扩大;扩展;增长</p>
+          <p class="hf-stat">本篇 1 次 · 真题 34 句</p>
+        </div>
+        <div class="hf" title="achievement">
+          <div class="hf-top"><span class="hf-en" lang="en">achievement</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 成就</p>
+          <p class="hf-stat">本篇 1 次 · 真题 33 句</p>
+        </div>
+        <div class="hf" title="rare">
+          <div class="hf-top"><span class="hf-en" lang="en">rare</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adj. 稀有的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 33 句</p>
+        </div>
+        <div class="hf" title="flexible">
+          <div class="hf-top"><span class="hf-en" lang="en">flexible</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">adj. 灵活的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 22 句</p>
+        </div>
+        <div class="hf" title="perceive">
+          <div class="hf-top"><span class="hf-en" lang="en">perceive</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">v. 理解，领悟（某事的性质或意义）</p>
+          <p class="hf-stat">本篇 1 次 · 真题 21 句</p>
+        </div>
+        <div class="hf" title="capable">
+          <div class="hf-top"><span class="hf-en" lang="en">capable</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adj. 有能力的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 20 句</p>
+        </div>
+        <div class="hf" title="expose">
+          <div class="hf-top"><span class="hf-en" lang="en">expose</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">v. 使暴露</p>
+          <p class="hf-stat">本篇 1 次 · 真题 20 句</p>
+        </div>
+        <div class="hf" title="apart">
+          <div class="hf-top"><span class="hf-en" lang="en">apart</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adv. 分开地</p>
+          <p class="hf-stat">本篇 1 次 · 真题 19 句</p>
+        </div>
+        <div class="hf" title="perception">
+          <div class="hf-top"><span class="hf-en" lang="en">perception</span><span class="hf-cefr">C1</span></div>
+          <p class="hf-gloss">n. 看法</p>
+          <p class="hf-stat">本篇 1 次 · 真题 19 句</p>
+        </div>
+        <div class="hf" title="imply">
+          <div class="hf-top"><span class="hf-en" lang="en">imply</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">v. 暗示，暗指</p>
+          <p class="hf-stat">本篇 1 次 · 真题 18 句</p>
+        </div>
+        <div class="hf" title="regardless">
+          <div class="hf-top"><span class="hf-en" lang="en">regardless</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">adv. 不管</p>
+          <p class="hf-stat">本篇 1 次 · 真题 17 句</p>
+        </div>
+        <div class="hf" title="obvious">
+          <div class="hf-top"><span class="hf-en" lang="en">obvious</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adj. 明显的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 16 句</p>
+        </div>
+        <div class="hf" title="therefore">
+          <div class="hf-top"><span class="hf-en" lang="en">therefore</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adv. 因此，所以</p>
+          <p class="hf-stat">本篇 1 次 · 真题 16 句</p>
+        </div>
+        <div class="hf" title="flexibility">
+          <div class="hf-top"><span class="hf-en" lang="en">flexibility</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">n. 灵活性</p>
+          <p class="hf-stat">本篇 1 次 · 真题 13 句</p>
+        </div>
+        <div class="hf" title="automatic">
+          <div class="hf-top"><span class="hf-en" lang="en">automatic</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">adj. 自动的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 12 句</p>
+        </div>
+        <div class="hf" title="undertake">
+          <div class="hf-top"><span class="hf-en" lang="en">undertake</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">v. 承担</p>
+          <p class="hf-stat">本篇 1 次 · 真题 11 句</p>
+        </div>
+        <div class="hf" title="concentration">
+          <div class="hf-top"><span class="hf-en" lang="en">concentration</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">n. 专注</p>
+          <p class="hf-stat">本篇 1 次 · 真题 10 句</p>
+        </div>
+        <div class="hf" title="mere">
+          <div class="hf-top"><span class="hf-en" lang="en">mere</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">adj. 仅仅的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 10 句</p>
+        </div>
+        <div class="hf" title="sophisticated">
+          <div class="hf-top"><span class="hf-en" lang="en">sophisticated</span><span class="hf-cefr">C1</span></div>
+          <p class="hf-gloss">adj. 复杂精密的</p>
+          <p class="hf-stat">本篇 1 次 · 真题 10 句</p>
+        </div>
+        <div class="hf" title="span">
+          <div class="hf-top"><span class="hf-en" lang="en">span</span><span class="hf-cefr">B2</span></div>
+          <p class="hf-gloss">n. 时间段</p>
+          <p class="hf-stat">本篇 1 次 · 真题 10 句</p>
+        </div>
+        <div class="hf" title="frame">
+          <div class="hf-top"><span class="hf-en" lang="en">frame</span><span class="hf-cefr">B1</span></div>
+          <p class="hf-gloss">n. 框架</p>
+          <p class="hf-stat">本篇 1 次 · 真题 8 句</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+  <footer class="footer">
+    <div class="wrap">
+      <p><strong>数据来源</strong>　懒笔记 · 英语四级阅读理解真题在线读（english-exam.lazynote.cn）。原文、逐段翻译、题目解析与精读方法均整理自该站公开页面，仅供个人学习使用，版权归原考试机构及原站点所有。</p>
+      <div class="links">
+        <a href="https://english-exam.lazynote.cn/cet4/articles/2023-12-2/part3-section-c-2/" target="_blank" rel="noopener">原文精读页 ↗</a>
+        <a href="https://english-exam.lazynote.cn/cet4/sections/2023-12-2/part3-section-c-2/" target="_blank" rel="noopener">题目解析页 ↗</a>
+        <a href="./00-总目录.html">← 返回总目录</a>
+        <a class="site-link" href="https://sz-xhg.com" target="_blank" rel="noopener">官网 sz-xhg.com ↗</a>
+      </div>
+      <p>整理日期：2026-12-20 · 本合集第 34 / 56 篇</p>
+    </div>
+  </footer>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<script>
+// ===== CET-4 精读手册 · 交互脚本（原生 JS，无依赖） =====
+(function () {
+  'use strict';
+
+  // 阅读进度条
+  var bar = document.querySelector('.progress');
+  var toTop = document.querySelector('.to-top');
+  function onScroll() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var y = window.scrollY || h.scrollTop;
+    if (bar) bar.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+    if (toTop) toTop.classList.toggle('show', y > 700);
+    // 当前章节高亮
+    var links = document.querySelectorAll('.topnav a');
+    var cur = '';
+    links.forEach(function (a) {
+      var id = a.getAttribute('href');
+      if (id && id.charAt(0) === '#') {
+        var el = document.querySelector(id);
+        if (el && el.getBoundingClientRect().top <= 130) cur = id;
+      }
+    });
+    links.forEach(function (a) {
+      a.classList.toggle('is-active', a.getAttribute('href') === cur);
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  if (toTop) {
+    toTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  // 双语 / 仅英文 切换
+  var segBtns = document.querySelectorAll('.seg [data-mode]');
+  segBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var mode = btn.getAttribute('data-mode');
+      document.body.classList.toggle('only-en', mode === 'en');
+      segBtns.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b === btn));
+      });
+    });
+  });
+
+  // 题目自测
+  document.querySelectorAll('.q-card').forEach(function (card) {
+    var answer = (card.getAttribute('data-answer') || '').trim().toUpperCase();
+    var feedback = card.querySelector('.q-feedback');
+    var opts = card.querySelectorAll('.opt');
+    opts.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        if (card.classList.contains('solved')) return;
+        var letter = (btn.getAttribute('data-letter') || '').trim().toUpperCase();
+        if (letter === answer) {
+          btn.classList.add('correct');
+          card.classList.add('solved');
+          if (feedback) {
+            feedback.textContent = '回答正确 · 答案 ' + answer;
+            feedback.className = 'q-feedback ok';
+          }
+        } else {
+          btn.classList.add('wrong');
+          btn.disabled = true;
+          btn.setAttribute('aria-disabled', 'true');
+          if (feedback) {
+            feedback.textContent = '不对，再想想（已排除所选干扰项）';
+            feedback.className = 'q-feedback bad';
+          }
+        }
+      });
+    });
+    // 展开 / 收起解析
+    var toggle = card.querySelector('.btn-analysis');
+    var panel = card.querySelector('.analysis');
+    if (toggle && panel) {
+      toggle.addEventListener('click', function () {
+        var open = panel.hasAttribute('hidden');
+        if (open) panel.removeAttribute('hidden');
+        else panel.setAttribute('hidden', '');
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.textContent = open ? '收起答案解析' : '查看答案解析';
+      });
+    }
+  });
+
+  // 一键展开 / 收起全部解析
+  var allBtn = document.querySelector('[data-toggle-all]');
+  if (allBtn) {
+    allBtn.addEventListener('click', function () {
+      var panels = Array.prototype.slice.call(document.querySelectorAll('.q-card .analysis'));
+      var shouldOpen = panels.some(function (p) { return p.hasAttribute('hidden'); });
+      panels.forEach(function (p) {
+        var card = p.closest('.q-card');
+        var btn = card ? card.querySelector('.btn-analysis') : null;
+        if (shouldOpen) p.removeAttribute('hidden');
+        else p.setAttribute('hidden', '');
+        if (btn) {
+          btn.setAttribute('aria-expanded', String(shouldOpen));
+          btn.textContent = shouldOpen ? '收起答案解析' : '查看答案解析';
+        }
+      });
+      allBtn.textContent = shouldOpen ? '收起全部解析' : '展开全部解析';
+    });
+  }
+
+  // 打印前自动展开全部折叠内容
+  window.addEventListener('beforeprint', function () {
+    document.querySelectorAll('details').forEach(function (d) { d.open = true; });
+    document.querySelectorAll('.q-card .analysis[hidden]').forEach(function (p) { p.removeAttribute('hidden'); });
+  });
+})();
+</script>
+</body>
+</html>
